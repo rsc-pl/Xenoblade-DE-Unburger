@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Who would've thought Eryth Sea[XENO:n ]\nwas right on top of Riki's village.[XENO:wait wait=key ]"
+      "name": "Who'd have thought Eryth Sea[XENO:n ]\nwas right above Frontier Village?[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Dive deep enough, you can reach their tree![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Maybe if we dive all the way down,[XENO:n ]\nwe'll end up back in the village.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Might do. Haven't decided yet.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ][XENO:line ]N-no.[XENO:n ]\nI'll pass.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,137 +38,137 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Aren't you curious... About why we're[XENO:n ]\ngoing to Prison Island, I mean?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Aren't you going to ask[XENO:n ]\nwhy we're going to Prison Island?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It is not common for Homs[XENO:n ]\nto visit this region.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Homs rarely come[XENO:n ]\nto the upper regions.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "You may have good reason, but forgive me.[XENO:n ]\nI do not pry into other people's business.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You must have compelling reasons.[XENO:n ]\nBut I do not pry into other people's business.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]It's definitely bugging her, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]You say that,[XENO:n ]\nbut you're actually curious, aren't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]How dare you! You clown![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]W-what are you saying?![XENO:n ]\nHow rude![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's OK, Melia. We're not strangers anymore.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We're not just passing strangers[XENO:n ]\nanymore, are we?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Well, I... You are right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Hm[XENO:line ][XENO:n ]\nNow that you mention it, you're right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "So then you'll listen to our story?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So,[XENO:n ]\nI'd like to tell you about it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes. Tell me why you are here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ][XENO:line ]Very well, tell me.[XENO:n ]\nWhy are you headed to Prison Island?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Basically, it all started when...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Well[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "I see. I had heard about the Mechon[XENO:n ]\nassault on the lower regions, but did[XENO:n ]\nnot know the situation was so grave.[XENO:wait wait=key ]"
+      "name": "I see.[XENO:n ]\nI'd heard of the Machine God Realm's invasion of the lower regions,[XENO:n ]\nbut I had no idea it was so terrible.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "How lucky we are...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And yet we[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Hey, what's that?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey,[XENO:n ]\nwhat's that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Is that...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "You are looking at Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That is[XENO:n ]\nPrison Island, your destination.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "So that's Prison Island...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That tower is Prison Island[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Yes. And that is the imperial capital, Achamoth.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. And over there[XENO:n ]\nis the imperial capital, Achamoth.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "It's not just me, right?[XENO:n ]\nA floating city is a bit weird?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey![XENO:n ]\nIsn't it floating in the air?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Built with superior defences in mind.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It makes it easier[XENO:n ]\nto defend against outside enemies.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Incredible. What technology[XENO:n ]\nmakes this possible?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Amazing[XENO:line ][XENO:n ]\nWhat technology does it use?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I do not know. And I have[XENO:n ]\nnever had the need to.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I don't know.[XENO:n ]\nI get by perfectly well without knowing.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You don't know?[XENO:n ]\nIt doesn't freak you out?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You don't know?[XENO:n ]\nDoesn't that scare you?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You can eat bread without knowing[XENO:n ]\nhow to bake it. Makes sense to me.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You can eat bread without knowing how to bake it[XENO:line ][XENO:n ]\nThat's the idea, isn't it?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "You will need imperial sanction to enter Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I told you that you need imperial sanction to enter Prison Island, didn't I?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "OK.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "We will travel to the capital first.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "First we must head for the imperial capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]And how do you expect us[XENO:n ]\nto get up there? Fly?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Head there? How?[XENO:n ]\nHow are we supposed to cross those floating rocks?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -178,32 +178,32 @@
     {
       "$id": 34,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]We've been deep sea diving, now we're gonna fly?[XENO:n ]\nThis place gives me the creeps.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT4 ]Bursting through the sea, teleporting...[XENO:n ]\nThe upper regions are a strange, scary place.[XENO:wait wait=key ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "[XENO:act act=EVT5 ]But I guess we don't have a choice.[XENO:n ]\nRight, onwards to the capital![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT5 ][XENO:line ]Oh, well. In that case,[XENO:n ]\nlet's hurry and barge into the capital![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Still...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Still[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]What is it, Dunban?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]What's the matter?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "It's a sight to behold.[XENO:wait wait=key ]"
+      "name": "It's quite a menacing sight[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "Those look like anti-Mechon[XENO:n ]\ndefence systems.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Defenses against an invasion[XENO:n ]\nby the Machine God[XENO:line ] I see.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Whoa! Big door! Whatever needed[XENO:n ]\nthis door was massive.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Whoa, what a huge gate![XENO:n ]\nHow big were the people[XENO:n ]\nwho used this thing?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,37 +23,37 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ]?![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "It's just a statue! Don't scare us like that, old man.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What? It's just a stone statue.[XENO:n ]\nDon't scare me like that, old man.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Is this a person? I can't make it out.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is that supposed to be a person?[XENO:n ]\nWhat an unusual figure.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Perhaps this is what[XENO:n ]\nour Founder looked like.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]This[XENO:line ] could be[XENO:n ]\na likeness of the Founder.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "The legends tell that they differed[XENO:n ]\ngreatly to how we look now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "According to legend, the Founder looked[XENO:n ]\nvery different from us today.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]And this is what they looked like?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I see. So the statue was modeled on the Founder.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Wait a minute. I've seen this[XENO:n ]\nthing somewhere before...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hmm[XENO:line ][XENO:n ]\nI can't tell if I've seen this somewhere before.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,17 +63,17 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT8 ]Dinobeasts, huh...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT8 ]Dinobeast, eh[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "It reminds me of the Telethia as well.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It does look a little like that Telethia[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Did your ancestors build this island?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Was Prison Island built by your ancestors, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -83,92 +83,92 @@
     {
       "$id": 15,
       "style": 125,
-      "name": "Who built it and why is unclear,[XENO:n ]\nbut our Founder is said to have sealed it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No one knows who built it or for what purpose,[XENO:n ]\nbut legend says it was our Founder who sealed it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]I wonder what's hidden inside.[XENO:n ]\nWell, we'll know soon enough, I suppose.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]What in the world did they seal inside?[XENO:n ]\nI'd love to know.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Look! An inscription left by the Founder.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Look[XENO:line ][XENO:n ]\nAn inscription left by the Founder.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "I've seen this engraving around the capital.[XENO:wait wait=key ]"
+      "name": "Copies of it can be seen all over the imperial capital.[XENO:wait wait=key ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Many researchers have tried and failed[XENO:n ]\nto discover its meaning.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Many scholars have tried to decipher it,[XENO:n ]\nbut they've only managed to make out a small part.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Hey, Shulk. That symbol.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Shulk[XENO:line ] those symbols.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Yeah... [XENO:act act=EVT_EXT7 ]It's similar to the Monado's symbols.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah[XENO:line ][XENO:n ]\n[XENO:act act=EVT_EXT7 ]They look a lot like the characters that appear on the Monado's surface[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "There must be a connection.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ] something's bothering me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "Connection?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What is it[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "The prison door said to be sealed by the Founder...[XENO:wait wait=key ]"
+      "name": "The prison gate the Founder is said to have sealed[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "It is said that only a true successor[XENO:n ]\nto the throne can open it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Only the Emperor and his successor have the right to open it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Then the Emperor must be inside.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then His Majesty is already inside?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "I believe so.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Probably[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "O Founder...[XENO:wait wait=key ]"
+      "name": "O Founder[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "I, your descendant Melia Antiqua, stand before you.[XENO:wait wait=key ]"
+      "name": "I, Crown Princess Melia Ancient, your descendant, stand before you.[XENO:wait wait=key ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "For the sake of our world, release the seal![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Open, prison gate, for the future I hope to bring as ruler![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "Just like at the Tomb...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Just like[XENO:line ] the Tomb.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]What's it doing?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Amazing![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -178,12 +178,12 @@
     {
       "$id": 34,
       "style": 125,
-      "name": "Please do not worry. It is necessary.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't worry.[XENO:n ]\nI don't know what it means, but it seems to be a necessary step.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     }
   ]
 }

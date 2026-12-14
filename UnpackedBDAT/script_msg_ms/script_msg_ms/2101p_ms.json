@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "Fancy meeting you[XENO:n ]\nhere-mo.[XENO:wait wait=key ][System:PageBreak ]Want to go up?[XENO:wait wait=key ][System:PageBreak ]Wait where the water gushes out-mo.[XENO:wait wait=key ][System:PageBreak ]Its force will launch you high-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What a coincidence, meeting you here-mo.[XENO:wait wait=key ][System:PageBreak ]If you want to go higher up[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Wait where the water comes gushing[XENO:n ]out-mo.[XENO:wait wait=key ][System:PageBreak ]Then the force of the water will send you[XENO:n ]flying way up high-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "We've arrived inside the Giant God.[XENO:wait wait=key ][System:PageBreak ]Don't go getting hurt in here.[XENO:n ]\nYou're our hope after all.[XENO:wait wait=key ][System:PageBreak ]Turning back can be brave too.[XENO:n ]\nCome back if it gets dangerous.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We're inside the Giant God now.[XENO:wait wait=key ][System:PageBreak ]But don't push yourselves too hard, all right?[XENO:n ]You're our hope, after all.[XENO:wait wait=key ][System:PageBreak ]It takes courage to turn back too.[XENO:n ]If things get dangerous, come back, got it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -38,27 +38,27 @@
     {
       "$id": 6,
       "style": 126,
-      "name": "What is it?[XENO:n ]\nDo you want to return to Colony 6?[XENO:wait wait=key ][System:PageBreak ]In that case, just tell the chief.[XENO:n ]\nI will launch Junks right away.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's the matter?[XENO:n ]Do you want to go back to Colony 6?[XENO:wait wait=key ][System:PageBreak ]Then tell the village chief, please.[XENO:n ]I'll get Junks moving right away.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "Shall we return to Colony 6?[XENO:wait wait=key ][System:PageBreak ]This is the final battle.[XENO:n ]\nIt's best to be prepared.[XENO:wait wait=key ][System:PageBreak ]Do you want to go back?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Going back to Colony 6 for a while?[XENO:wait wait=key ][System:PageBreak ]Hmm. This will be the final battle.[XENO:n ]It pays to be careful.[XENO:wait wait=key ][System:PageBreak ]Well then, shall we go back?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "[XENO:jaw jaw=off ][XENO:tail_off ][XENO:sel2 sel2=・Return to Colony 6/・Don't return ][XENO:del del=all ]"
+      "name": "[XENO:jaw jaw=off ][XENO:tail_off ][XENO:sel2 sel2=・Return to Colony 6/・Stay here ][XENO:del del=all ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "Zanza underestimates what we are[XENO:n ]\ncapable of. That is our chance.[XENO:wait wait=key ][System:PageBreak ]Now all you need to do is...[XENO:n ]\nSorry. I know it won't be easy.[XENO:wait wait=key ][XENO:del del=this ]\n"
+      "name": "Zanza underestimates us.[XENO:n ]That should give us an opening.[XENO:wait wait=key ][System:PageBreak ]In other words, if we can close in on him quickly[XENO:line ][XENO:n ]\n[XENO:line ]Sorry. Easier said than done.[XENO:wait wait=key ][XENO:del del=this ]\n"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "So close...[XENO:wait wait=key ][System:PageBreak ]I am near the answer to restoring[XENO:n ]\nHoms liberated from Faces.[XENO:wait wait=key ][System:PageBreak ]I'm only missing the final[XENO:n ]\npiece of the puzzle.[XENO:wait wait=key ][System:PageBreak ]I give my word that I will find the[XENO:n ]\nanswer. For Fiorung.[XENO:wait wait=key ][XENO:del del=this ]\n"
+      "name": "It's no good[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm close to working out how to restore[XENO:n ]the Homs incorporated into Faces, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]The last piece just won't fall into place.[XENO:n ]I'm so close.[XENO:wait wait=key ][System:PageBreak ]For Fiorung's sake too,[XENO:n ]I'll find the answer someday, no matter what.[XENO:wait wait=key ][XENO:del del=this ]\n"
     },
     {
       "$id": 11,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "Shulk and my older brother came to understand each other[XENO:n ]\nwithout settling things by the sword.[XENO:wait wait=key ][System:PageBreak ]I believe people have potential.[XENO:n ]\nThat is what I think.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk and my older brother came to understand each other.[XENO:n ]Yes, without settling things with a sword.[XENO:wait wait=key ][System:PageBreak ]People are capable of so much[XENO:line ][XENO:n ]That's what I believe.[XENO:wait wait=key ][XENO:del del=this ]\n"
     },
     {
       "$id": 13,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "Thank you very much[XENO:n ]\nTake care.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you very much.[XENO:n ]Take care.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -93,12 +93,12 @@
     {
       "$id": 17,
       "style": 126,
-      "name": "[XENO:qst_start ]Is the Monado Replica to[XENO:n ]\nyour satisfaction?[XENO:wait wait=key ][System:PageBreak ]There is something that I have not[XENO:n ]\nyet told you.[XENO:wait wait=key ][System:PageBreak ]There are five other prototypes in[XENO:n ]\naddition to the replica I gave you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:qst_start ]How is the[XENO:n ]Monado Replica working for you?[XENO:wait wait=key ][System:PageBreak ]I haven't told you[XENO:n ]this yet, but...[XENO:wait wait=key ][System:PageBreak ]Besides the replica I gave you,[XENO:n ]there are actually five prototypes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 126,
-      "name": "I could make them if you had[XENO:n ]\nthe time and necessary materials.[XENO:wait wait=key ][System:PageBreak ]What do you think?[XENO:n ]\nWould you like me to make them?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "With enough time and the right materials,[XENO:n ]I could finish the prototypes.[XENO:wait wait=key ][System:PageBreak ]What do you think?[XENO:n ]Shall I make the prototype replicas?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -108,7 +108,7 @@
     {
       "$id": 20,
       "style": 126,
-      "name": "Please take these five designs.[XENO:wait wait=key ][System:PageBreak ]They are prototypes and may be[XENO:n ]\nsomewhat difficult to wield.[XENO:wait wait=key ][System:PageBreak ]They must be used correctly.[XENO:wait wait=key ][System:PageBreak ]But once mastered, they are truly[XENO:n ]\nformidable weapons indeed.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll give you the five design plans, then.[XENO:wait wait=key ][System:PageBreak ]Bear in mind, these are prototypes.[XENO:n ]They may be a little difficult to handle.[XENO:wait wait=key ][System:PageBreak ]But depending on how you use them,[XENO:wait wait=key ][System:PageBreak ]they could prove extremely powerful weapons.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
@@ -133,12 +133,12 @@
     {
       "$id": 25,
       "style": 126,
-      "name": "They are just prototypes. I do[XENO:n ]\nnot have to make them all.[XENO:wait wait=key ][System:PageBreak ]I can construct the replicas[XENO:n ]\nwhenever you wish.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "True, they're only prototypes.[XENO:n ]There's no need to go out of your way to finish them.[XENO:wait wait=key ][System:PageBreak ]If you'd ever like me to make the prototype replicas,[XENO:n ]just let me know.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "I see you have gathered the[XENO:n ]\nnecessary materials.[XENO:wait wait=key ][System:PageBreak ]I will get to work immediately.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It seems you've gathered the materials.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'll get to work right away.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -148,7 +148,7 @@
     {
       "$id": 28,
       "style": 126,
-      "name": "The Monado R Rudra was designed[XENO:n ]\nfor more consistent attack power.[XENO:wait wait=key ][System:PageBreak ]Its lightweight frame narrows[XENO:n ]\nthe attack power range.[XENO:wait wait=key ][System:PageBreak ]With less variation in damage,[XENO:n ]\nyou should be able to fight reliably.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Monado R Rudra was designed[XENO:n ]\nfor more consistent attack power.[XENO:wait wait=key ][System:PageBreak ]Its lightweight frame narrows[XENO:n ]\nthe attack power range.[XENO:wait wait=key ][System:PageBreak ]With less variation in damage,[XENO:n ]\nyou should be able to fight more consistently.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
@@ -173,7 +173,7 @@
     {
       "$id": 33,
       "style": 126,
-      "name": "I hope this weapon gives you the[XENO:n ]\nstrength and power to succeed.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hope this weapon will lend Shulk strength[XENO:n ]and prove useful to you all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,

@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I must implant a new circulation[XENO:n ]\nsystem for her immune functions.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I'm going to install a circulatory system[XENO:n ]\nthat supports her immune functions.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 2,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "I don't have a Piezoelectric Unit, which is[XENO:n ]\nrequired to control such a system.[XENO:wait wait=key ]"
+      "name": "To control the system, I need a Piezoelectric Unit.[XENO:n ]\nI don't have one here.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]As long as she remains on this bed,[XENO:n ]\nthe life support machine can compensate.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]While she's in bed,[XENO:n ]\nthe equipment here can take its place.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
@@ -43,17 +43,17 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "The same unit should be used in Machine God Soldiers.[XENO:n ]\nIf only we could get hold of some of their parts...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Machine God Soldiers should use the same unit,[XENO:n ]\nso if we could just get a part from one of them[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "But where?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh no[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]That's right! Outside the village, there's a beach at[XENO:n ]\nthe base of the fallen Machine God's little finger.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Wait, there's a beach outside the village,[XENO:n ]\nat the base of the fallen Machine God's little finger.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
@@ -63,17 +63,17 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "Perhaps we'll find one among[XENO:n ]\nthe remains of the Machine God Soldiers.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "You might be able to find one[XENO:n ]\nin the wreckage of a Machine God Soldier.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We'll take a look.[XENO:n ]\nThe beach at the base of Digit 5, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I'll go and look.[XENO:n ]\nThe beach at the base of the little finger, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Yes. It gives off a faint red glow so[XENO:n ]\nit might be easier to find at night.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yes. It gives off a faint red glow,[XENO:n ]\nso you'll recognise it easily at night.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

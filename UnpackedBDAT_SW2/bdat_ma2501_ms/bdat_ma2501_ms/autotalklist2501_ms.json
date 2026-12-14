@@ -18,17 +18,17 @@
     {
       "$id": 2,
       "style": 126,
-      "name": "What ever shall I do...?"
+      "name": "What am I going to do...?[XENO:line ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Hmm, seems like it's lacking punch...\nAnything else we could use?"
+      "name": "It's not quite strong enough.\nIsn't there some good material I could use?"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "If only we had a High Ether Crystal...\nWith its high ether purity..."
+      "name": "A high-purity ether crystal[XENO:line ]\nIf only I had a High Ether Crystal[XENO:line ]"
     },
     {
       "$id": 5,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "Might you be looking for\nanything in particular?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is there anything in particular\nyou're looking for?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "There should have been one more volume.\nWhere could it have gone[XENO:line ]?"
+      "name": "I could have sworn I had another copy.\nWhere did it go[XENO:line ]?"
     }
   ]
 }

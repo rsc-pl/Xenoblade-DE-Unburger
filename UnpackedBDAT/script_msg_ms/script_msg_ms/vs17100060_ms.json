@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "You look well, Your Highness.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe[XENO:line ][XENO:n ]\nI hope you're well, Your Highness[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "That voice... Laulan!? Where are you!?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That voice[XENO:line ] Laulan?![XENO:n ]\nWhere are you?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Look at that. The heart of the Giant God.[XENO:n ]\nThe pulsating life of Zanza-sama![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Behold[XENO:line ][XENO:n ]\nthe Giant God's heart[XENO:line ][XENO:n ]\nZanza-sama's life pulsing through it[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Quit yer yapping and show yourself![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]What are you talking about? Show yourself![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,27 +38,27 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Your friends are welcome to join you.[XENO:n ]\nThat is if they survive.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Bring your friends who couldn't even die[XENO:line ][XENO:n ]\nYou're all most welcome.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT15 ]Laulan! What are you planning?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT15 ]Curse you, Laulan[XENO:line ][XENO:n ]\nWhat are you plotting[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Forget her for now.[XENO:n ]\nWe must push on to the heart.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It's all right, Melia.[XENO:n ]\nCome on, let's go to the Giant God's heart.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]All right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

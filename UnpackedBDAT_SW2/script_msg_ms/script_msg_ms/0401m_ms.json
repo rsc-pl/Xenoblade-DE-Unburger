@@ -23,22 +23,22 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "Zel, we should be there soon.[XENO:wait wait=key ][System:PageBreak ]Then we can get on[XENO:n ]\nwith our lives in peace.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Zel, we're almost there.[XENO:wait wait=key ][System:PageBreak ]I'm sure we'll be able to live in peace[XENO:n ]there, without anyone interfering.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "It's not been easy to find.[XENO:wait wait=key ][System:PageBreak ]Are you sure we will be OK there?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It certainly seems well hidden[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But will we really be all right living there?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "It won't be easy to begin with,[XENO:n ]\nbut we'll be on our feet in no time.[XENO:wait wait=key ][System:PageBreak ]As long as we stick together.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The beginning will be tough, but[XENO:n ]we'll manage once we get used to it.[XENO:wait wait=key ][System:PageBreak ]We'll get through it together.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "It's still a way to go. We've gotta[XENO:n ]\ngo past the Giant God's Leg first.[XENO:wait wait=key ][System:PageBreak ]Tephra Cave's supposed to be[XENO:n ]\nan amazing place, baby![XENO:wait wait=key ][System:PageBreak ]En...?[XENO:n ]\nAre you sure you wanna go?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Beyond the Giant God's Leg[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I've heard there's a place with[XENO:n ]a wonderful view in a cave called Tephra Cave.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]En...[XENO:n ]Are you really sure about this?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,12 +48,12 @@
     {
       "$id": 8,
       "style": 126,
-      "name": "I know.[XENO:wait wait=key ][System:PageBreak ]But as long as you and me are[XENO:n ]\ntogether, we're unstoppable![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I suppose so[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But as long as we're together, I'll[XENO:n ]be happy wherever we are.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "We are![XENO:wait wait=key ][System:PageBreak ]Let's go, Pepii.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Me too.[XENO:wait wait=key ][System:PageBreak ]Come on, let's go.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "She was a good person.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We've lost a good person.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -83,7 +83,7 @@
     {
       "$id": 15,
       "style": 126,
-      "name": "There is n% %ne left but me.[XENO:wait wait=key ][System:PageBreak ]I &m d%%med t% live %ut my[XENO:n ]\nd&ys &l%ne...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There is n% %ne left but me.[XENO:wait wait=key ][System:PageBreak ]I &l%ne will live[XENO:n ]\nf%rever...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -93,7 +93,7 @@
     {
       "$id": 17,
       "style": 126,
-      "name": "[XENO:type type=anger ]Kiroro, wait![XENO:wait wait=key ][System:PageBreak ]Don't leave me![XENO:wait wait=key ][System:PageBreak ]Come baaaaaack![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Kiroro, wait![XENO:wait wait=key ][System:PageBreak ]Don't leave me behind![XENO:wait wait=key ][System:PageBreak ]Aaaah!![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

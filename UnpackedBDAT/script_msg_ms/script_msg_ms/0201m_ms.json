@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "That's the two Clear Almonds.[XENO:wait wait=key ][System:PageBreak ]We'd better get them back quickly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We've collected two Clear Almonds.[XENO:wait wait=key ][System:PageBreak ]They must be having trouble, so let's deliver them quickly.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "That makes two Bright Figs.[XENO:wait wait=key ][System:PageBreak ]These should solve the problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Two Bright Figs now, huh?[XENO:wait wait=key ][System:PageBreak ]I hope that's enough to solve the problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 126,
-      "name": "Hey, Shulk! I found something![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Shulk, look! There's something here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,12 +58,12 @@
     {
       "$id": 10,
       "style": 126,
-      "name": "Hmmm... I've no idea.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm... What could it be?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "...All right.\nI'll just poke it and see what happens.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Right, maybe we'll find out if we touch it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,

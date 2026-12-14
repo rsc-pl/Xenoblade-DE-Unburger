@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Rein...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rein[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,17 +23,17 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah. But just hold on a minute.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah![XENO:n ]\nBut before we do[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "What is it, Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's about the Monado. I'd like to ask[XENO:n ]\nyour permission to use it a little longer.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]About the Monado...[XENO:n ]\nCould you lend it to me for a while?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,62 +43,62 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Dunban-san used this sword before. But...[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You were the one wielding this sword, Dunban-san.[XENO:n ]\nBut[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]But...I need it to achieve my goal. So...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]I need this sword now.[XENO:n ]\nSo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT18 ]Don't sweat it.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT18 ]Ha ha ha![XENO:n ]\nCome on, Shulk.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You are far more skilful at wielding[XENO:n ]\nthat thing than I ever was.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You're much better at wielding the Monado[XENO:n ]\nthan I ever was![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Keep it. It's yours.[XENO:n ]\nBesides, I have a new sword.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Besides, I've got this blade now.[XENO:n ]\nI wouldn't know what to do if you gave it back.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]That old coot had the decency to forge this for me.[XENO:n ]\nI owe it to him to make the most of it![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]That money-grubber charged me a fortune.[XENO:n ]\nI've got to use it till I get my money's worth![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Dunban-san...[XENO:wait wait=key ][XENO:del del=dhis ]"
+      "name": "Dunban-san[XENO:line ][XENO:wait wait=key ][XENO:del del=dhis ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You've fought your way this far. That is proof[XENO:n ]\nenough the Monado has accepted you.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You've fought your way this far[XENO:line ][XENO:n ]\nIsn't that proof that the Monado chose you?[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Don't take my word for it.[XENO:n ]\nBelieve in yourself, Shulk.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "That's what I think.[XENO:n ]\nHave some faith in yourself, Shulk.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Believe in myself?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Faith in myself[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Never lying down, never giving up.[XENO:n ]\nThat's our pride and strength as Homs.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We won't just sit there and let them eat us[XENO:line ][XENO:n ]\nThat's our strength as Homs.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "And we have to make sure those[XENO:n ]\nmetal monsters know it.[XENO:act act=EVT3 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's show them[XENO:n ]\njust how strong we are.[XENO:act act=EVT3 ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -108,7 +108,7 @@
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Time to move, people. This Prison Island Shulk[XENO:n ]\nsaw in his vision isn't getting any closer.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Come on, let's go![XENO:n ]\nTo Prison Island, the place you saw in your vision![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

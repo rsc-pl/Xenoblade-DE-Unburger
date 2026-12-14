@@ -63,7 +63,7 @@
     {
       "$id": 11,
       "style": 15,
-      "name": "Aggro and Positioning"
+      "name": "Hate and Positioning"
     },
     {
       "$id": 12,
@@ -93,7 +93,7 @@
     {
       "$id": 17,
       "style": 15,
-      "name": "Changing Targets and Orders"
+      "name": "Changing Targets and Giving Orders"
     },
     {
       "$id": 18,
@@ -223,7 +223,7 @@
     {
       "$id": 43,
       "style": 15,
-      "name": "Character Skills Tips"
+      "name": "Character Skill Tips"
     },
     {
       "$id": 44,
@@ -418,7 +418,7 @@
     {
       "$id": 82,
       "style": 15,
-      "name": "Hint: Interfering Monsters"
+      "name": "Hint: Monster Interference"
     },
     {
       "$id": 83,
@@ -528,7 +528,7 @@
     {
       "$id": 104,
       "style": 15,
-      "name": "Event Theatre"
+      "name": "Event Theater"
     },
     {
       "$id": 105,
@@ -718,7 +718,7 @@
     {
       "$id": 142,
       "style": 29,
-      "name": "Watch out for forced dismounts caused by monster attacks!"
+      "name": "Watch out: Monster attacks can force you to dismount!"
     },
     {
       "$id": 143,
@@ -728,12 +728,12 @@
     {
       "$id": 144,
       "style": 109,
-      "name": "If a monster attacks you or inflicts\na debuff, you will be [System:Color name=arts_sp ]forcibly\ndismounted from the Ether Jet[/System:Color]."
+      "name": "Monster attacks or debuffs will\n[System:Color name=arts_sp ]force you to dismount\nfrom the Ether Jet[/System:Color]."
     },
     {
       "$id": 145,
       "style": 109,
-      "name": "You cannot ride the Ether Jet\nwhile [System:Color name=arts_sp ]being targeted\nby a monster[/System:Color], so be careful."
+      "name": "You cannot mount the Ether Jet\nwhile [System:Color name=arts_sp ]a monster is targeting you[/System:Color],\nso be careful."
     },
     {
       "$id": 146,
@@ -743,7 +743,7 @@
     {
       "$id": 147,
       "style": 109,
-      "name": "After obtaining the Ether Jet in the main game,\nit will also become [System:Color name=arts_sp ]usable in “Future Connected”[/System:Color]."
+      "name": "Once you obtain the Ether Jet in the main game,\n[System:Color name=arts_sp ]you can use it in “Future Connected” too[/System:Color]."
     },
     {
       "$id": 148,
@@ -818,22 +818,22 @@
     {
       "$id": 162,
       "style": 109,
-      "name": "There are [System:Color name=arts_sp ]Score Attack[/System:Color] and [System:Color name=arts_sp ]Battle Race[/System:Color] events.\nDo well in each to receive\n[System:Color name=arts_sp ]wonderful prizes[/System:Color]."
+      "name": "There are [System:Color name=arts_sp ]Score Attack[/System:Color] and [System:Color name=arts_sp ]Battle Race[/System:Color] events.\nDo well in each to earn\n[System:Color name=arts_sp ]wonderful prizes[/System:Color]."
     },
     {
       "$id": 163,
       "style": 29,
-      "name": "Earn good results in the Nopon Grand Prix to obtain new equipment."
+      "name": "Perform well in the Nopon Grand Prix to earn new equipment."
     },
     {
       "$id": 164,
       "style": 109,
-      "name": "Fulfill the various [System:Color name=arts_sp ]reward requirements[/System:Color]\nset for each course to obtain [System:Color name=arts_sp ]new\nequipment exclusive to each character[/System:Color]."
+      "name": "Meet the various [System:Color name=arts_sp ]reward requirements[/System:Color]\nfor each course to obtain [System:Color name=arts_sp ]new equipment\nexclusive to each character[/System:Color]."
     },
     {
       "$id": 165,
       "style": 109,
-      "name": "When your entire outfit uses [System:Color name=arts_sp ]the same series[/System:Color]\nof [System:Color name=arts_sp ]new equipment[/System:Color], a special effect increases\n[System:Color name=arts_sp ]acceleration speed[/System:Color] and [System:Color name=arts_sp ]boost speed[/System:Color].\n[System:Color name=red_ex ]※This also applies in “Future Connected.”[/System:Color]"
+      "name": "Wear [System:Color name=arts_sp ]new equipment[/System:Color] from [System:Color name=arts_sp ]the same series[/System:Color] in every slot\nto gain a special effect that raises [System:Color name=arts_sp ]acceleration speed[/System:Color]\nand [System:Color name=arts_sp ]boost speed[/System:Color].\n[System:Color name=red_ex ]※This also applies in “Future Connected.”[/System:Color]"
     },
     {
       "$id": 166,
@@ -843,17 +843,17 @@
     {
       "$id": 167,
       "style": 109,
-      "name": "In Score Attack, earn as many [System:Color name=arts_sp ]points[/System:Color]\nas possible [System:Color name=arts_sp ]within the time limit[/System:Color]\nwhile making your way to the GOAL."
+      "name": "In Score Attack, head for the GOAL\n[System:Color name=arts_sp ]within the time limit[/System:Color] while earning\nas many [System:Color name=arts_sp ]points[/System:Color] as possible."
     },
     {
       "$id": 168,
       "style": 109,
-      "name": "Touch the [System:Color name=arts_sp ]Ether Ore[/System:Color]\nscattered around the course\nto destroy it and add to your score."
+      "name": "Break the [System:Color name=arts_sp ]Ether Ore[/System:Color] scattered\naround the course by running into it\nto increase your score."
     },
     {
       "$id": 169,
       "style": 109,
-      "name": "You must pass through every [System:Color name=arts_sp ]checkpoint[/System:Color] marked [System:Color name=arts_sp ]NEXT[/System:Color]\n[System:Color name=arts_sp ]in the correct order[/System:Color].\n(The time limit is extended slightly when you pass one.)"
+      "name": "Pass through every [System:Color name=arts_sp ]NEXT[/System:Color]-marked [System:Color name=arts_sp ]checkpoint[/System:Color]\n[System:Color name=arts_sp ]in the correct order[/System:Color].\n(Passing one extends the time limit slightly.)"
     },
     {
       "$id": 170,
@@ -863,7 +863,7 @@
     {
       "$id": 171,
       "style": 109,
-      "name": "Time Limit:\nScore Attack ends when the count reaches\n[System:Color name=arts_sp ]00:00.00[/System:Color]."
+      "name": "Time Limit:\nScore Attack ends when the timer reaches\n[System:Color name=arts_sp ]00:00.00[/System:Color]."
     },
     {
       "$id": 172,
@@ -908,7 +908,7 @@
     {
       "$id": 180,
       "style": 109,
-      "name": "[System:Color name=arts_sp ]Large Ether Ore[/System:Color] awards [System:Color name=arts_sp ]more points[/System:Color] than\nSmall Ether Ore and [System:Color name=arts_sp ]reappears almost\nimmediately after being destroyed[/System:Color]."
+      "name": "[System:Color name=arts_sp ]Large Ether Ore[/System:Color] awards [System:Color name=arts_sp ]more points[/System:Color] than\nSmall Ether Ore and [System:Color name=arts_sp ]reappears immediately\nafter being destroyed[/System:Color]."
     },
     {
       "$id": 181,
@@ -938,12 +938,12 @@
     {
       "$id": 186,
       "style": 109,
-      "name": "[System:Color name=arts_sp ]Ether Ore[/System:Color] is also placed throughout\nBattle Race courses. Touch and destroy\nit to earn [System:Color name=arts_sp ]points[/System:Color] and [System:Color name=arts_sp ]Color Bonuses[/System:Color]."
+      "name": "[System:Color name=arts_sp ]Ether Ore[/System:Color] is also scattered throughout\nBattle Race courses. Run into it to break\nit and earn [System:Color name=arts_sp ]points[/System:Color] and [System:Color name=arts_sp ]Color Bonuses[/System:Color]."
     },
     {
       "$id": 187,
       "style": 109,
-      "name": "You must pass through every [System:Color name=arts_sp ]checkpoint[/System:Color] marked [System:Color name=arts_sp ]NEXT[/System:Color]\n[System:Color name=arts_sp ]in the correct order[/System:Color]."
+      "name": "Pass through every [System:Color name=arts_sp ]NEXT[/System:Color]-marked [System:Color name=arts_sp ]checkpoint[/System:Color]\n[System:Color name=arts_sp ]in the correct order[/System:Color]."
     },
     {
       "$id": 188,
@@ -963,7 +963,7 @@
     {
       "$id": 191,
       "style": 109,
-      "name": "Position and Time Gap:\nThe number to the left of the icon is your [System:Color name=arts_sp ]position[/System:Color],\nand the number to the right is your\n[System:Color name=arts_sp ]time gap from the character in first place[/System:Color]."
+      "name": "Position and Time Gap:\nThe number left of an icon shows the [System:Color name=arts_sp ]position[/System:Color],\nand the number to its right shows the\n[System:Color name=arts_sp ]time gap from the character in first place[/System:Color]."
     },
     {
       "$id": 192,
@@ -973,7 +973,7 @@
     {
       "$id": 193,
       "style": 109,
-      "name": "Boost Gauge Recovery:\nDestroying Large Ether Ore restores the boost gauge by\n[System:Color name=arts_sp ]30%[/System:Color]."
+      "name": "Boost Gauge Recovery:\nDestroying Large Ether Ore restores the Boost Gauge by\n[System:Color name=arts_sp ]30%[/System:Color]."
     },
     {
       "$id": 194,
@@ -988,17 +988,17 @@
     {
       "$id": 196,
       "style": 109,
-      "name": "In Battle Race, the [System:Color name=arts_sp ]route\nis up to you[/System:Color] until you\nreach each checkpoint."
+      "name": "In Battle Race,\n[System:Color name=arts_sp ]you can choose your own route[/System:Color]\nbetween checkpoints."
     },
     {
       "$id": 197,
       "style": 109,
-      "name": "Jump off cliffs to aim for shortcuts,\nsearch for routes that let you\ndestroy Ether Ore efficiently,\nand find [System:Color name=arts_sp ]your own route[/System:Color]."
+      "name": "Jump off cliffs to look for shortcuts,\nor find routes that let you\nbreak Ether Ore efficiently,\nand discover [System:Color name=arts_sp ]your own route[/System:Color]."
     },
     {
       "$id": 198,
       "style": 29,
-      "name": "Fulfill each course's reward requirements to earn rewards!"
+      "name": "Meet each course's reward requirements to earn rewards!"
     },
     {
       "$id": 199,
@@ -1008,27 +1008,27 @@
     {
       "$id": 200,
       "style": 109,
-      "name": "The first time you fulfill a reward requirement,\nyou receive a [System:Color name=arts_sp ]first-time bonus reward[/System:Color].\nFrom then on, you receive the [System:Color name=arts_sp ]base reward[/System:Color]."
+      "name": "The first time you meet a reward requirement,\nyou receive a [System:Color name=arts_sp ]first-time bonus reward[/System:Color].\nFrom then on, you receive the [System:Color name=arts_sp ]base reward[/System:Color]."
     },
     {
       "$id": 201,
       "style": 29,
-      "name": "Choose a character whose stats suit you!"
+      "name": "Choose a character whose performance suits you!"
     },
     {
       "$id": 202,
       "style": 109,
-      "name": "In Nopon Grand Prix,\nthe main game's characters can be selected\nas [System:Color name=arts_sp ]playable characters[/System:Color]."
+      "name": "In Nopon Grand Prix, you can choose from\nthe main game’s leading characters\nas your [System:Color name=arts_sp ]playable character[/System:Color]."
     },
     {
       "$id": 203,
       "style": 109,
-      "name": "Each playable character has different characteristics\nand [System:Color name=arts_sp ]performance[/System:Color]."
+      "name": "Playable characters have their own traits\nand differ in [System:Color name=arts_sp ]performance[/System:Color]."
     },
     {
       "$id": 204,
       "style": 109,
-      "name": "More playable characters become\navailable as you progress\nthrough the [System:Color name=arts_sp ]main story[/System:Color]."
+      "name": "More playable characters become\navailable as you progress through\nthe [System:Color name=arts_sp ]main game's story[/System:Color]."
     },
     {
       "$id": 205,
@@ -1073,7 +1073,7 @@
     {
       "$id": 213,
       "style": 29,
-      "name": "Affects boost-gauge recovery speed and consumption."
+      "name": "Affects Boost Gauge recovery speed and consumption."
     },
     {
       "$id": 214,
@@ -1108,12 +1108,12 @@
     {
       "$id": 220,
       "style": 29,
-      "name": "New Courses Added: Valak Mountain"
+      "name": "Valak Snow Mountain: New Courses"
     },
     {
       "$id": 221,
       "style": 109,
-      "name": "The following [System:Color name=arts_sp ]new courses[/System:Color] set on\nValak Mountain have been added:\nScore Attack: [System:Color name=arts_sp ]Valak Slalom[/System:Color]\nBattle Race: [System:Color name=arts_sp ]Blizzard Enduro[/System:Color]"
+      "name": "The following [System:Color name=arts_sp ]new courses[/System:Color] on\nValak Snow Mountain were added:\nScore Attack: [System:Color name=arts_sp ]Valak Slalom[/System:Color]\nBattle Race: [System:Color name=arts_sp ]Blizzard Enduro[/System:Color]"
     },
     {
       "$id": 222,
@@ -1203,7 +1203,7 @@
     {
       "$id": 239,
       "style": 166,
-      "name": "The Noponjaa are surveyors from Frontier Village, split into red,\nblue and yellow teams. [System:Color name=arts_sp ]Recruit members of all three colours[/System:Color]\nto let Shulk's party use [System:Color name=arts_sp ]new special attacks[/System:Color] with the Noponjaa.\nMake sure to recruit them!"
+      "name": "The Noponjaa are surveyors based in Frontier Village, split into red,\nblue and yellow teams. [System:Color name=arts_sp ]Recruit members of all three colours[/System:Color]\nto let Shulk's party use [System:Color name=arts_sp ]new special attacks[/System:Color] with the Noponjaa.\nMake sure to recruit them!"
     },
     {
       "$id": 240,
@@ -1333,7 +1333,7 @@
     {
       "$id": 265,
       "style": 166,
-      "name": "An Extra Chance is likelier [System:Color name=arts_sp ]the more Noponjaa are at High Tension[/System:Color].\n\nAfter a Team Special, Shulk's party gains Tension,\nbut Noponjaa at High Tension return to normal."
+      "name": "An Extra Chance is more likely [System:Color name=arts_sp ]with more Noponjaa at High Tension[/System:Color].\n\nAfter a Team Special, Shulk's party gains Tension,\nbut Noponjaa at High Tension return to normal."
     },
     {
       "$id": 266,
@@ -1438,12 +1438,12 @@
     {
       "$id": 286,
       "style": 166,
-      "name": "[System:Color name=arts_sp ]Defeating Unique Monsters or Fogbeasts[/System:Color] may earn Arts Coins.\n(You always obtain one the first time you defeat a monster.)"
+      "name": "[System:Color name=arts_sp ]Defeating Unique Monsters or Fogbeasts[/System:Color] may earn Arts Coins.\n(You always receive Arts Coins the first time you defeat one.)"
     },
     {
       "$id": 287,
       "style": 166,
-      "name": "For Unique Monsters and Fogbeasts defeated before opening,\n[System:Color name=arts_sp ]their Arts Coins are already yours.[/System:Color]\n\nCheck your coin total at the Arts Manual Shop."
+      "name": "For Unique Monsters and Fogbeasts beaten before the shop opened,\n[System:Color name=arts_sp ]you already have their Arts Coins.[/System:Color]\n\nCheck your coin total at the Arts Manual Shop."
     },
     {
       "$id": 288,
@@ -1553,22 +1553,22 @@
     {
       "$id": 309,
       "style": 15,
-      "name": "Event Theatre"
+      "name": "Event Theater"
     },
     {
       "$id": 310,
       "style": 29,
-      "name": "About Event Theatre 1"
+      "name": "About Event Theater 1"
     },
     {
       "$id": 311,
       "style": 29,
-      "name": "About Event Theatre 2"
+      "name": "About Event Theater 2"
     },
     {
       "$id": 312,
       "style": 166,
-      "name": "[System:Color name=arts_sp ]Event Theatre[/System:Color] has been added to the title screen.\nYou can rewatch events you have already seen."
+      "name": "[System:Color name=arts_sp ]Event Theater[/System:Color] has been added to the title screen.\nYou can rewatch events you have already seen."
     },
     {
       "$id": 313,
@@ -1633,7 +1633,7 @@
     {
       "$id": 325,
       "style": 166,
-      "name": "People in this land also seem to have all sorts of troubles.\n\nCompleting quests earns money and rewards such as new equipment\ncolour variations suitable for Appearance."
+      "name": "People in this land also seem to have all sorts of troubles.\n\nCompleting quests earns money, new equipment colour variants\nfor Appearance, and other rewards."
     },
     {
       "$id": 326,
@@ -1663,7 +1663,7 @@
     {
       "$id": 331,
       "style": 109,
-      "name": "However, progress in related quests\nand the Ether Jet you obtained are retained.\nIf you [System:Color name=arts_sp ]return to Nintendo Switch 2 Edition,\nyou can continue from where you left off[/System:Color]."
+      "name": "However, progress in related quests\nand the Ether Jet you obtained are retained.\n[System:Color name=arts_sp ]Return to Nintendo Switch 2 Edition\nto continue where you left off[/System:Color]."
     },
     {
       "$id": 332,
@@ -1688,12 +1688,12 @@
     {
       "$id": 336,
       "style": 109,
-      "name": "While riding the Ether Jet, picking up\ncollection items in the field [System:Color name=arts_sp ]restores\na small amount of the boost gauge[/System:Color]."
+      "name": "While riding the Ether Jet, picking up\nCollection Items in the field [System:Color name=arts_sp ]restores\na small amount of the Boost Gauge[/System:Color]."
     },
     {
       "$id": 337,
       "style": 109,
-      "name": "Pick them up [System:Color name=arts_sp ]before the boost gauge is depleted[/System:Color]\nto make exploration more comfortable."
+      "name": "Pick them up [System:Color name=arts_sp ]before the Boost Gauge runs out[/System:Color]\nfor smoother exploration."
     },
     {
       "$id": 338,
@@ -1708,7 +1708,7 @@
     {
       "$id": 340,
       "style": 109,
-      "name": "Open the [System:Color name=arts_sp ]Main Menu[/System:Color] and press [ML:icon icon=btn_y ] to enter.\n(You can also enter through the Nopon Assistant\nnear Zokhed Pass on Valak Mountain.)"
+      "name": "Open the [System:Color name=arts_sp ]Main Menu[/System:Color] and press [ML:icon icon=btn_y ] to enter.\n(You can also enter via the Nopon Assistant\nnear Zokhed Pass on Valak Snow Mountain.)"
     },
     {
       "$id": 341,

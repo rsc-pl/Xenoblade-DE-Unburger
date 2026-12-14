@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "Do you want to make a trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Will you trade with me?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "This is amazing!\n[XENO:wait wait=key ][System:PageBreak ]Let's see[XENO:line ]I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is amazing!\n[XENO:wait wait=key ][System:PageBreak ]I know[XENO:line ]I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 126,
-      "name": "You would like to trade, you say?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you be willing to trade with me?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -98,7 +98,7 @@
     {
       "$id": 18,
       "style": 126,
-      "name": "In that case, I'll see you later.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, I'll be off now.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -123,7 +123,7 @@
     {
       "$id": 23,
       "style": 126,
-      "name": "Th[XENO:line ]this is...!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Th[XENO:line ]this is!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -133,7 +133,7 @@
     {
       "$id": 25,
       "style": 126,
-      "name": "So you want to trade, do you?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, here to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
@@ -143,7 +143,7 @@
     {
       "$id": 27,
       "style": 126,
-      "name": "See you next time, yeah?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "See you next time!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
@@ -183,7 +183,7 @@
     {
       "$id": 35,
       "style": 126,
-      "name": "What's this!?\n[XENO:wait wait=key ][System:PageBreak ]This makes it look like[XENO:n ]I'm the one coming out ahead!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's this?!\n[XENO:wait wait=key ][System:PageBreak ]Why, I'm the one[XENO:n ]coming out ahead!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -208,7 +208,7 @@
     {
       "$id": 40,
       "style": 126,
-      "name": "You want to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, a trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
@@ -223,7 +223,7 @@
     {
       "$id": 43,
       "style": 126,
-      "name": "So you're here to trade.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
@@ -248,7 +248,7 @@
     {
       "$id": 48,
       "style": 126,
-      "name": "Well then, I bid you farewell.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you'll excuse me.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
@@ -258,7 +258,7 @@
     {
       "$id": 50,
       "style": 126,
-      "name": "[XENO:type type=think ]Wh[XENO:line ][XENO:n ]what is this[XENO:line ]\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this hardly makes for[XENO:n ]an equal trade[XENO:line ]\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]W[XENO:line ][XENO:n ]what is this[XENO:line ]\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this hardly counts[XENO:n ]as a fair trade[XENO:line ]\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
@@ -273,7 +273,7 @@
     {
       "$id": 53,
       "style": 126,
-      "name": "Oh my![XENO:n ]I feel terrible accepting this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh my![XENO:n ]I feel bad taking something like this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
@@ -303,7 +303,7 @@
     {
       "$id": 59,
       "style": 126,
-      "name": "Oh my![XENO:n ]I feel terrible accepting this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh my![XENO:n ]I feel bad taking something like this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 60,
@@ -323,7 +323,7 @@
     {
       "$id": 63,
       "style": 126,
-      "name": "Let's do it again sometime!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's trade again!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 64,
@@ -338,7 +338,7 @@
     {
       "$id": 66,
       "style": 126,
-      "name": "Well then, I bid you farewell.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you'll excuse me.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 67,
@@ -388,7 +388,7 @@
     {
       "$id": 76,
       "style": 126,
-      "name": "A trade-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's trade-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 77,
@@ -403,7 +403,7 @@
     {
       "$id": 79,
       "style": 126,
-      "name": "Trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 80,
@@ -418,7 +418,7 @@
     {
       "$id": 82,
       "style": 126,
-      "name": "Trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 83,
@@ -468,7 +468,7 @@
     {
       "$id": 92,
       "style": 126,
-      "name": "Yay!\n[XENO:wait wait=key ][System:PageBreak ]I'll give you this-mo~!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-yaaay!\n[XENO:wait wait=key ][System:PageBreak ]I'll give you this-mo~!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 93,
@@ -513,7 +513,7 @@
     {
       "$id": 101,
       "style": 126,
-      "name": "Marvellous-mo!\n[XENO:wait wait=key ][System:PageBreak ]Well then[XENO:line ]this marvellous thing[XENO:n ]is yours too-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Amaaaazing-mo!\n[XENO:wait wait=key ][System:PageBreak ]Well then[XENO:line ]you can have this amaaaazing[XENO:n ]thing too-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 102,
@@ -528,7 +528,7 @@
     {
       "$id": 104,
       "style": 126,
-      "name": "Mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo-mo-mo-mo-mo-mo-mo-mo-mo!!!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo-mo-mo-mo-mo-mo-mo-moooo!!!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 105,
@@ -543,7 +543,7 @@
     {
       "$id": 107,
       "style": 126,
-      "name": "[XENO:type type=anger ]Hngooooo!!\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this is what I was waiting for-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Fungoooooo!!\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this is what I've been waiting for-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 108,
@@ -568,7 +568,7 @@
     {
       "$id": 112,
       "style": 126,
-      "name": "A trade-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's trade-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 113,
@@ -583,7 +583,7 @@
     {
       "$id": 115,
       "style": 126,
-      "name": "Trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 116,
@@ -598,7 +598,7 @@
     {
       "$id": 118,
       "style": 126,
-      "name": "Trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade-mo?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 119,
@@ -648,7 +648,7 @@
     {
       "$id": 128,
       "style": 126,
-      "name": "Yay!\n[XENO:wait wait=key ][System:PageBreak ]I'll give you this-mo~!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-yaaay!\n[XENO:wait wait=key ][System:PageBreak ]I'll give you this-mo~!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 129,
@@ -693,7 +693,7 @@
     {
       "$id": 137,
       "style": 126,
-      "name": "Marvellous-mo!\n[XENO:wait wait=key ][System:PageBreak ]Well then[XENO:line ]this marvellous thing[XENO:n ]is yours too-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Amaaaazing-mo!\n[XENO:wait wait=key ][System:PageBreak ]Well then[XENO:line ]you can have this amaaaazing[XENO:n ]thing too-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 138,
@@ -708,7 +708,7 @@
     {
       "$id": 140,
       "style": 126,
-      "name": "Mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo-mo-mo-mo-mo-mo-mo-mo-mo!!!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo[XENO:line ]?\n[XENO:wait wait=key ][System:PageBreak ]Mo-mo-mo-mo-mo-mo-mo-mo-mo-moooo!!!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 141,
@@ -723,7 +723,7 @@
     {
       "$id": 143,
       "style": 126,
-      "name": "[XENO:type type=anger ]Hngooooo!!\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this is what I was waiting for-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Fungoooooo!!\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this is what I've been waiting for-mo!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 144,
@@ -733,7 +733,7 @@
     {
       "$id": 145,
       "style": 126,
-      "name": "Do you want to make a trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Will you trade with me?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 146,
@@ -753,7 +753,7 @@
     {
       "$id": 149,
       "style": 126,
-      "name": "This is amazing!\n[XENO:wait wait=key ][System:PageBreak ]Let's see[XENO:line ]I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is amazing!\n[XENO:wait wait=key ][System:PageBreak ]I know[XENO:line ]I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 150,
@@ -763,7 +763,7 @@
     {
       "$id": 151,
       "style": 126,
-      "name": "You would like to trade, you say?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you be willing to trade with me?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 152,
@@ -818,7 +818,7 @@
     {
       "$id": 162,
       "style": 126,
-      "name": "In that case, I'll see you later.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, I'll be off now.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 163,
@@ -843,7 +843,7 @@
     {
       "$id": 167,
       "style": 126,
-      "name": "Th[XENO:line ]this is...!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Th[XENO:line ]this is!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 168,
@@ -853,7 +853,7 @@
     {
       "$id": 169,
       "style": 126,
-      "name": "So you want to trade, do you?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, here to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 170,
@@ -863,7 +863,7 @@
     {
       "$id": 171,
       "style": 126,
-      "name": "See you next time, yeah?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "See you next time!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 172,
@@ -903,7 +903,7 @@
     {
       "$id": 179,
       "style": 126,
-      "name": "What's this!?\n[XENO:wait wait=key ][System:PageBreak ]This makes it look like[XENO:n ]I'm the one coming out ahead!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's this?!\n[XENO:wait wait=key ][System:PageBreak ]Why, I'm the one[XENO:n ]coming out ahead!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 180,
@@ -928,7 +928,7 @@
     {
       "$id": 184,
       "style": 126,
-      "name": "You want to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, a trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 185,
@@ -943,7 +943,7 @@
     {
       "$id": 187,
       "style": 126,
-      "name": "So you're here to trade.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 188,
@@ -968,7 +968,7 @@
     {
       "$id": 192,
       "style": 126,
-      "name": "I look forward to seeing you again.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you'll excuse me.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 193,
@@ -978,22 +978,22 @@
     {
       "$id": 194,
       "style": 126,
-      "name": "[XENO:type type=think ]Wh[XENO:line ]what is this[XENO:line ]\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this hardly makes for[XENO:n ]an equal trade[XENO:line ]\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]W[XENO:line ]what is this[XENO:line ]\n[XENO:wait wait=key ][System:PageBreak ]Th[XENO:line ]this hardly counts[XENO:n ]as a fair trade[XENO:line ]\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 195,
       "style": 126,
-      "name": "Until next time then.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, I'll be off now.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 196,
       "style": 126,
-      "name": "Swap with me!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You'll trade with me, will you?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 197,
       "style": 126,
-      "name": "Oh my![XENO:n ]I feel terrible accepting this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh my![XENO:n ]I feel bad taking something like this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 198,
@@ -1023,7 +1023,7 @@
     {
       "$id": 203,
       "style": 126,
-      "name": "Oh my![XENO:n ]I feel terrible accepting this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh my![XENO:n ]I feel bad taking something like this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 204,
@@ -1043,7 +1043,7 @@
     {
       "$id": 207,
       "style": 126,
-      "name": "Let's do it again sometime!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's trade again!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 208,
@@ -1058,7 +1058,7 @@
     {
       "$id": 210,
       "style": 126,
-      "name": "Well then, I bid you farewell.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you'll excuse me.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 211,
@@ -1093,7 +1093,7 @@
     {
       "$id": 217,
       "style": 126,
-      "name": "Do you want to make a trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Will you trade with me?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 218,
@@ -1113,7 +1113,7 @@
     {
       "$id": 221,
       "style": 126,
-      "name": "This is amazing!\n[XENO:wait wait=key ][System:PageBreak ]Let's see[XENO:line ]I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is amazing!\n[XENO:wait wait=key ][System:PageBreak ]I know[XENO:line ]I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 222,
@@ -1123,7 +1123,7 @@
     {
       "$id": 223,
       "style": 126,
-      "name": "You would like to trade, you say?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you be willing to trade with me?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 224,
@@ -1178,7 +1178,7 @@
     {
       "$id": 234,
       "style": 126,
-      "name": "In that case, I'll see you later.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, I'll be off now.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 235,
@@ -1203,7 +1203,7 @@
     {
       "$id": 239,
       "style": 126,
-      "name": "Th[XENO:line ]this is...!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Th[XENO:line ]this is!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 240,
@@ -1213,7 +1213,7 @@
     {
       "$id": 241,
       "style": 126,
-      "name": "So you want to trade, do you?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, here to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 242,
@@ -1223,7 +1223,7 @@
     {
       "$id": 243,
       "style": 126,
-      "name": "See you next time, yeah?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "See you next time!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 244,
@@ -1263,7 +1263,7 @@
     {
       "$id": 251,
       "style": 126,
-      "name": "What's this!?\n[XENO:wait wait=key ][System:PageBreak ]This makes it look like[XENO:n ]I'm the one coming out ahead!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's this?!\n[XENO:wait wait=key ][System:PageBreak ]Why, I'm the one[XENO:n ]coming out ahead!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 252,
@@ -1288,7 +1288,7 @@
     {
       "$id": 256,
       "style": 126,
-      "name": "You want to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, a trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 257,
@@ -1303,7 +1303,7 @@
     {
       "$id": 259,
       "style": 126,
-      "name": "So you're here to trade.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 260,
@@ -1318,7 +1318,7 @@
     {
       "$id": 262,
       "style": 126,
-      "name": "So you're here to trade.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Would you like to trade?\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 263,
@@ -1328,7 +1328,7 @@
     {
       "$id": 264,
       "style": 126,
-      "name": "Well then, I bid you farewell.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you'll excuse me.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 265,
@@ -1353,7 +1353,7 @@
     {
       "$id": 269,
       "style": 126,
-      "name": "Oh my![XENO:n ]I feel terrible accepting this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh my![XENO:n ]I feel bad taking something like this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 270,
@@ -1383,7 +1383,7 @@
     {
       "$id": 275,
       "style": 126,
-      "name": "Oh my![XENO:n ]I feel terrible accepting this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh my![XENO:n ]I feel bad taking something like this.\n[XENO:wait wait=key ][System:PageBreak ]Well, perhaps I'll give you this too.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 276,
@@ -1403,7 +1403,7 @@
     {
       "$id": 279,
       "style": 126,
-      "name": "Let's do it again sometime!\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's trade again!\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 280,
@@ -1418,7 +1418,7 @@
     {
       "$id": 282,
       "style": 126,
-      "name": "Well then, I bid you farewell.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you'll excuse me.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 283,
@@ -1473,7 +1473,7 @@
     {
       "$id": 293,
       "style": 126,
-      "name": "Well, well[XENO:line ][XENO:n ]\nI've received quite a fine thing here.\n[XENO:wait wait=key ][System:PageBreak ]Here's a little extra.\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, well[XENO:line ][XENO:n ]\nwhat a splendid thing you've given me.\n[XENO:wait wait=key ][System:PageBreak ]Here's a little extra.\n[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 294,

@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Fiorung![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]No...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]N-No[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,22 +43,22 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Y-yes... The silver Machine God Soldier...[XENO:n ]\nFiorung... They really were inside the fortress.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-Yes[XENO:line ][XENO:n ]\nThe silver Machine God Soldier[XENO:line ] Fiorung[XENO:n ]\nwas definitely inside the fortress.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]All right. At least we know what to expect.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I see. At least[XENO:n ]\nwe know that for sure now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT1 ]So Fiorung is inside.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT1 ](Yes[XENO:line ][XENO:n ]\nFiorung is in there.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]I can't let that vision come true.[XENO:n ]\nI have to save her![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](I won't let that vision come true.[XENO:n ]\nI'll save her[XENO:line ] no matter what!)[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

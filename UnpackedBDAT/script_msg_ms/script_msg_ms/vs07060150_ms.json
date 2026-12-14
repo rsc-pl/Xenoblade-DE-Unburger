@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -38,27 +38,27 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk, we looked all over for you.[XENO:n ]\nThought you'd been eaten by the forest![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Shulk, there you are![XENO:n ]\nYou were taking so long I got worried.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Sorry. A monster called a Telethia attacked me.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]Sorry.[XENO:n ]\nThese monsters called Telethia attacked me.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But thanks to Alviss, I managed to drive it away.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]But thanks to Alviss, I managed to fend them off.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Alviss? Who's that?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Alviss[XENO:line ]?[XENO:n ]\nWho's that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I'll introduce you. He's the one that...[XENO:wait wait=key ]"
+      "name": "I'll introduce you. He's right[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 11,
@@ -68,67 +68,67 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "There's no one here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]I'm telling you, he was right here.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]No, he was right here a moment ago.[XENO:n ]\nHonestly![XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "He even taught me how to unlock[XENO:n ]\na new power from the Monado.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He even showed me a new power of the Monado[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Just you and me, Shulk.[XENO:wait wait=key ]"
+      "name": "Since I got here,[XENO:wait wait=key ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Ain't no one else around.[XENO:wait wait=key ]"
+      "name": "you've been on your own, you know.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]You probably passed out from[XENO:n ]\ndehydration and dreamt this guy up.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ][XENO:line ]Don't tell me you've been napping?[XENO:wait wait=key ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]Come on. Wait 'till the others hear this.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ]And now you're trying to cover it up[XENO:n ]\nwith some story about a monster attack, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]No, Rein! Believe me![XENO:n ]\nHe really was there![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]No, Rein! Believe me![XENO:n ]\nHe really was here![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]OK, OK. I believe you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]All right, all right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]And while you were having fun with your imaginary[XENO:n ]\nfriend, did you find any ether crystals?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]So let's say this Al-whatever guy[XENO:n ]\nwandered off while you were napping.[XENO:n ]\nWhat about the ether crystals we need?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Yes. Good quality ones too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, I've got them right here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Perfect. Come on. We should[XENO:n ]\nhurry them back to Carna.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Okay, that's a relief.[XENO:n ]\nCome on, let's head back.[XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Hang around here long enough and[XENO:n ]\nwe'll get whacked by an imaginary beast![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Stay out here all on your own[XENO:n ]\nand you really will get attacked by monsters![XENO:n ]\nHa ha ha![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -138,7 +138,7 @@
     {
       "$id": 26,
       "style": 125,
-      "name": "Alviss... Just who is he?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Alviss[XENO:line ][XENO:n ]\nWho[XENO:line ] is he really[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

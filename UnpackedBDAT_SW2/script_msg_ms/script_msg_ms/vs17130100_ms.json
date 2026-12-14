@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Aren't you scared?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]No doubts, then?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]I would be lying if I said no.[XENO:wait wait=key ][XENO:act act=EVT_EXT12 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]I'd be lying if I said I had none.[XENO:wait wait=key ][XENO:act act=EVT_EXT12 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Agreed. We know what we're fighting for.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ][XENO:n ]\nThere's only one thing for us to do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,17 +48,17 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Oh, sorry. I just got caught up in the moment.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No, sorry.[XENO:n ]\nSeems that was a silly question to ask you lot.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Dunban-san.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dunban-san[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Right! Let's go! Time to seize our destiny![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Right! Let's go![XENO:n ]\nLet's seize our future![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     }
   ]
 }

@@ -23,22 +23,22 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]These are Inquisitors?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]These men[XENO:line ][XENO:n ]\nInquisitors[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "What is this?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What is happening here?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]More of them![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Tch![XENO:n ]\nThere are more of them?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Wait. This is His Highness Kallian.[XENO:n ]\nOlder brother to Her Highness Melia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Wait. This is His Highness Kallian,[XENO:n ]\nHer Highness Melia's older brother.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "Do not concern yourself, Your Highness.[XENO:n ]\nThe matter appears to have been resolved.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Do not be alarmed.[XENO:n ]\nIt seems the matter is settled, and everyone is safe.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,17 +58,17 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I foresaw the danger.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I foresaw the danger they were in.[XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "I rushed here but seemed[XENO:n ]\nto have missed the fun.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "I hurried over,[XENO:n ]\nonly to find those men[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]They do not look like mere thieves.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]They don't look like ordinary bandits[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,42 +78,42 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "A group of assassins long devoted[XENO:n ]\nto the imperial family.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A group of assassins said to have supported[XENO:n ]\nthe imperial family from the shadows throughout its history.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Ridiculous. The Giant God Order is a mere...[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Absurd! The Giant God Order is merely[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Myth.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]A rumor.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The Giant God Order existed long ago.[XENO:n ]\nI, like many others, believed they had long since died out.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The Giant God Order dates back to ancient times.[XENO:n ]\nI too thought their bloodline had died out.[XENO:wait wait=key ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Yet here they are before us.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "But they do exist,[XENO:n ]\nand they tried to kill Shulk and the others.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Is Father aware of this?![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Does Father know about this?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "I suspect he knows very little.[XENO:wait wait=key ]"
+      "name": "I doubt that he does.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]He may not even be aware of their existence.[XENO:n ]\nThey live amongst the shadows.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Even His Majesty probably has no idea[XENO:n ]\nthat they still exist.[XENO:wait wait=key ]"
     },
     {
       "$id": 22,
@@ -123,57 +123,57 @@
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]But that does not explain why[XENO:n ]\nthey would attack these people.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]But why?[XENO:n ]\nFor such people to attack them[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Wait, could that have been...[XENO:wait wait=key ]"
+      "name": "Surely not[XENO:line ]?![XENO:wait wait=key ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "No! There's no way![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, that cannot be[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Kallian-san! Melia is in danger![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Kallian-san![XENO:n ]\nMelia is in danger![XENO:wait wait=key ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "She'll be killed at an altar[XENO:n ]\nif we don't find her soon![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't know where it is, but I saw what looked like an altar.[XENO:n ]\nShe's going to be killed there![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Killed?! How can you be so sure?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]What?![XENO:n ]\nHow can you possibly say that?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "Shulk and I share the same gift.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk has the same power I do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]With Seer-dono? Which would mean that...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Like you, Seer-dono?[XENO:n ]\n[XENO:line ]Then, surely...![XENO:wait wait=key ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "You can see the future?![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "He can see it too? The future?![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]That's why we have to find her![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]So please,[XENO:n ]\nlet us go to Melia.[XENO:wait wait=key ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "Now![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All of us![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

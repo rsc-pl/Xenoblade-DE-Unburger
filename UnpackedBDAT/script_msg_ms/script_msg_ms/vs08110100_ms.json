@@ -18,22 +18,22 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "If I am to lead the High Entia[XENO:n ]\ndespite my mixed heritage...[XENO:wait wait=key ]"
+      "name": "[XENO:line ]If I am to rule the High Entia[XENO:n ]\nas someone of mixed Homs blood,[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "If I am to succeed the throne, then[XENO:n ]\nI accept what must be done.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "and if I wish to claim the throne,[XENO:n ]\nI believe I must take this path.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "I expect nothing less of my successor.[XENO:wait wait=key ]"
+      "name": "Indeed, my successor.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "The path to greatness is fraught with danger.[XENO:n ]\nThis shall be your statement to Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "As one who will rule the High Entia,[XENO:n ]\nyou must show the Giant God Realm[XENO:n ]\nthat a shortcut is not an easy road.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,12 +43,12 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]You are not fit to be Empress. Not now, not ever.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Your investiture shall never come to pass[XENO:line ])[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:line len=2 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

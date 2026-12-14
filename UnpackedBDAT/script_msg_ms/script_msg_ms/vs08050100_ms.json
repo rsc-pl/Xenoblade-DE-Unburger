@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Melia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I cannot speak now.[XENO:n ]\nBut I shall fulfil my promise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ][XENO:line ]Please, don't ask me anything for now.[XENO:n ]\nI will guide you to Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I will arrange for an audience[XENO:n ]\nwith the Emperor.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]There are formalities to go through[XENO:n ]\nbefore I can see His Majesty.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 5,
@@ -38,32 +38,32 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We won't move an inch. Trust me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I'll wait.[XENO:n ]\nIf that's what you ask of me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]My thanks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ][XENO:line ]Thank you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]' Melia-sama', he says.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Melia-sama, huh[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Shulk, you thinking the same as me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk,[XENO:n ]\ncould she be[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Whatever her position is here,[XENO:n ]\nMelia won't let us down.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Whatever her background,[XENO:n ]\nMelia is[XENO:line ] Melia.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "I'm sure you're right.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "I see[XENO:line ] You're right.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,7 +73,7 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "More of these guys?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Who are these guys?![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Brrr, it's freezing! I-I've never[XENO:n ]\nbeen this cold before! Brrrr![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Brr, it's freezing![XENO:n ]\nI-I've never been this cold before![XENO:n ]\nBrrrr![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It is to be expected. This climate is as different to your[XENO:n ]\nhome as it gets. It only snows this high up on the Giant God.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]No wonder.[XENO:n ]\nThere's nowhere this cold in the lower regions[XENO:n ]\nwhere the Homs live.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Riki hates cold places-mo~.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki hates cold places-moo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "This can't be nice for Riki. He's from Makna.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I know.[XENO:n ]\nMakna was warm too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]A little further down is Sword Valley, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We go down this way[XENO:n ]\nto Sword Valley, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Yes. But before then I must[XENO:n ]\nshow you something.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yes, but before that,[XENO:n ]\nthere's something I want to show you.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,22 +48,22 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]You, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Do you not see? That tall formation that[XENO:n ]\nlooks like a tower. Ruins, to be precise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Look, can you see it?[XENO:n ]\nThat tower-like structure over there.[XENO:n ]\n[XENO:line ]Well, technically it's a ruin.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "See it-mo! Taller than Frontier Village's tree-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can see it-mo![XENO:n ]\nLooks taller than the tree in Frontier Village-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "We can rest there. I'll explain everything then.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's head over there first.[XENO:n ]\nThen I'll explain.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

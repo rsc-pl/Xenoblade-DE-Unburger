@@ -13,67 +13,67 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "The people are fickle. No mask can[XENO:n ]\nhide that girl's contaminated blood.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]How foolish the people are.[XENO:n ]\nA single false mask, and they can act[XENO:n ]\nas if they'd forgotten all about that cursed blood[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Consort of Light, all the pieces are in place.[XENO:wait wait=key ]"
+      "name": "[XENO:line ]Your Highness, Consort of Light,[XENO:n ]\nall the pieces are in place.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Say the word and the captive Homs shall be no more.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "At your command,[XENO:n ]\nI will dispose of the Homs prisoners at once.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]The savage who discovers fire remains a savage.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Monado or no,[XENO:n ]\nthey're mere barbarians.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT6 ]Disappointed or not, His Highness[XENO:n ]\nwill turn a blind eye to their fate.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT6 ]Even if we do away with them in secret,[XENO:n ]\nHis Majesty will hardly concern himself.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "And their removal will deprive Melia[XENO:n ]\nof some powerful allies.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then[XENO:n ]\nMelia will have no one left to aid her.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "As you say.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Mother?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mother[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "It is this system of a High Entia Consort[XENO:n ]\nof Light and a Homs Consort of Shadow[XENO:n ]\nthat keeps tainting our noble blood.[XENO:wait wait=key ]"
+      "name": "Our noble blood continues to be tainted[XENO:n ]\nby this custom of a High Entia Consort of Light[XENO:n ]\nand a Homs Consort of Shadow.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "For how long must I suffer these Homs?![XENO:wait wait=key ]"
+      "name": "The Homs[XENO:line ][XENO:n ]\nLet them all die out![XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Go, Talco.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Go,[XENO:n ]\nTalco.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "As you wish.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Understood.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "That mask...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Who is that[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

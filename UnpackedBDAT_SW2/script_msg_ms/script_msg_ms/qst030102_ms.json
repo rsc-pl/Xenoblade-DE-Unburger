@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "The kit is missing. I could've sworn[XENO:n ]\nI saw one right here...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "The kit's gone.[XENO:n ]I'm sure it was loaded here before[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "That could be one explanation...[XENO:n ]\nI hope this turns out to be nothing.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "It's possible.[XENO:n ]Hmm, this is a problem[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -58,27 +58,27 @@
     {
       "$id": 10,
       "style": 126,
-      "name": "'Hersel'...I think? Maybe?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "'Hersel'... I think?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "Hmm...[XENO:n ]\nI may be wrong, but I do think there was[XENO:n ]\na guard by that name in the regiment.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Hmm[XENO:line ][XENO:n ]If I remember correctly,[XENO:n ]one of the guards went by that name.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 126,
-      "name": "According to the inventory, he's meant to[XENO:n ]\nbe working to recover materiel from a\nnumber of caches on the Giant God's Shoulder.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Judging by the inventory, the guard seems to have been gathering supplies[XENO:n ]from various places around the Giant God's Shoulder.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "Maybe he was the one who[XENO:n ]\ntook the kit as well...?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "That might explain why they took the kit, too[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "I don't think we have any other leads.[XENO:n ]\nDoes the note list an itinerary?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Is there anything else in there[XENO:n ]that might tell us where they are?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 126,
-      "name": "Then it is decided.[XENO:n ]\nLet's head there and hope we do not\nmiss each other on the way...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Then it's settled.[XENO:n ]Let's get there before we miss them.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 17,

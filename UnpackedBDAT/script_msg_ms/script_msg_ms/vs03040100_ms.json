@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "What the...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Look at the emblem.[XENO:n ]\nThey're traders from Colony 6.[XENO:wait wait=key ]"
+      "name": "This emblem[XENO:line ][XENO:n ]\nIt's a caravan from Colony 6.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "No wonder it's been so long[XENO:n ]\nsince the last delivery.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I thought it was strange[XENO:n ]\nthat no supplies had come in for a while[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Rein, their injuries...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rein, these wounds[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,47 +38,47 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "It was probably the monsters that live here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Must've been attacked by one of the monsters[XENO:n ]\nthat nest around here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]They must be so frustrated, dying here at the hands[XENO:n ]\nof ordinary monsters instead of Machine God Soldiers.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]They must've hated dying out here,[XENO:n ]\nkilled by mere monsters, not Machine God Soldiers.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]They probably had families...children...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]I wonder if they had families[XENO:line ][XENO:n ]\nor children?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Maybe. It wouldn't surprise me.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Hard to say.[XENO:n ]\nWouldn't surprise me if they did[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But why do you say that?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]What makes you ask?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "No reason.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No[XENO:line ] It's nothing.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Rein, shouldn't we return[XENO:n ]\nthem to the Giant God?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Rein, why don't we[XENO:n ]\nreturn them to the Giant God?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Oh, right.[XENO:wait wait=key ]"
+      "name": "Hm? Yeah, let's do that.[XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "What's born from the Giant God is returned to the Giant God.[XENO:n ]\nThat's the way of the Homs.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All that comes from the Giant God returns to the Giant God[XENO:line ][XENO:n ]\nThat's our Homs custom, after all.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

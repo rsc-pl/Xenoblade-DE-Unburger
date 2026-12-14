@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 168,
-      "name": "\\[Lock On\\]Debuff[XENO:n ]\nStrongly draws the target's attention."
+      "name": "\\[Lock On\\]Debuff[XENO:n ]\nDraws a great deal of the target's attention."
     },
     {
       "$id": 5,
@@ -58,12 +58,12 @@
     {
       "$id": 10,
       "style": 168,
-      "name": "\\[Break\\]Status Ailment[XENO:n ]\nArts with Topple will knock you down."
+      "name": "\\[Break\\]Status Ailment[XENO:n ]\nArts with Topple will topple you."
     },
     {
       "$id": 11,
       "style": 168,
-      "name": "\\[Instant Death\\]Debuff[XENO:n ]\nTaking damage always results in defeat."
+      "name": "\\[Instant Death\\]Debuff[XENO:n ]\nAny damage taken causes incapacitation."
     },
     {
       "$id": 12,
@@ -103,7 +103,7 @@
     {
       "$id": 19,
       "style": 168,
-      "name": "\\[Blaze\\]Debuff[XENO:n ]\nDeals continuous damage."
+      "name": "\\[Burning Heat\\]Debuff[XENO:n ]\nDeals continuous damage."
     },
     {
       "$id": 20,
@@ -213,7 +213,7 @@
     {
       "$id": 41,
       "style": 168,
-      "name": "\\[Daze\\]Status Ailment[XENO:n ]\nDispels auras and prevents aggro gain.[XENO:n ]\nAttacks cannot be evaded.[XENO:n ]\nIncreases critical damage received."
+      "name": "\\[Daze\\]Status Ailment[XENO:n ]\nDispels auras and prevents Hate gain.[XENO:n ]\nAttacks cannot be evaded.[XENO:n ]\nIncreases critical damage received."
     },
     {
       "$id": 42,
@@ -233,12 +233,12 @@
     {
       "$id": 45,
       "style": 168,
-      "name": "\\[Engage\\]Aura[XENO:n ]\nLocks on to the target[XENO:n ]\nand increases aggro from Mad Taunt."
+      "name": "\\[Engage\\]Aura[XENO:n ]\nLocks on to the target[XENO:n ]\nand increases Hate from Mad Taunt."
     },
     {
       "$id": 46,
       "style": 168,
-      "name": "\\[Last Stand\\]Aura[XENO:n ]\nAutomatically restores HP on defeat[XENO:n ]\nand increases the Party Gauge."
+      "name": "\\[Last Stand\\]Aura[XENO:n ]\nAutomatically restores HP when incapacitated[XENO:n ]\nand increases the Party Gauge."
     },
     {
       "$id": 47,
@@ -248,12 +248,12 @@
     {
       "$id": 48,
       "style": 168,
-      "name": "\\[Anchor Chain\\]Aura[XENO:n ]\nGradually raises nearby enemy aggro while active.[XENO:n ]\nPrevents knockback and launch."
+      "name": "\\[Anchor Chain\\]Aura[XENO:n ]\nGradually raises nearby enemy Hate while active.[XENO:n ]\nPrevents knockback and launch."
     },
     {
       "$id": 49,
       "style": 168,
-      "name": "\\[Peerless\\]Aura[XENO:n ]\nRaises nearby enemy aggro on use.[XENO:n ]\nGrants Strength Up to self and nearby allies.[XENO:n ]\nAlso cures nearby allies' Panic."
+      "name": "\\[Peerless\\]Aura[XENO:n ]\nRaises nearby enemy Hate on use.[XENO:n ]\nGrants Strength Up to self and nearby allies.[XENO:n ]\nAlso cures nearby allies' Panic."
     },
     {
       "$id": 50,
@@ -268,12 +268,12 @@
     {
       "$id": 52,
       "style": 168,
-      "name": "\\[9 Deaths, 1 Kill\\]Aura[XENO:n ]\nAutomatically restores HP on defeat.[XENO:n ]\nIncreases physical Art damage.[XENO:n ]\nRaises the Talent Gauge."
+      "name": "\\[9 Deaths, 1 Kill\\]Aura[XENO:n ]\nAutomatically restores HP when incapacitated.[XENO:n ]\nIncreases physical Art damage.[XENO:n ]\nRaises the Talent Gauge."
     },
     {
       "$id": 53,
       "style": 168,
-      "name": "\\[Heat Haze\\]Aura[XENO:n ]\nClears aggro[XENO:n ]\nand raises critical rate."
+      "name": "\\[Heat Haze\\]Aura[XENO:n ]\nClears Hate[XENO:n ]\nand raises critical rate."
     },
     {
       "$id": 54,
@@ -293,12 +293,12 @@
     {
       "$id": 57,
       "style": 168,
-      "name": "\\[Hide Stance\\]Aura[XENO:n ]\nReduces aggro on use.[XENO:n ]\nPrevents aggro gain while active."
+      "name": "\\[Hide Stance\\]Aura[XENO:n ]\nReduces Hate on use.[XENO:n ]\nPrevents Hate gain while active."
     },
     {
       "$id": 58,
       "style": 168,
-      "name": "\\[Over to You-mo\\]Aura[XENO:n ]\nPlays dead and clears aggro.[XENO:n ]\nRestores HP when you get back up[XENO:n ]\nand boosts physical Art damage."
+      "name": "\\[Over to You-mo\\]Aura[XENO:n ]\nPlays dead and clears Hate.[XENO:n ]\nRestores HP when you get back up[XENO:n ]\nand boosts physical Art damage."
     },
     {
       "$id": 59,

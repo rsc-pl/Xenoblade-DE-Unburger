@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "An ether lamp.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ether lamps[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Don't traders use these things as guideposts?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The caravans put those up as trail markers.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Yeah. We can follow them to the Giant God's knee.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]If we follow them,[XENO:n ]\nwe can reach the Giant God's knee.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]OK. But if armed traders need guideposts,[XENO:n ]\nit must be pretty dangerous in here.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yeah, but think about it.[XENO:n ]\nThis place is so dangerous even armed caravans[XENO:n ]\nneed trail markers.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Let's keep our wits about us.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Be careful, Shulk.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Definitely.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah, I know.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

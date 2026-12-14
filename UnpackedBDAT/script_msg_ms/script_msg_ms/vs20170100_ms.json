@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Why would all those Telethia[XENO:n ]\nbe gathering here in one place?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why have so many Telethia[XENO:n ]\ngathered here?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "There's the transfer device-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's the transporter-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -33,12 +33,12 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "The transporter is running![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The transporter's already on?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "So it is...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,12 +48,12 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "Maybe somebody activated it...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Someone might have used it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "In any case, we can't afford to dally here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Either way, we have no choice but to go on.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,

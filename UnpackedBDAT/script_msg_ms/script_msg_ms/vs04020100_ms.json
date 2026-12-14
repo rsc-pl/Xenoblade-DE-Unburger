@@ -28,17 +28,17 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Who are you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Who are you[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]That can wait. Go! Get outta here![XENO:n ]\nLeave these guys to us.[XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Introductions can wait.[XENO:n ]\nLeave this to us. Get out of here, quick![XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]OK![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Y-yes![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT5 ]Ready when you are![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT5 ]Yeah![XENO:n ]\nReady when you are, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

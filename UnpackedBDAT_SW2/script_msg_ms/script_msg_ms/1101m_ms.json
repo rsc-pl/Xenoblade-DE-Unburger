@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "So these are the imperial family's[XENO:n ]\nbeloved Stardrops...[XENO:wait wait=key ][System:PageBreak ]We have collected all five.[XENO:n ]\nWe should take them to her.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So this is the Stardrop[XENO:n ]that even the imperial family enjoyed[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Well, we have five of them. Let's[XENO:n ]deliver them to that kind-hearted woman.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "It has been a long time since the[XENO:n ]\ntransporter's light went out.[XENO:wait wait=key ][System:PageBreak ]Maybe the Ether Furnace Controls[XENO:n ]\nare broken again...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's been quite some time since the[XENO:n ]transporter's light went out[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Is the Ether Furnace Controls[XENO:n ]panel still broken?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Can't we get out of here again?![XENO:wait wait=key ][System:PageBreak ]Help us! Please! Anybody![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then we're[XENO:n ]trapped here forever!?[XENO:wait wait=key ][System:PageBreak ]Somebody, anybody, help us get out of here![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "[XENO:type type=anger ]I'm placing you under arrest![XENO:wait wait=key ][System:PageBreak ]For the illegal production and sale[XENO:n ]\nof Highmore Caviar![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]You're under arrest for illegally[XENO:n ]manufacturing and selling Highmore Caviar![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 126,
-      "name": "We have received a report[XENO:n ]\nfrom Frontier Village.[XENO:wait wait=key ][System:PageBreak ]Don't try talking your way out of[XENO:n ]\nthis. You're coming with me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We have received a report[XENO:n ]\nfrom Frontier Village.[XENO:wait wait=key ][System:PageBreak ]Stop your grumbling.[XENO:n ]\nYou're coming with me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 126,
-      "name": "[XENO:type type=anger ]I told you to shut your mouth![XENO:n ]\nThis way![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]I told you to be quiet![XENO:n ]Come on, we're going![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,7 +63,7 @@
     {
       "$id": 11,
       "style": 126,
-      "name": "I should go to the Judgment[XENO:n ]\nChamber in Satorl Marsh.[XENO:wait wait=key ][System:PageBreak ]Perhaps I will make a major[XENO:n ]\ndiscovery about our history.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If we go to the Judgment Chamber[XENO:n ]in Satorl Marsh[XENO:line ][XENO:wait wait=key ][System:PageBreak ]We might make a major discovery[XENO:n ]about our people's history.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

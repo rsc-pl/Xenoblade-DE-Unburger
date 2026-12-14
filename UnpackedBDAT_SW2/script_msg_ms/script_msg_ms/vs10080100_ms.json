@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's probably a good idea if I go and tell Kallian myself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Maybe I should have explained everything[XENO:n ]\nto His Highness Kallian after all[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Aniue will understand.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]My brother will understand.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Besides, it's likely that the ministers are[XENO:n ]\nharassing him at this present moment.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]But the ministers around him[XENO:n ]\nmight start making a fuss.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "We should spare him any further inconvenience.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "The less fuss, the better.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Then this is goodbye.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]I see[XENO:line ] Well, I'll be off then.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes. Come back as soon as you can.[XENO:n ]\nWe are in great need of your help.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes. Hurry and do what you need to do.[XENO:n ]\nI've got plenty for you to help me with.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,132 +48,132 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "Ahem...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Just a moment.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Why are you still here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-What is it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Listen. I'll keep an eye on Shulk for you.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Well[XENO:line ] I just want you to know[XENO:n ]\nI'm rooting for you.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Whatever can you mean?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What do you mean?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's a risky strategy, letting Shulk go off[XENO:n ]\nand just hoping he'll come back to you.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Not many people could choose[XENO:n ]\nto be apart from Shulk[XENO:n ]\njust so he can have what he wants.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Shulk and I are merely...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "As his companion, it's only natural to[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Yeah, yeah. But remember! The longer he's away,[XENO:n ]\nthe more chance his feelings for you will fade.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But remember this.[XENO:n ]\nThe farther apart you are,[XENO:n ]\nthe easier it is for your hearts to drift apart.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "But-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, that's[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Once we find this Fiorung, I will personally[XENO:n ]\nwhisk him back here in a heartbeat.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Once we've found this girl Fiorung, I'll bring Shulk[XENO:n ]\nback to you as soon as I can.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Don't give up![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Don't give up hope, okay?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "I appreciate it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah, well[XENO:line ][XENO:n ]\nThank you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Great! Don't worry, Melia - I'm on your side![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Don't mention it![XENO:n ]\nI like you, you know.[XENO:n ]\nThat's why.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Aniue?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Aniue![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Just on your way out, I see.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you all about to depart?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "It's not what-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I'm sorry, Your Highness.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]I'm sorry we were about to leave[XENO:n ]\nwithout saying goodbye.[XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]About your offer...[XENO:n ]\nWe must...humbly decline.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]But we[XENO:line ][XENO:n ]\nhave somewhere we have to go.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I see... But my poor sister looks rather[XENO:n ]\nlonely at the thought of being left behind.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I see[XENO:line ] But my poor younger sister[XENO:n ]\nlooks rather lonely[XENO:n ]\nbeing left behind like this.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]I stay because I must, Brother![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]I have my duties as Crown Princess![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "There's two Melias?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Another Melia!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]No-mo! The smell is different from Melia-chan's-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No-mo![XENO:n ]\nShe doesn't smell like Melia-chan-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "So the Melia at the speech was a double.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "I see. The body double from back then[XENO:line ] right?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes. My sister still has much[XENO:n ]\nto learn about the Giant God Realm.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Yes. My younger sister still has more[XENO:n ]\nto learn about the Giant God Realm.[XENO:wait wait=key ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But she is still bound to handle public matters.[XENO:n ]\nHence, another Melia.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]This stand-in will take care of her official duties[XENO:n ]\nas Crown Princess in the meantime.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "Aniue...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Aniue[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "Your Highness. Crown Princess. As your humble[XENO:n ]\nsubject, I formally request the following.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Your Highness, I know it's not my place[XENO:n ]\nas your subject, but may I make a request?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
@@ -183,7 +183,7 @@
     {
       "$id": 35,
       "style": 125,
-      "name": "I ask that you pursue the Machine God Soldiers who[XENO:n ]\nattacked the imperial capital, alongside Shulk-dono.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Please join Shulk-dono in pursuing[XENO:n ]\nthe Machine God Soldiers who attacked the Imperial Capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -193,72 +193,72 @@
     {
       "$id": 37,
       "style": 125,
-      "name": "Shulk-dono. I am aware of everything.[XENO:n ]\nGo forth and follow your heart.[XENO:wait wait=key ]"
+      "name": "[XENO:line ]Shulk-dono, I've heard the whole story.[XENO:n ]\nFor now, please do as your heart tells you.[XENO:wait wait=key ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]There will come a day when we need you,[XENO:n ]\nbut it is not today.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The day will surely come[XENO:n ]\nwhen we need your strength again.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Your Highness, that means a lot to me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Your Highness[XENO:line ][XENO:n ]\nThank you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]That is one cool prince.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ]That prince has some class.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]If only someone had his sensitivity...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Seriously. If only he were[XENO:n ]\na little more muscular.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Sensitivity? I'm sensitive...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]If he were more muscular, then what?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]The jury's out on that one.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Who knows?[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "That's a relief.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I'm glad.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We've heard that the silver Machine God[XENO:n ]\nSoldier flew toward Galahad Fortress,[XENO:n ]\ntheir stronghold beyond Sword Valley.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Reports say the silver Machine God Soldier[XENO:n ]\nflew towards 《Galahad Fortress》, their stronghold[XENO:n ]\nbeyond Sword Valley.[XENO:wait wait=key ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "The journey will be dangerous,[XENO:n ]\nbut please take care of my sister.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "It will be a difficult journey,[XENO:n ]\nbut please take care of my younger sister.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Thank you, Kallian.[XENO:n ]\nI will keep her safe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Of course.[XENO:n ]\nI'll make sure she gets back safely.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Regent, I accept your request. Together[XENO:n ]\nwith Shulk-dono, I shall fulfil it without fail.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]Regent, I have heard your earnest request.[XENO:n ]\nI'll see it through with Shulk-dono.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "I am most pleased.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "You honour me.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "Leaving without me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll go too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
@@ -268,22 +268,22 @@
     {
       "$id": 52,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]To reach Galahad Fortress you will need to travel[XENO:n ]\nthrough Valak Mountain, on the right arm of the Giant God.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]To reach 《Galahad Fortress》, you'll need to cross[XENO:n ]\n《Valak Snow Mountain》 on the Giant God's right arm.[XENO:wait wait=key ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]The snow-covered mountains are fraught with danger.[XENO:n ]\nThose unfamiliar to them risk never coming back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]The mountains are covered in deep snow.[XENO:n ]\nAnyone who doesn't know the area[XENO:n ]\nwould have a hard time crossing them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": "I see... Seer-dono...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ] Seer-dono[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Then there's no point in wasting time.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Right, that's settled then.[XENO:n ]\nLet's get going.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 56,
@@ -293,7 +293,7 @@
     {
       "$id": 57,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I am not known for my diplomacy,[XENO:n ]\nbut call it pride. I shall succeed.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]After all, it was our own arrogance[XENO:n ]\nthat kept us from working together until now.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 58,
@@ -308,22 +308,22 @@
     {
       "$id": 60,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Heroes of Giant God! Make us proud![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Well then,[XENO:n ]\nlet us salute these brave souls as they set out![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 61,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]You see. Now we're getting some respect.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hey, they're treating us pretty differently[XENO:n ]\nfrom when we first got here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 62,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]We're back to this again, are we?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Don't say things like that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 63,
       "style": 125,
-      "name": "I'm off, Kallian-san...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm off, Kallian-san[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

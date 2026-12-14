@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "The colony![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Th-the town!![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,27 +28,27 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Telethia![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A-a Telethia![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Guys! She's gone![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone! That girl's gone![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Talco, you mean?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You mean Talco?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Could that Telethia be Talco?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You don't think that Telethia was Talco?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "No. At least, I'm fairly certain.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No[XENO:line ] That Telethia is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,12 +58,12 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "There's no time now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, we have to deal with this first[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "We must pursue it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's go after the Telethia, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

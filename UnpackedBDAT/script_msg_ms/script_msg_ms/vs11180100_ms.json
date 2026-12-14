@@ -18,42 +18,42 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]What of Melia?! And Shulk-dono?![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]What about Melia?[XENO:n ]\nAnd Shulk-dono?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "The observation was based solely on long-range[XENO:n ]\nintelligence. We cannot be any more specific.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, we could only observe from far away,[XENO:n ]\nso I can't say whether they're safe[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Gah![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Hmm[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "You don't need to worry about them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No need to worry[XENO:n ]\nabout Shulk and the others.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "But-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Take it easy. I've got a pretty[XENO:n ]\ngood idea where they are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've got a bit of an idea[XENO:n ]\nwhere they're headed.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]If you're gonna attack, you'd better do it now.[XENO:n ]\nTheir fortress ain't completely destroyed.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Anyway, if you're going to attack, now's the time.[XENO:n ]\nTheir fortress isn't completely out of action.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Shall I perform the divination ritual now?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What about the Rite of Foresight?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,17 +63,17 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "That will not be necessary. From now on, we will[XENO:n ]\nseize our destiny with our own hands.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I won't perform it.[XENO:n ]\nI want my own fate, at least,[XENO:n ]\nto be in my hands.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We don't need to see the future.[XENO:n ]\nThe Mechon forces are on their way.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]No need to look into the future, is there?[XENO:n ]\nThe Machine God Realm's forces will come either way.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]I like the look in your eye there, lad.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I like that look in your eyes, lad.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "It's time. This is war.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well then, time for war, eh?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

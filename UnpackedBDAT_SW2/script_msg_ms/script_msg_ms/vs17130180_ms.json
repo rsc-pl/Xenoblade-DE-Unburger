@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I can sense Dikson.[XENO:n ]\nWe must be near the top.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I can sense Dikson.[XENO:n ]\nWe're close to the summit where he's waiting[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "If we proceed from here,[XENO:n ]\nwe will be unable to return.[XENO:n ]\nAre you ready to go on?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "If we go any farther,[XENO:n ]\nwe probably won't be able to turn back[XENO:line ][XENO:n ]\nDo you still want to go, Shulk?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -43,12 +43,12 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "No, I need more time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, please give me a little more time[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I understand. We'll be ready.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Very well.[XENO:n ]\nWe'll be waiting, Shulk[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

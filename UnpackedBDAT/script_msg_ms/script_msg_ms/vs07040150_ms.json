@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "She hasn't sustained any serious injuries,[XENO:n ]\nbut her condition is far from stable.[XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
+      "name": "Her injuries aren't serious,[XENO:n ]\nbut she's extremely weak.[XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,97 +23,97 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Her symptoms suggest ether deficiency.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]It looks like ether deficiency.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "It's well-known that Homs are strongly[XENO:n ]\naffected by ether levels in the environment.[XENO:n ]\nBut I've never seen symptoms like this before.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "You know that even we Homs are affected by ether,[XENO:n ]\nthough not to the same extent[XENO:n ]\nas other creatures, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT7 ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT7 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "A sudden drop in ether content in the[XENO:n ]\nsurrounding atmosphere causes a reaction.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ]"
+      "name": "When the ether levels around us drop suddenly,[XENO:n ]\nit can make us ill.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Symptoms range from fatigue to nausea,[XENO:n ]\nbut in this girl's case...[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]A mild case just makes you tired,[XENO:n ]\nbut if it's severe[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]What can we do?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Is there a way to treat it?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We're gonna need Water-type Ether Crystals.[XENO:n ]\nI'll load the crystals into a cartridge[XENO:n ]\nto shoot from my rifle.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]If we had some Water Ether Crystals,[XENO:n ]\nI could load them into my cartridges and fire them.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]You're gonna shoot her?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Wait, you're gonna shoot her?![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]No, silly. I'll fire them into the air and[XENO:n ]\nthe dispersed ether will heal her.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Idiot.[XENO:n ]\nI'll fire upwards to disperse them, like I always do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]That's what I thought.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]O-Oh, right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]But the problem is the crystals.[XENO:n ]\nWe can't just use any old crystal,[XENO:n ]\nthey must be as pure as possible.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]The tricky part is finding Water Ether Crystals[XENO:line ][XENO:n ]\nOrdinary ones won't do. The purer, the better.[XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "This area must have a water source nearby.[XENO:n ]\nWe should search there first.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "There seems to be plenty of water around here.[XENO:n ]\nI'm sure we can find some if we look.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I spotted a waterfall a little way back.[XENO:n ]\nWhat do you think, Carna?[XENO:n ]\nWould a waterfall produce pure crystals?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We passed a huge waterfall on the way here.[XENO:n ]\nWouldn't we have more luck finding pure crystals there[XENO:n ]\nthan at just any spot by the water?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I can't think of a better place.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, I'd say we would.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Then it's decided.[XENO:n ]\nI'll search for the crystals.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Got it.[XENO:n ]\nI'll be as quick as I can.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Hey, you're not going on your own![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Shulk, you're going alone?[XENO:n ]\nI could come too.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I'll be OK. Rein, you and the others keep watch here.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I'll be fine. Rein, you and the others keep watch here.[XENO:wait wait=key ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "We're short on water too,[XENO:n ]\nso I'll fill up our flasks.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "I'll fetch some drinking water while I'm at it.[XENO:n ]\nOur water bottles are nearly empty, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Hey, good idea.[XENO:n ]\nTake care man![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Good thinking.[XENO:n ]\nWe'll leave it to you, then.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

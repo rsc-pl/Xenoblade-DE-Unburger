@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "I wonder[XENO:n ]\nif all my siblings are[XENO:n ]\ncausing Mum trouble-mo...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All my brothers and sisters[XENO:line ][XENO:n ]\nI hope they're not giving Mum trouble.[XENO:n ]\nI can't help worrying-moo...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -28,17 +28,17 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Kino's been looking for you.[XENO:n ]\nSomething about stubbing his toe...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Kino was looking for you.[XENO:n ]\nHe said something about falling and scraping himself.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "What a handful-mo! I will pat their back later-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That boy's a handful-mo![XENO:n ]\nI'll give his back a little rub later-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Ha ha, you're a good older sister, Nene.[XENO:n ]\nOr maybe more like a mum?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Haha. You're more like a mother[XENO:n ]\nthan an older sister, Nene.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,17 +48,17 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "Nene was remembering Frontier[XENO:n ]\nVillage for a moment-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was just thinking back[XENO:n ]\nto Frontier Village-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "I see... So, that's where you were living before?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see.[XENO:line ][XENO:n ]\nYou used to live there, Nene, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Yes. We used to play and climb trees[XENO:n ]\nwith our brothers and sisters in Makna[XENO:n ]\nForest outside the village-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. In Makna Forest, outside the village,[XENO:n ]\nI often climbed trees and played[XENO:n ]\nwith my brothers and sisters-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "My brothers and sisters just ate and ate,[XENO:n ]\nand the whole house was in an uproar-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My brothers and sisters just kept eating,[XENO:n ]\nand the whole house was in chaos-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
@@ -98,12 +98,12 @@
     {
       "$id": 18,
       "style": 125,
-      "name": "Hm? Wait, was this after Riki joined us?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Wait.[XENO:n ]\nAfter Riki went off with us?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "So that must mean...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Does that mean...?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,7 +113,7 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "Nene met you once in Frontier[XENO:n ]\nVillage a year ago-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I met you once in Frontier Village a year ago-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
@@ -133,17 +133,17 @@
     {
       "$id": 25,
       "style": 125,
-      "name": "You're kidding![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-we did?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "I'm sorry! I feel kind of bad about this now![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sorry! I didn't recognize you at all![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Though, in my defence, you've really grown.[XENO:n ]\nIt's almost like you're a whole different Nopon...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But Nene, you look quite different now[XENO:n ]\nfrom the Nene I saw then[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
@@ -153,7 +153,7 @@
     {
       "$id": 29,
       "style": 125,
-      "name": "So it is no surprise you did[XENO:n ]\nnot realize Nene from a year ago[XENO:n ]\nand Nene today are the same Nopon-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So it's no wonder you didn't realize[XENO:n ]\nNene from a year ago and[XENO:n ]\nNene today are the same Nopon-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -173,7 +173,7 @@
     {
       "$id": 33,
       "style": 125,
-      "name": "Ha ha! We can always count on Nopon.[XENO:n ]\nUs Homs could learn a lot from you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Haha. Nopon really are tough.[XENO:n ]\nWe Homs could learn from you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
@@ -203,7 +203,7 @@
     {
       "$id": 39,
       "style": 125,
-      "name": "Really, that's-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nene[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -213,12 +213,12 @@
     {
       "$id": 41,
       "style": 125,
-      "name": "Hmm...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "We thought she was so grown up[XENO:n ]\nfor always taking care of Kino,[XENO:n ]\nbut really she's just a kid...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She's always looking after Kino,[XENO:n ]\nso she seems so grown-up.[XENO:n ]\nBut Nene's still a child herself.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
@@ -233,12 +233,12 @@
     {
       "$id": 45,
       "style": 125,
-      "name": "Did your stomach really start rumbling-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Has your tummy[XENO:n ]\nreally started rumbling-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "Wait, I've got it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, I've got it![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
@@ -248,7 +248,7 @@
     {
       "$id": 48,
       "style": 125,
-      "name": "I'll round up all the others. Then after,[XENO:n ]\nwe can all chip in with the meal![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll go get everyone.[XENO:n ]\nAnd then we'll all make dinner together![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,

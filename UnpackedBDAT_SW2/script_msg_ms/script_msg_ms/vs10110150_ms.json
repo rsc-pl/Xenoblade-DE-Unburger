@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Ruins? I wonder who built them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Ruins[XENO:line ]?[XENO:n ]\nWho could have built them way out here[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,47 +23,47 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Hmm. It appears to have frozen[XENO:n ]\nover while I have been away.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Hmm[XENO:line ][XENO:n ]\nI hadn't realised ice had formed here[XENO:n ]\nsince I last saw it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT24 ]Been away?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT24 ]Huh?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Pay me no mind.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Oh, just thinking aloud.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]We will need to do something about[XENO:n ]\nthe ice before we can enter.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Anyway, unless we do something about that ice,[XENO:n ]\nwe can't get inside the ruins[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Pour really hot water on it-mo~![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Pour some piping hot water on it-moo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Old man, don't just make things up.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Old man, don't just say the first thing that comes to mind.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Precisely.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]That's it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "There should be a geyser nearby.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I think there are geysers[XENO:n ]\nsomewhere around here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "In the cave next to it, we will find[XENO:n ]\na stone called Magma Rock.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a cave nearby,[XENO:n ]\nand I hear there's a stone called 《Magma Rock》 in it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -78,12 +78,12 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]So, shall we head to the cave?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]What do you think? Shall we go?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Sounds good. Start looking[XENO:n ]\nfor a geyser, everyone.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes,[XENO:n ]\nlet's look for the geysers first.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

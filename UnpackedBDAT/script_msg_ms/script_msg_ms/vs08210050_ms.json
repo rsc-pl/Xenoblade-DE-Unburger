@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "That is a big ball of something.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's all tingly-mo~.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It's all sparky-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "It's not attacking us at least.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It doesn't look like it's going to attack us, though.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "What's happening?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What happened[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,27 +38,27 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Another defence mechanism![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is this part of the defense system too?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "At a guess, we're looking at the Tomb's guard.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'd say we're looking at the Tomb's guard.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "We're not getting past without a fight.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It doesn't look like[XENO:n ]\nit's going to let us through.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Everyone, Melia needs us.[XENO:n ]\nWe can't let this thing stop us![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia's waiting![XENO:n ]\nI'm not stopping here![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT5 ]No problem. Time to break my record.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT5 ]Right.[XENO:n ]\nLet's get this over with![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

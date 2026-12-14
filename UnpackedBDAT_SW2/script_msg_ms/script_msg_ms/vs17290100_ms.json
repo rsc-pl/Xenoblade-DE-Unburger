@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "It must be Talco after all![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So it is Talco?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "There's no time to think about it.[XENO:n ]\nReady yourselves![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like we have no time to hesitate.[XENO:n ]\nGet ready![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

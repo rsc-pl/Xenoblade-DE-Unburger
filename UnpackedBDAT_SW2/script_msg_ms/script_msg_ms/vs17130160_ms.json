@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "What took you so long?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You lot sure took your time[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Dikson![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Dikson[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Are you even trying to fight?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Pathetic! Is that the best you lot can do?[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Things are gonna get a lot worse[XENO:n ]\nif you don't buck up your ideas![XENO:act act=EVT_EXT3 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You'll have to get a lot stronger than that[XENO:n ]\nor you're going to spoil my fun[XENO:line ]![XENO:act act=EVT_EXT3 ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Come down here and say that![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]What did you say?![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]What on Giant God is that?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]What is that thing[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,22 +48,22 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]It's the warm-up act. If you can't get by this one,[XENO:n ]\nyou don't stand a chance against me![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]It's the opening act.[XENO:n ]\nIf you have trouble with this thing,[XENO:n ]\nyou've no chance of taking me on, you know?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Stop these games, old man![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]You've got some nerve pulling that stunt[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]You'll have to stop this thing first![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Do the best you can.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Hurry up! I'm just itching for a good old-fashioned scrap![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come on, Shulk. Give me a good show[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,7 +73,7 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "Everyone, be careful![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Be careful, everyone[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -83,7 +83,7 @@
     {
       "$id": 15,
       "style": 125,
-      "name": "This thing is no match for us![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's get rid of that thing, quick![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

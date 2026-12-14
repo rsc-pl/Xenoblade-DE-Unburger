@@ -13,37 +13,37 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]Erm, Shulk...?[XENO:wait wait=key ][System:PageBreak ]Can I ask you a favour?[XENO:n ]\nJust a little one.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hey, Shulk?[XENO:wait wait=key ][System:PageBreak ]Could I ask you[XENO:n ]\na favour?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Absolutely. If you think it's[XENO:n ]\nsomething I can help with, I mean.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]If it's something I can do, sure.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Yes! It has to be you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, you can![XENO:n ]\nI know you can do this, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]This sounds important...[XENO:n ]\nWhat do you need me to do?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]What exactly are you going to ask me?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "[XENO:sel sel=・When I get my real body back.../・On second thought, never mind ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・When I get my body back/・Actually, never mind ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "Oh, is there something special[XENO:n ]\nyou want to do?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When you get your body back[XENO:line ][XENO:n ]\nIs there something you want to do?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "[XENO:act act=EVT3 ]Yeah. I want to come back[XENO:n ]\nhere and hang out with you.[XENO:wait wait=key ][System:PageBreak ]It'll be great! Will you[XENO:n ]\ncome with me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Yeah. I was thinking[XENO:n ]\nI'd love to come here again.[XENO:wait wait=key ][System:PageBreak ]Don't you feel the same way, Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Oh, it'll be wonderful, Shulk![XENO:wait wait=key ][System:PageBreak ]We'll see this beautiful shore[XENO:n ]\nagain and just...dive right in![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I knew it![XENO:wait wait=key ][System:PageBreak ]It's lovely just looking at the sea,[XENO:n ]\nbut don't you want to go for a swim?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -68,22 +68,22 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Is something wrong, Fiorung?[XENO:n ]\nYou look a little...upset.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]What's wrong, Fiorung?[XENO:n ]\nDid I say something strange?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]Shulk, you stupid... Oooh, you[XENO:n ]\njust can't take a hint, can you?[XENO:wait wait=key ][System:PageBreak ]I meant just the two of us![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Oh, come on![XENO:n ]\nWhy does everyone have to come?[XENO:wait wait=key ][System:PageBreak ]Aren't you supposed to say[XENO:n ]\nwe should go together, just the two of us?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]Oops! Sorry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Is that how it works[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]Yes 'oops'! Oops indeed![XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT2 ]When are you going to realise?[XENO:n ]\nA lady needs careful attention.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]That's how it works![XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT2 ]Honestly, Shulk,[XENO:n ]\nyou don't understand a thing![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -93,37 +93,37 @@
     {
       "$id": 17,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Will you? Then tell me...[XENO:n ]\nWhat should you say next?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Do you really understand?[XENO:n ]\nThen what should you say right now?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]Umm... I know this one.[XENO:wait wait=key ][System:PageBreak ]I would be honoured if you, Fiorung,[XENO:n ]\nwould accompany me here again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Um[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Would you like to[XENO:n ]\ncome back here with me sometime?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]Hmm... I'll give you 7/10. Nice try.[XENO:n ]\nFor you that's a pass, though.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT1 ]Next time you'd better bowl me[XENO:n ]\nover with a 10/10.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Hmm... Seventy points![XENO:n ]\nFor you, Shulk, I guess that's a pass.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT1 ]Next time,[XENO:n ]\ntry to live up to my expectations![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]Wh-what? Well, umm... OK.[XENO:wait wait=key ][System:PageBreak ]I'll do my best to put a big smile[XENO:n ]\non that beautiful face of yours.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]What?[XENO:n ]\n[XENO:line ]All right, I will.[XENO:wait wait=key ][System:PageBreak ]Next time I invite you somewhere,[XENO:n ]\nI'll say something you'll like more, Fiorung.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "[XENO:act act=EVT3 ]Hehe. I shall be waiting, Shulk.[XENO:n ]\nYou'd better not disappoint![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Hee hee. Very good![XENO:n ]\nI'll look forward to it![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]You look a bit off-colour. Are you[XENO:n ]\nsure you're feeling all right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]You look a little disappointed.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I don't feel ill, if that's what[XENO:n ]\nyou're asking.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT7 ]I just wondered why we can't[XENO:n ]\ncome here...you know...together.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]N-no, not at all![XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT7 ]But I'd be happy to come here[XENO:n ]\nwith you alone, Shulk[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -133,42 +133,42 @@
     {
       "$id": 25,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]What, Shulk?[XENO:wait wait=key ][System:PageBreak ]Has a little light switched on[XENO:n ]\nin that big brain of yours?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Oh! Shulk,[XENO:n ]\nyou really understand how I feel?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]Oh, I get what you mean. You love[XENO:n ]\nthe seaside too much to share![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Yeah, you really[XENO:n ]\ndo love the sea, Fiorung![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I cannot believe it.[XENO:n ]\nYou still don't get a thing.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]I'll spell it out for you.[XENO:wait wait=key ][System:PageBreak ]You know how you travelled Giant God[XENO:n ]\nwithout me while I was gone?[XENO:wait wait=key ][System:PageBreak ]I thought we could sneak away[XENO:n ]\ntogether, like when we were kids.[XENO:wait wait=key ][System:PageBreak ]Do some travelling on our own.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Yes, yes.[XENO:n ]\nYou haven't understood a thing.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]But listen, Shulk.[XENO:wait wait=key ][System:PageBreak ]You've been travelling all this time[XENO:n ]\nwhile I was gone, haven't you?[XENO:wait wait=key ][System:PageBreak ]Wouldn't it be nice to relax together,[XENO:n ]\njust the two of us, for a change?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "When you put it like that, I can't[XENO:n ]\nwait. I wish we could go sooner.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]But we'll always be together,[XENO:n ]\nso there's plenty of time.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Yeah, you're right.[XENO:n ]\nWe can't do it just now, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]We'll be together[XENO:n ]\nfrom now on,[XENO:wait wait=key ][System:PageBreak ]so let's make lots more memories together.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]Yeah, that's true.[XENO:wait wait=key ][System:PageBreak ]We'll have loads of time[XENO:n ]\nto spend together.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][System:PageBreak ]So...let's make the most of it![XENO:n ]\nHeehee![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Y-yeah[XENO:line ][XENO:wait wait=key ][System:PageBreak ]We'll be together forever[XENO:line ][XENO:n ]\nForever and ever, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][System:PageBreak ]Hee hee[XENO:line ][XENO:n ]\nLet's make all kinds of memories![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Don't worry, we will![XENO:wait wait=key ][System:PageBreak ]I'm gonna drag you to so many[XENO:n ]\nplaces you'll get sick of it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Of course![XENO:wait wait=key ][System:PageBreak ]Even if you say you've had enough, Fiorung,[XENO:n ]\nI'll take you to all kinds of places![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "[XENO:act act=EVT3 ]Haha! Is that a promise?[XENO:n ]\nIt sounds like a lot of fun![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]I'll look forward to that, then.[XENO:n ]\nPromise![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]Are you sure, Fiorung?[XENO:wait wait=key ][System:PageBreak ]I don't mind what it is.[XENO:n ]\nJust ask if you need to.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Ha ha! You're stopping after all that?[XENO:wait wait=key ][System:PageBreak ]I don't mind,[XENO:n ]\nso keep going.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -178,17 +178,17 @@
     {
       "$id": 34,
       "style": 126,
-      "name": "Something's really bothering you.[XENO:wait wait=key ][System:PageBreak ]You never used to hide stuff[XENO:n ]\nfrom me back at the colony.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong, Fiorung?[XENO:wait wait=key ][System:PageBreak ]Back in Colony 9,[XENO:n ]\nyou used to tell me everything.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]I know I didn't, but...that was[XENO:n ]\na long time ago, Shulk.[XENO:wait wait=key ][System:PageBreak ]And if I tell you, I know[XENO:n ]\nyou'll get angry.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I know, but[XENO:n ]\nthings aren't the same as they were.[XENO:wait wait=key ][System:PageBreak ]Besides, if I tell you,[XENO:n ]\nI know you'll get angry, Shulk.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]Maybe, maybe not. But you'll[XENO:n ]\nhave to ask to find out.[XENO:wait wait=key ][System:PageBreak ]So...what's it to be?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I won't know if I'll get angry[XENO:n ]\nuntil I've heard you out.[XENO:wait wait=key ][System:PageBreak ]So go on.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
@@ -198,27 +198,27 @@
     {
       "$id": 38,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]Just don't get mad. Please.[XENO:wait wait=key ][System:PageBreak ]We talked about this before, but...[XENO:n ]\nif my body doesn't last...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Just don't get angry, okay?[XENO:wait wait=key ][System:PageBreak ]We talked about this before,[XENO:n ]\nbut if my body breaks down[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT4 ]Fiorung! Stop right there![XENO:n ]\nYou said you wouldn't worry.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Fiorung, what are you saying?![XENO:n ]\nI thought we'd settled this![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]That's why I told you[XENO:n ]\nnot to get mad![XENO:wait wait=key ][System:PageBreak ]I know this isn't the first time[XENO:n ]\nthe subject's come up.[XENO:wait wait=key ][System:PageBreak ]But how do you know I'll ever[XENO:n ]\nbe like I was before all this?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]I told you not to get angry[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Yes, we talked it through.[XENO:wait wait=key ][System:PageBreak ]But we don't actually know[XENO:n ]\nthat I'll get my old body back, do we?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I don't care about any of that.[XENO:wait wait=key ][System:PageBreak ]None of it matters as long[XENO:n ]\nas I get to be with you.[XENO:wait wait=key ][System:PageBreak ]You'll always be my Fiorung.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]That doesn't matter.[XENO:wait wait=key ][System:PageBreak ]Whatever body you have,[XENO:n ]\nyou'll still be Fiorung, won't you?[XENO:wait wait=key ][System:PageBreak ]I don't care about that at all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "What about everyone else? You're[XENO:n ]\nfine with it, but other Homs...[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT7 ]I know what they'll think of me.[XENO:wait wait=key ][System:PageBreak ]And I don't want them to tar[XENO:n ]\nyou with the same brush.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even if Shulk doesn't mind,[XENO:n ]\nother people will.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT7 ]I hate the thought of Shulk[XENO:n ]\nbeing looked at that way.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
@@ -233,77 +233,77 @@
     {
       "$id": 45,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Maybe not. But I'll be there[XENO:n ]\nwith you either way.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]That's true.[XENO:wait wait=key ][System:PageBreak ]But even if nobody else comes,[XENO:n ]\nI'll definitely go with you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Really? You'd leave everyone[XENO:n ]\nelse...for me?[XENO:wait wait=key ][System:PageBreak ]You're not just saying that[XENO:n ]\nto make me feel better?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Really?[XENO:line ][XENO:n ]\nYou'll come with me?[XENO:wait wait=key ][System:PageBreak ]I can believe you,[XENO:n ]\ncan't I, Shulk?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]No. I promise I'll never leave you.[XENO:wait wait=key ][System:PageBreak ]So you have to promise me that[XENO:n ]\nyou'll never forget it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes. I promise.[XENO:wait wait=key ][System:PageBreak ]And Fiorung, don't you ever forget[XENO:n ]\nthat promise, okay?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]It's all right, Fiorung. If it's too[XENO:n ]\ndifficult you don't have to worry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Fiorung[XENO:line ][XENO:n ]\nYou don't have to force yourself.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]I want to tell you...but I think[XENO:n ]\nyou might get mad.[XENO:wait wait=key ][System:PageBreak ]Promise me you won't get angry.[XENO:n ]\nPromise me, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]It's not that[XENO:line ][XENO:n ]\nbut...you won't get angry, will you?[XENO:wait wait=key ][System:PageBreak ]Promise you'll listen to me[XENO:n ]\nwithout getting upset?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]OK, OK. I promise.[XENO:wait wait=key ][System:PageBreak ]Whatever you tell me,[XENO:n ]\nI won't get mad at you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, I promise.[XENO:wait wait=key ][System:PageBreak ]Whatever you tell me, Fiorung,[XENO:n ]\nI won't get angry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]So...the thing is...you know[XENO:n ]\nI have a Machina body.[XENO:wait wait=key ][System:PageBreak ]And I was wondering about...us.[XENO:wait wait=key ][System:PageBreak ]We won't be able to grow old[XENO:n ]\ntogether, like old people do.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]You see, Shulk[XENO:line ][XENO:n ]\nI've got a Machina body now.[XENO:wait wait=key ][System:PageBreak ]So we can't grow old together.[XENO:wait wait=key ][System:PageBreak ]We can't become[XENO:n ]\nan old couple, can we?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 126,
-      "name": "I hadn't thought of that...[XENO:n ]\nBut so what?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Maybe not[XENO:line ][XENO:n ]\nBut why does that matter?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]That's why I wanted to tell you...[XENO:wait wait=key ][System:PageBreak ]You need to find someone[XENO:n ]\nyou CAN grow old with.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]That's why, Shulk, I want you[XENO:wait wait=key ][System:PageBreak ]to be with someone you can[XENO:n ]\ngrow old with[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]What? I don't care about that.[XENO:n ]\nYou know I don't care, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I don't care about that.[XENO:n ]\nYou know I don't care, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]But listen to me, Shulk.[XENO:wait wait=key ][System:PageBreak ]You've been good to me, and[XENO:n ]\nI have feelings for you but...[XENO:wait wait=key ][System:PageBreak ]It's getting complicated and...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]That's just it[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I know how much[XENO:n ]\nyou care about me, Shulk.[XENO:wait wait=key ][System:PageBreak ]I really do[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 56,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Fiorung, it's all gonna be OK.[XENO:wait wait=key ][System:PageBreak ]I'll look after you for as[XENO:n ]\nlong as we're both alive.[XENO:wait wait=key ][System:PageBreak ]No matter what happens to us,[XENO:n ]\nmy feelings for you won't change.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]It's all right, Fiorung.[XENO:n ]\nI'm going to keep caring about you.[XENO:wait wait=key ][System:PageBreak ]That's never[XENO:n ]\ngoing to change.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 57,
       "style": 126,
-      "name": "[XENO:act act=EVT3 ]Do you really mean that?[XENO:wait wait=key ][System:PageBreak ]Then I won't keep going on.[XENO:n ]\nI'm sorry I said those things.[XENO:wait wait=key ][System:PageBreak ]Knowing that you'll stay with me[XENO:n ]\nfor as long as possible...[XENO:wait wait=key ][System:PageBreak ]It makes me very glad.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Hee hee. I see[XENO:line ][XENO:wait wait=key ][System:PageBreak ]All right, I understand.[XENO:n ]\nSorry for putting you to the test[XENO:line ][XENO:wait wait=key ][System:PageBreak ]You're still the same Shulk[XENO:n ]\nyou've always been.[XENO:wait wait=key ][System:PageBreak ]What a relief.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 58,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]I know it won't be easy.[XENO:n ]\nIt's a rocky road ahead.[XENO:wait wait=key ][System:PageBreak ]But as long as we're honest with[XENO:n ]\neach other, I know we'll be fine.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I understand[XENO:n ]\nwhy you'd feel worried.[XENO:wait wait=key ][System:PageBreak ]You can always[XENO:n ]\ntalk to me about things like that.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 59,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]I won't forget that.[XENO:n ]\nThank you, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I will.[XENO:n ]\nThank you, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

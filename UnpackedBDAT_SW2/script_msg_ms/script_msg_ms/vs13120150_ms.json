@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "We're inside the Machine God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So this is the inside of the Machine God[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Just how I imagined it.[XENO:n ]\nIt's all totally mechanical.[XENO:wait wait=key ]"
+      "name": "Well, it is the Machine God.[XENO:n ]\nEverything in here is made of machinery.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Egil is at the top...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Egil is somewhere above us[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

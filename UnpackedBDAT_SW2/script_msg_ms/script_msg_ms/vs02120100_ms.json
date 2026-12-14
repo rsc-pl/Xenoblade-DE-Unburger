@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "See? Didn't stand a chance![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Look![XENO:n ]\nI smashed it to pieces![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "It's not that easy! We've disabled it,[XENO:n ]\nbut only for now. It'll reactivate soon![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "No, you didn't![XENO:n ]\nYou only stopped it for a moment.[XENO:n ]\nIt'll start moving again any second![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Where's Dunban-san?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Where's Dunban-san?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]My older brother's gone! I can't find him anywhere.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]My older brother's not there![XENO:n ]\nI can't find him anywhere![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,22 +38,22 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "He ain't fit enough to face these things![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "Don't tell me Dunban's fighting in that state[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Rein! Let's go to the research building! There...[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Rein! Let's go to the research building.[XENO:n ]\nIf we get there[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]The lab? Of course! The Monado's there![XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]The research building[XENO:line ]?[XENO:n ]\nRight! The Monado's there![XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Exactly. The Monado can take out Mechon.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah.[XENO:n ]\nThe Monado should be able to defeat them![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

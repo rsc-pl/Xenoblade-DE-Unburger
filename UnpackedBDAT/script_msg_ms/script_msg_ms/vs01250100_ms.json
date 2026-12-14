@@ -18,32 +18,32 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Haven't you been here before?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]It's your first time here, right, Fiorung?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Nope.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The Defence Force often uses it for training.[XENO:n ]\nBut I come here to do research.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The Defence Force trains here a lot,[XENO:n ]\nand I come to do research and things,[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "It's not really a place that people go.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "but most people have no reason to come out here.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Not surprising. There are monsters around[XENO:n ]\nhere that use Machine Soldier parts as armour.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]True. Some monsters around here[XENO:n ]\neven wear Machine God Soldier parts as armour.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Does this belong to a Machine God Soldier, too?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Is this from the Machine God Soldiers, too?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "There's a path for people to get in.[XENO:n ]\nIt might have been a vehicle of some kind.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "It's got a passageway people can use.[XENO:n ]\nIt might have been some kind of vehicle.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,22 +63,22 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "A vehicle?[XENO:n ]\nBut it's so big...[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "A vehicle?[XENO:n ]\nThis big[XENO:line ]?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]It's amazing technology.[XENO:n ]\nI wonder what kind of people made it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Yeah. The technology's amazing.[XENO:n ]\nI wonder what sort of people[XENO:n ]\nbuilt this thing.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I ain't got a clue.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Not a clue.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Let's keep moving.[XENO:n ]\nThe Ether Cylinders are up ahead.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Come on, let's go.[XENO:n ]\nThe ether cylinders are just up ahead.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,

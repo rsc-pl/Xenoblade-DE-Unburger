@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "We have to find the others.[XENO:n ]\nI know they're alive.[XENO:wait wait=key ]"
+      "name": "We have to find the others.[XENO:n ]\nI'm sure they're alive.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
@@ -28,32 +28,32 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Everyone's gonna be surprised[XENO:n ]\nwhen they see you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone's going to be surprised[XENO:n ]\nwhen they find out you're back, Fiorung.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Everyone being...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Rein, Dunban-san, and there are a few[XENO:n ]\nothers we met along the way.[XENO:wait wait=key ]"
+      "name": "Rein and Dunban-san,[XENO:n ]\nand some new friends we've met too.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Carna, Riki and Melia. I just[XENO:n ]\nknow you're gonna like them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Carna, Riki, Melia[XENO:line ][XENO:n ]\nThey're all really nice people.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "It looks like you've been through a lot as well.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]You've been through a lot too, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Yeah, but nothing's gonna separate us now.[XENO:n ]\nCome on, let's start searching.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, but we'll be together from now on.[XENO:n ]\nCome on, let's go![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

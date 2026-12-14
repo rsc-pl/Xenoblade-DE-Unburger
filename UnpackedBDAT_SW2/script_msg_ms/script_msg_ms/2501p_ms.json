@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "Times being what they are, I figured\nI might as well open my shop...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll keep the shop open at a time like this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 126,
-      "name": "Thanks for your custom.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Please come again.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,12 +53,12 @@
     {
       "$id": 9,
       "style": 126,
-      "name": "Fare well now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't push yourself too hard.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "The soldiers from the Cape are here...\nWe'll fight arm in arm to drive back\nthe monsters![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The soldiers from the Cape are here![XENO:line ]\nLet's join forces and defeat those beasts![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "So the Companions will fight alongside us?\nNow that's what I'm talking about! All right,\nlet's give those beasts a taste of steel![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's wonderful to have the people from the Cape fighting alongside us!\nCome on, let's take it down![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "Now that the warriors from the cape\nhave joined our ranks, victory is within\nour grasp![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Cape soldiers are backing us up!\nLet's finish this quickly![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 126,
-      "name": "If the beasts get inside the town, it's over!\nThat's exactly why I'm keeping guard here![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's all over if we let this thing into town!\nWe have to hold this position at all costs![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
@@ -98,7 +98,7 @@
     {
       "$id": 18,
       "style": 126,
-      "name": "With the Cape's soldiers bolstering our\nforces, we'll show the enemy what-for![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We'll show them how strong we are\nwith the Cape soldiers fighting alongside us.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -108,7 +108,7 @@
     {
       "$id": 20,
       "style": 126,
-      "name": "Thanks for bringing the Companions!\nIt'll let us turn the tables for sure![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You've brought the Cape soldiers with you!\nNow the tables have turned!\n[XENO:wait wait=key ][XENO:del del=this ]\n"
     },
     {
       "$id": 21,
@@ -118,7 +118,7 @@
     {
       "$id": 22,
       "style": 126,
-      "name": "We're grateful for the added manpower.\nIt's really given us a second wind.[XENO:wait wait=key ][System:PageBreak ]Now that we've got the numbers,\nwe should be able to repel the Fogbeasts.\nSo let's get to it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's good to have the Cape soldiers backing us up.[XENO:wait wait=key ][System:PageBreak ]With this many of us, we should be able to defeat the Fogbeasts.\nLet's go![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
@@ -128,7 +128,7 @@
     {
       "$id": 24,
       "style": 126,
-      "name": "Warriors from the Cape!\nLet's slay us some Fogbeasts![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Cape soldiers!\nLet's defeat the Fogbeasts together![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -138,17 +138,17 @@
     {
       "$id": 26,
       "style": 126,
-      "name": "I'm hard at work setting up a very special\nkind of shop here. I'd love it if you could\ncome back later![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm getting a special shop ready at the moment,\nso please come back later.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "Weapons! Armour!\nSee anything you like?[XENO:wait wait=key ][System:PageBreak ]...Just kidding, heheh.\nFooled you, didn't I?[XENO:wait wait=key ][System:PageBreak ]I did sell those sorts of things back when\nwe were at Companions' Cape, mind...[XENO:wait wait=key ][System:PageBreak ]But here in Gran Dell, there's already\na well-stocked store like that, so I didn't\nfeel like dealing with the competition.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Weapons and armour!\nWould you care to take a look?[XENO:wait wait=key ][System:PageBreak ]Just kidding! Heh heh.\nDid I surprise you?[XENO:wait wait=key ][System:PageBreak ]Back when I lived at Companions' Cape,\nI ran a weapons and armour shop.[XENO:wait wait=key ][System:PageBreak ]But Gran Dell already has an excellent shop,\nso there's no need for mine any more.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "I don't think I'm cut out for slacking off\nlike this for too long. Maybe the vendor\nhere could use an assistant...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't just stand around here forever,\nso maybe I'll go back to helping at a shop in Gran Dell.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

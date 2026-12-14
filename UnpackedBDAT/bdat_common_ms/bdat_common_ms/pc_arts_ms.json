@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 127,
-      "name": "Increases damage against [System:Color name=arts_sp ]Machine Soldiers[/System:Color]."
+      "name": "Extra damage to [System:Color name=arts_sp ]Machine God Soldiers[/System:Color]."
     },
     {
       "$id": 7,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 127,
-      "name": "No deflection; extra damage vs Machine Soldiers ([ML:icon icon=enh02 ])."
+      "name": "No deflection; bonus dmg vs Machine God Soldiers ([ML:icon icon=enh02 ])."
     },
     {
       "$id": 9,
@@ -108,7 +108,7 @@
     {
       "$id": 20,
       "style": 127,
-      "name": "Topples ([ML:icon icon=enh37 ]) enemies suffering Break ([ML:icon icon=enh36 ])."
+      "name": "Enemies with Break ([ML:icon icon=enh36 ]) suffer Topple ([ML:icon icon=enh37 ])."
     },
     {
       "$id": 21,
@@ -148,7 +148,7 @@
     {
       "$id": 28,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 29,
@@ -158,7 +158,7 @@
     {
       "$id": 30,
       "style": 127,
-      "name": "Inflicts Break ([ML:icon icon=enh36 ]). [System:Color name=arts_sp ]Side attacks[/System:Color] inflict Slow ([ML:icon icon=enh17 ])."
+      "name": "Inflicts Break ([ML:icon icon=enh36 ]); Slow ([ML:icon icon=enh17 ]) [System:Color name=arts_sp ]from the side[/System:Color]."
     },
     {
       "$id": 31,
@@ -168,7 +168,7 @@
     {
       "$id": 32,
       "style": 127,
-      "name": "Reduces aggro; boosts physical Art damage ([ML:icon icon=enh15 ])."
+      "name": "Reduces Hate; boosts physical Art damage ([ML:icon icon=enh15 ])."
     },
     {
       "$id": 33,
@@ -198,7 +198,7 @@
     {
       "$id": 38,
       "style": 127,
-      "name": "Temporarily gains aggro to draw enemy attacks."
+      "name": "Temporarily gains Hate to draw enemy attacks."
     },
     {
       "$id": 39,
@@ -208,7 +208,7 @@
     {
       "$id": 40,
       "style": 127,
-      "name": "Temporarily gains aggro on attack."
+      "name": "Temporarily gains Hate on attack."
     },
     {
       "$id": 41,
@@ -218,7 +218,7 @@
     {
       "$id": 42,
       "style": 127,
-      "name": "Topples ([ML:icon icon=enh37 ]) an enemy suffering Break ([ML:icon icon=enh36 ])."
+      "name": "Enemies with Break ([ML:icon icon=enh36 ]) suffer Topple ([ML:icon icon=enh37 ])."
     },
     {
       "$id": 43,
@@ -268,7 +268,7 @@
     {
       "$id": 52,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 53,
@@ -328,7 +328,7 @@
     {
       "$id": 64,
       "style": 127,
-      "name": "Paralysis ([ML:icon icon=enh18 ]). Lowers agility ([ML:icon icon=enh28 ]) [System:Color name=arts_sp ]after Bone Upper[/System:Color]."
+      "name": "Paralysis ([ML:icon icon=enh18 ]); [System:Color name=arts_sp ]after Bone Upper[/System:Color], Agility Down ([ML:icon icon=enh28 ])."
     },
     {
       "$id": 65,
@@ -398,7 +398,7 @@
     {
       "$id": 78,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 79,
@@ -468,7 +468,7 @@
     {
       "$id": 92,
       "style": 127,
-      "name": "Use [System:Color name=arts_sp ]after Gale Slash[/System:Color] to inflict Break ([ML:icon icon=enh36 ])."
+      "name": "Inflicts Break ([ML:icon icon=enh36 ]) [System:Color name=arts_sp ]after Gale Slash[/System:Color]."
     },
     {
       "$id": 93,
@@ -488,7 +488,7 @@
     {
       "$id": 96,
       "style": 127,
-      "name": "Phys. Resist Down ([ML:icon icon=enh25 ]); Str. Down ([ML:icon icon=enh27 ]) [System:Color name=arts_sp ]after Gale Slash[/System:Color]."
+      "name": "Phys. Resist Down ([ML:icon icon=enh25 ]); [System:Color name=arts_sp ]after Gale Slash[/System:Color], Str. Down ([ML:icon icon=enh27 ])."
     },
     {
       "$id": 97,
@@ -508,7 +508,7 @@
     {
       "$id": 100,
       "style": 127,
-      "name": "Inflicts Topple ([ML:icon icon=enh37 ]) on an enemy suffering Break ([ML:icon icon=enh36 ])."
+      "name": "Enemies with Break ([ML:icon icon=enh36 ]) suffer Topple ([ML:icon icon=enh37 ])."
     },
     {
       "$id": 101,
@@ -558,7 +558,7 @@
     {
       "$id": 110,
       "style": 127,
-      "name": "Removes aggro. Critical Hit Rate is 100%. ([ML:icon icon=enh35 ])"
+      "name": "Removes Hate. Critical Hit Rate is 100%. ([ML:icon icon=enh35 ])"
     },
     {
       "$id": 111,
@@ -598,7 +598,7 @@
     {
       "$id": 118,
       "style": 127,
-      "name": "On a [System:Color name=arts_sp ]finishing blow[/System:Color], Topples ([ML:icon icon=enh37 ]) enemies in combat."
+      "name": "Topples ([ML:icon icon=enh37 ]) enemies in combat [System:Color name=arts_sp ]on a finishing blow[/System:Color]."
     },
     {
       "$id": 119,
@@ -608,7 +608,7 @@
     {
       "$id": 120,
       "style": 127,
-      "name": "Absorbs aggro from another party member."
+      "name": "Absorbs Hate from another party member."
     },
     {
       "$id": 121,
@@ -688,7 +688,7 @@
     {
       "$id": 136,
       "style": 127,
-      "name": "Greatly restores one party member's HP."
+      "name": "Restores a large amount of HP to one ally."
     },
     {
       "$id": 137,
@@ -708,7 +708,7 @@
     {
       "$id": 140,
       "style": 127,
-      "name": "Chance of Instant Death on [System:Color name=arts_sp ]Dazed[/System:Color] ([ML:icon icon=enh39 ]) enemies."
+      "name": "Dazed ([ML:icon icon=enh39 ]) foes may suffer Instant Death. [System:Color name=arts_sp ]Daze bonus[/System:Color]."
     },
     {
       "$id": 141,
@@ -748,7 +748,7 @@
     {
       "$id": 148,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 149,
@@ -758,7 +758,7 @@
     {
       "$id": 150,
       "style": 127,
-      "name": "Reduces aggro. Actions do not generate aggro. ([ML:icon icon=enh35 ])"
+      "name": "Reduces Hate. Actions do not generate Hate. ([ML:icon icon=enh35 ])"
     },
     {
       "$id": 151,
@@ -918,7 +918,7 @@
     {
       "$id": 182,
       "style": 127,
-      "name": "[System:Color name=arts_sp ]Flank Machine Soldiers[/System:Color] to inflict Panic ([ML:icon icon=enh21 ])."
+      "name": "Panic ([ML:icon icon=enh21 ]) [System:Color name=arts_sp ]from the side vs Machine God Soldiers[/System:Color]."
     },
     {
       "$id": 183,
@@ -938,7 +938,7 @@
     {
       "$id": 186,
       "style": 127,
-      "name": "Inflicts Blaze ([ML:icon icon=enh32 ]) on enemies around the user."
+      "name": "Inflicts Burning Heat ([ML:icon icon=enh32 ]) on enemies around the user."
     },
     {
       "$id": 187,
@@ -988,7 +988,7 @@
     {
       "$id": 196,
       "style": 127,
-      "name": "Blaze damage to enemies in range of target."
+      "name": "Burning Heat damage around the target."
     },
     {
       "$id": 197,
@@ -1178,7 +1178,7 @@
     {
       "$id": 234,
       "style": 127,
-      "name": "Lowers physical resistance of nearby enemies ([ML:icon icon=enh25 ])."
+      "name": "Lowers physical resistance of enemies around the user ([ML:icon icon=enh25 ])."
     },
     {
       "$id": 235,
@@ -1308,7 +1308,7 @@
     {
       "$id": 260,
       "style": 127,
-      "name": "Increased damage to [System:Color name=arts_sp ]enemies suffering Topple[/System:Color] ([ML:icon icon=enh37 ])."
+      "name": "Damage up vs Toppled ([ML:icon icon=enh37 ]) foes. [System:Color name=arts_sp ]Topple bonus[/System:Color]."
     },
     {
       "$id": 261,
@@ -1318,7 +1318,7 @@
     {
       "$id": 262,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 263,
@@ -1378,7 +1378,7 @@
     {
       "$id": 274,
       "style": 127,
-      "name": "Dazes ([ML:icon icon=enh39 ]) [System:Color name=arts_sp ]Machine Soldiers[/System:Color] already Toppled ([ML:icon icon=enh37 ])."
+      "name": "Toppled ([ML:icon icon=enh37 ]): Daze ([ML:icon icon=enh39 ]) on [System:Color name=arts_sp ]Machine God Soldiers[/System:Color]."
     },
     {
       "$id": 275,
@@ -1388,7 +1388,7 @@
     {
       "$id": 276,
       "style": 127,
-      "name": "Inflicts Sleep ([ML:icon icon=enh38 ]). [System:Color name=arts_sp ]Effective vs Machine Soldiers[/System:Color]."
+      "name": "Inflicts Sleep ([ML:icon icon=enh38 ]). [System:Color name=arts_sp ]Effective vs Machine God Soldiers[/System:Color]."
     },
     {
       "$id": 277,
@@ -1478,7 +1478,7 @@
     {
       "$id": 294,
       "style": 127,
-      "name": "Temporarily gains nearby enemy aggro to draw attacks."
+      "name": "Temporarily gains nearby enemy Hate to draw attacks."
     },
     {
       "$id": 295,
@@ -1508,7 +1508,7 @@
     {
       "$id": 300,
       "style": 127,
-      "name": "Increases damage against [System:Color name=arts_sp ]Machine Soldiers[/System:Color]."
+      "name": "Extra damage to [System:Color name=arts_sp ]Machine God Soldiers[/System:Color]."
     },
     {
       "$id": 301,
@@ -1518,7 +1518,7 @@
     {
       "$id": 302,
       "style": 127,
-      "name": "No deflection; extra damage vs Machine Soldiers ([ML:icon icon=enh02 ])."
+      "name": "No deflection; bonus dmg vs Machine God Soldiers ([ML:icon icon=enh02 ])."
     },
     {
       "$id": 303,
@@ -1598,7 +1598,7 @@
     {
       "$id": 318,
       "style": 127,
-      "name": "Greatly restores one party member's HP."
+      "name": "Restores a large amount of HP to one ally."
     },
     {
       "$id": 319,
@@ -1618,7 +1618,7 @@
     {
       "$id": 322,
       "style": 127,
-      "name": "Chance of Instant Death on [System:Color name=arts_sp ]Dazed[/System:Color] ([ML:icon icon=enh39 ]) enemies."
+      "name": "Dazed ([ML:icon icon=enh39 ]) foes may suffer Instant Death. [System:Color name=arts_sp ]Daze bonus[/System:Color]."
     },
     {
       "$id": 323,
@@ -1658,7 +1658,7 @@
     {
       "$id": 330,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 331,
@@ -1668,7 +1668,7 @@
     {
       "$id": 332,
       "style": 127,
-      "name": "Reduces aggro. Actions do not generate aggro. ([ML:icon icon=enh35 ])"
+      "name": "Reduces Hate. Actions do not generate Hate. ([ML:icon icon=enh35 ])"
     },
     {
       "$id": 333,
@@ -1708,7 +1708,7 @@
     {
       "$id": 340,
       "style": 127,
-      "name": "Temporarily gains aggro to draw enemy attacks."
+      "name": "Temporarily gains Hate to draw enemy attacks."
     },
     {
       "$id": 341,
@@ -1718,7 +1718,7 @@
     {
       "$id": 342,
       "style": 127,
-      "name": "Temporarily gains aggro on attack."
+      "name": "Temporarily gains Hate on attack."
     },
     {
       "$id": 343,
@@ -1728,7 +1728,7 @@
     {
       "$id": 344,
       "style": 127,
-      "name": "Topples ([ML:icon icon=enh37 ]) an enemy suffering Break ([ML:icon icon=enh36 ])."
+      "name": "Enemies with Break ([ML:icon icon=enh36 ]) suffer Topple ([ML:icon icon=enh37 ])."
     },
     {
       "$id": 345,
@@ -1778,7 +1778,7 @@
     {
       "$id": 354,
       "style": 127,
-      "name": "Inflicts Daze ([ML:icon icon=enh39 ]) on an enemy suffering Topple ([ML:icon icon=enh37 ])."
+      "name": "Enemies with Topple ([ML:icon icon=enh37 ]) suffer Daze ([ML:icon icon=enh39 ])."
     },
     {
       "$id": 355,
@@ -1838,7 +1838,7 @@
     {
       "$id": 366,
       "style": 127,
-      "name": "Paralysis ([ML:icon icon=enh18 ]). Lowers agility ([ML:icon icon=enh28 ]) [System:Color name=arts_sp ]after Bone Upper[/System:Color]."
+      "name": "Paralysis ([ML:icon icon=enh18 ]); [System:Color name=arts_sp ]after Bone Upper[/System:Color], Agility Down ([ML:icon icon=enh28 ])."
     },
     {
       "$id": 367,

@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]What on Giant God are those?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]What's that[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]A monster's egg sac? Like a cocoon, it's even[XENO:n ]\nabsorbed the wreckage of Machine God Soldiers.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]A monster's egg sac[XENO:line ] maybe?[XENO:n ]\nIt's like a cocoon. It's even got Machine God Soldier wreckage trapped in it[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]Man... What kind of monsters are they?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ]So there's a monster inside?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Probably some type of Arachno...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Yeah, probably something like a spider[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,22 +38,22 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Argh! Urgh! Ahh![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Aaah![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Rein![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rein[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT15 ]No! If that vision comes true, then Rein...![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT15 ]This is bad[XENO:line ][XENO:n ]\nIf that Future Sight was real, Rein will...![XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I've gotta find him![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I have to find him, fast![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

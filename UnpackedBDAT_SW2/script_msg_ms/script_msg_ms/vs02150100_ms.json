@@ -13,47 +13,47 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Captain... Everyone... Those Machine[XENO:n ]\nGod Soldiers! I'll never forgive them![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Captain[XENO:line ] Everyone[XENO:line ][XENO:n ]\nI'll never forgive those damn Machine God Soldiers![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Shulk! The entrance![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk[XENO:line ][XENO:n ]\nThe entrance![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]No! We'll never get in there now...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Damn it! Now we can't reach the Monado down below[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Wait... Let me think here...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Not yet[XENO:line ][XENO:n ]\nThere has to be some other way[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Rein, Fiorung! There's still the mobile artillery![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Rein, Fiorung[XENO:line ]![XENO:n ]\nThere's still the self-propelled gun![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]Right! If we recharge it with those Ether Cylinders[XENO:n ]\nwe collected, we can blast our way in![XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Right![XENO:n ]\nIf we put in the ether cylinders we got earlier,[XENO:n ]\nwe can get it moving again![XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's in the Residential District![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The self-propelled gun's in the Residential District![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Great![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]All right! This is it! Time to avenge[XENO:n ]\nthe colonel and the boys![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Let's go, Shulk! Fiorung![XENO:n ]\nI'll avenge the captain and the others![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

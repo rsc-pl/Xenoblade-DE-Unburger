@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Anyone would think we're not wanted![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]What a nightmare that was![XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Are we ever gonna find her?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are we really going to catch up with her at this rate?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I think you'll find we had to take the long way[XENO:n ]\nbecause somebody pushed a certain button.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks to a certain someone, we're taking a different route[XENO:n ]\nfrom the one the imperial family normally takes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]By \"someone,\" Riki means Rein-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]That certain someone[XENO:n ]\nis you, Rein-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,22 +38,22 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Relax. She will be fine.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, I think it'll be all right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]This route will lead us[XENO:n ]\nto the ritual altar.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]We should still reach[XENO:n ]\nthe altar where the ceremony takes place.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But time is of the essence.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We are taking[XENO:n ]\nthe long way round, though.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "We've got to hurry.[XENO:n ]\nThere's no time to lose![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's hurry.[XENO:n ]\nWe need to catch up with Melia as soon as we can.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

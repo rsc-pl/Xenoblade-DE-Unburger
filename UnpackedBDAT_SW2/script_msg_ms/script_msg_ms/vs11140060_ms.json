@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "This should prevent them from mobilising any[XENO:n ]\nlarge Mechon squads for now. Hopefully we've[XENO:n ]\nimproved the allied force's chances.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They shouldn't be able to send out large forces[XENO:n ]\nfor a while now. Hopefully that'll give[XENO:n ]\nthe alliance a chance to win.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Aniue...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Aniue[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,17 +33,17 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "It looks like the door's been unlocked.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like the door's[XENO:n ]\nbeen unlocked.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Nice. Let's get down to the blast furnace.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right.[XENO:n ]\nLet's go down below the furnace.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "If we're lucky, Fiorung might be down there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, let's go![XENO:n ]\nFiorung might be just past there.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

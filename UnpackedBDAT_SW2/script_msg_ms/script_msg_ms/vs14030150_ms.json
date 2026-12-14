@@ -13,62 +13,62 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "That Face was sent to destroy you.[XENO:wait wait=key ]"
+      "name": "That Face was sent here[XENO:n ]\nto eliminate you.[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I am truly happy you are all right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I'm truly glad you're all right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]You're lying! Gado would[XENO:n ]\nnever try and hurt us![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]That's a lie![XENO:n ]\nGado would never try to kill us![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Sadly his Homs memories [XENO:act act=EVT2 ]no longer remain.[XENO:wait wait=key ]"
+      "name": "He probably has no memory left[XENO:n ]\n[XENO:act act=EVT2 ]of his life as a Homs.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]The current Faces are nothing more than weapons[XENO:n ]\ndesigned to annihilate all life on Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Faces these days[XENO:line ][XENO:n ]\nare nothing but weapons designed to wipe out life in the Giant God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]It can't be![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No!![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Faces are Machine God Soldiers built with brainstems[XENO:n ]\nand metabolic organs taken from captured Homs.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]To make Faces, they take the brainstems and organs[XENO:n ]\nneeded for metabolism from captive Homs and implant them directly into Machine God Soldiers.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Memories and emotion are nothing but[XENO:n ]\na hindrance to an effective weapon.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Memories and emotions get in the way[XENO:n ]\nof turning them into effective weapons.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]However, the early Faces were experimental.[XENO:n ]\nMany retained memories from their former lives.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]But when the first Faces were made,[XENO:n ]\nthey were still experimental,[XENO:n ]\nso many kept their memories of their former lives.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]This prevented them from executing[XENO:n ]\ntheir missions effectively.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]As a result, they often had trouble carrying out their missions.[XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "More recent Faces have had all memories[XENO:n ]\nof their previous lives completely erased.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In the Faces they make now,[XENO:n ]\nall memory of their former lives has been erased.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Is that because of me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could that be[XENO:line ] because of me?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,67 +78,67 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Mumca seems the more likely candidate.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Mumca[XENO:line ] people like him, I suppose.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "His attachment to us was too strong.[XENO:n ]\nYou could say it caused his destruction.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He was too fixated on us.[XENO:n ]\nYou could say that's what led to his downfall.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]That Zord one 'n' all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]That Zord guy seemed much the same.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]You are correct.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, that's right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]No. It's not true. My Gado...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]No[XENO:line ] No[XENO:line ][XENO:n ]\nOh[XENO:line ] Gado[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Carna?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Carna[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Please explain. Why did you... no,[XENO:n ]\nwhy did Egil turn us into Machine God[XENO:n ]\nSoldiers? What is he trying to achieve?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I need you to explain.[XENO:n ]\nWhy are you—no, why is Egil turning us into Machine God Soldiers?[XENO:n ]\nWhat's he after?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]In order to counter the Monado.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]To counter that Monado you hold.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I knew it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I knew it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The Monado is ineffective against the High Entia,[XENO:n ]\nthe Homs - against all races of Giant God.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The Monado doesn't work against the High Entia or Homs,[XENO:n ]\nthe people of the Giant God Realm.[XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Egil suffered a bitter defeat[XENO:n ]\nin the battle one year ago.[XENO:wait wait=key ]"
+      "name": "After suffering at the hands of the Monado[XENO:n ]\nin the battle a year ago, Egil[XENO:wait wait=key ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "After that, he theorised that he could counter[XENO:n ]\nthe Monado by integrating organic life from Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "thought he could counter it[XENO:n ]\nby incorporating their living bodies into his weapons.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Of course. Initially, the Monado[XENO:n ]\ncouldn't take a Homs life.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]That's right. At first, the Monado couldn't cut people.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -148,17 +148,17 @@
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It could not harm those who share the[XENO:n ]\nblood of Zanza. That was its sole weakness.[XENO:n ]\nBut Zanza lifted that constraint.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It can't cut anyone of Zanza's bloodline. That's its only weakness.[XENO:n ]\nBut Zanza himself lifted that restriction.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Those who share the blood of Zanza?[XENO:n ]\nWho is that giant?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You mean Zanza's descendants?[XENO:n ]\nJust who is that giant?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "The progenitor of the Homs.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The ancestor of your people, the Homs.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
@@ -168,7 +168,7 @@
     {
       "$id": 32,
       "style": 125,
-      "name": "And he was once my brother Egil's[XENO:n ]\nfriend, and his greatest enemy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And he was my elder brother Egil's friend and his greatest sworn enemy.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -178,12 +178,12 @@
     {
       "$id": 34,
       "style": 125,
-      "name": "It was Zanza who devastated Machine God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It was Zanza[XENO:line ] who destroyed the Machine God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]What?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Wh-what?![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

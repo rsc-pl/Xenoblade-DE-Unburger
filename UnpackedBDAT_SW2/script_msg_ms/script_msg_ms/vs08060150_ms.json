@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]I must report the Telethia's defeat to His Majesty[XENO:n ]\nand request entry to Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](I must report the outcome of the Telethia hunt to His Majesty[XENO:n ]\nand obtain imperial sanction.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Shulk is depending on me.[XENO:n ]\nI must hurry to the Audience Chamber.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Shulk is waiting[XENO:line ][XENO:n ]\nI must hurry to the audience chamber.)[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

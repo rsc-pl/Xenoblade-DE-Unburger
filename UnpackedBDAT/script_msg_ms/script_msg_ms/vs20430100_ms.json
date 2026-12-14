@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Think that's all of 'em. We're in the clear![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All Fogbeasts eliminated![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Breathe deep, men, and prepare for the next wave![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Catch your breath and prepare for the next attack![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "High Entia, deploy your shields![XENO:n ]\nStop the advance on the gates.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "High Entia, deploy your shields[XENO:n ]\nand stop them charging the gate.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Anyone with a rifle, clean out[XENO:n ]\nsmall targets in range.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Gunners, take out any small ones that come into range.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Eliminating all threats is not our mission![XENO:n ]\nMake no mistake![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's not to wipe out the Fogbeasts![XENO:n ]\nDon't forget that![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,12 +53,12 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "[ML:undisp ]Ma'am![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[ML:undisp ]Yes![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[ML:undisp ]Ma'am![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[ML:undisp ]Yes![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "To arms![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ready yourselves![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

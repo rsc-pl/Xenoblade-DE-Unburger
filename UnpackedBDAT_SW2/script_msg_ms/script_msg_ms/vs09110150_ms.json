@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Prison Island is just ahead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That is Prison Island[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,22 +23,22 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We do. But first we must unlock the seals.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes.[XENO:n ]\nBut we must break the seals.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Seals?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Seals[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "We'll need to unlock two seals to reach Prison Island.[XENO:n ]\nThen a door will appear before us, showing the way.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "Two seals block the route to Prison Island.[XENO:n ]\nBreak them, and a gate will appear,[XENO:n ]\nopening the way.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Got it. Move, everyone![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]All right. Let's hurry, Melia![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

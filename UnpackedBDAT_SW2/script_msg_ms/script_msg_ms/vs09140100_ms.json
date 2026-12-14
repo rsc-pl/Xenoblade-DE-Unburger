@@ -13,52 +13,52 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Can anyone explain what this thing is?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]What are these creatures?[XENO:n ]\nI've never seen anything like them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]I believe it's one of the oldest creatures on Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]These[XENO:line ] probably belong to[XENO:n ]\none of the oldest species in the Giant God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I have only seen them as fossils[XENO:n ]\ndiscovered around the capital.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ]"
+      "name": "Until now, I'd only seen them as fossils[XENO:n ]\nfound around the capital.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]To find that they were trapped on Prison Island...[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]To think they were sealed away in such a place[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Was it protecting the island?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Were they guarding this place?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]That would imply it's sentient. I believe[XENO:n ]\nit's responding to something primitive.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]If they're even that intelligent.[XENO:n ]\nI sense something more primitive in them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Primitive?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Like what?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "It doesn't care who or what we are.[XENO:wait wait=key ]"
+      "name": "They won't tolerate the existence of anything else.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Its instinct was to defend against anything.[XENO:n ]\nBut we'll never really know.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "Maybe some kind of instinct to reject all other life[XENO:line ][XENO:n ]\nJust a hunch, though.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We're losing time here. We still[XENO:n ]\nhaven't reached the island.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We haven't got time to think about it.[XENO:n ]\nWe're going to Prison Island, aren't we?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,

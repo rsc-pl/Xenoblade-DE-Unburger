@@ -13,47 +13,47 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Did you foresee this, Alviss?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Did you foresee this,[XENO:n ]\nAlviss?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "It's you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Foresee what?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Don't play games.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm not pleased.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]No need to be angry.[XENO:n ]\nI only wanted to analyse the boy.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]Don't get angry.[XENO:n ]\nI just wanted to see what they were capable of.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Which was the point, no?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That was necessary, wasn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]I did not interfere with your ministerial affairs.[XENO:n ]\nIn fact, you should be thanking me.[XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]I haven't interfered with your Ministry of Research.[XENO:n ]\nIf anything, I've helped you.[XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "I wonder if he feels the same.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could you say that in front of \"him\"?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]We have all the information we need.[XENO:n ]\nWe know that such a Telethia cannot hurt them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]You should have enough information by now.[XENO:n ]\nA Telethia of that caliber can't defeat \"them.\"[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]You see...nothing can befall him[XENO:n ]\nbefore he sees his dream fulfilled.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ] not against \"an obsession built up over the ages.\"[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

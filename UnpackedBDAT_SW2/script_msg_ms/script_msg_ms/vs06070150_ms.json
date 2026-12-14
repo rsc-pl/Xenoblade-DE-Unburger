@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "The lift don't work![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, this lift isn't working.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Looks like it's been broken for a while.[XENO:n ]\nWe'll have to find another way up.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're right. Maybe it broke a long time ago.[XENO:n ]\nLooks like we'll have to go around.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Another way? You don't mean climb up there?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Go around[XENO:line ]? You don't mean climbing this wall, do you?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "We may have to.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Looks like it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Come on, you can't be serious?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ugh, are you serious!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Why'd someone build a lift that don't work?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's the point of this thing, then!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Let's start looking for a place[XENO:n ]\nwe can climb up.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Come on, let's go.[XENO:n ]\nWe need to find a wall we can climb![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

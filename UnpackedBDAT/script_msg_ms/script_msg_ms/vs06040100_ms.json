@@ -13,122 +13,122 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "So it was you after[XENO:n ]\nall... Dikson.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I thought it was you[XENO:line ][XENO:n ]\nDikson.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "It's been a while, grandpa.[XENO:wait wait=key ]"
+      "name": "Well, old man![XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]One year if my memory hasn't left me.[XENO:n ]\nGood to see you haven't kicked the bucket.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It's been a year since the battle.[XENO:n ]\nSurprised you're not dead yet![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT21 ]Put a sock in it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT21 ]Oh, shut up.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Dunban? Dikson? Are you the heroes[XENO:n ]\nfrom the defence battle a year ago?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Dunban and Dikson?[XENO:n ]\nYou mean the heroes of last year's defence battle[XENO:line ]?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]What's a pretty young lady like you doing[XENO:n ]\nhanging around with this bunch of slackers?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Well, look at that![XENO:n ]\nYou've even got a young lady with you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Dunban-san, Dikson-san, thanks for[XENO:n ]\nhelping out back there.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Thanks for saving us back there,[XENO:n ]\nDunban-san, Dikson-san.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I don't believe we did anything.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No, we're not the ones who saved you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]He's right. Save your thanks for that giant bird.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]That's right.[XENO:n ]\nIf you want to thank anyone, thank that big bird.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]What was that thing?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]What was that huge bird[XENO:line ]?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "A Telethia.[XENO:wait wait=key ]"
+      "name": "A Telethia, a spirit beast[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "A mystical beast that protects the sleeping Giant God.[XENO:wait wait=key ]"
+      "name": "They're spirit beasts that protect the sleeping Giant God.[XENO:n ]\nMonsters that live in its upper regions.[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Though, I've never heard of one ever[XENO:n ]\nventuring down to where us Homs live.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Thing is[XENO:line ][XENO:n ]\nAs far as I know, not one of them's ever come down[XENO:n ]\nto the lower regions where we Homs live[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Strange.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "Strange, isn't it?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]A Telethia. So that's what it's called.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Oh, so that's what it's called.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]A mystical beast that protects the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]A spirit beast that protects the Giant God[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk, Rein, what's your plan from here?[XENO:n ]\nFollow that metal-faced machine, I presume?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]By the way, Shulk, Rein,[XENO:n ]\nwhat are you planning to do now?[XENO:n ]\nStill going after Black Face?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]What else? He's gonna pay for what he did to Fiorung.[XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Of course![XENO:n ]\nHe's the one who killed Fiorung![XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Well then. There's only one place he'd go.[XENO:n ]\nGalahad Fortress in Sword Valley.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hm[XENO:line ][XENO:n ]\nThere's only one place Black Face is likely to be heading.[XENO:n ]\nThe Galahad Trench beyond Sword Valley.[XENO:wait wait=key ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "A year ago, those things were building a[XENO:n ]\nhuge fortress, right in the valley.[XENO:wait wait=key ]"
+      "name": "A year ago, they were building a huge fortress there.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Tactically, it's an excellent location to launch attacks from.[XENO:n ]\nI feel there's a strong chance they've now finished building it.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "A forward base for invading the Giant God Realm[XENO:line ][XENO:n ]\nWhat if that fortress is finished and up and running?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]That would explain why both[XENO:n ]\ncolonies were attacked recently.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]They did attack Colony 6 and Colony 9,[XENO:n ]\nafter all.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Sword Valley... The very place where[XENO:n ]\nwe made our last stand one year ago.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You mean where we fought last year's defence battle?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]So it's settled. Bash down a fortress and[XENO:n ]\nsmash some metal brains![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Then it's simple.[XENO:n ]\nWe'll storm that fortress,[XENO:n ]\nand this time, Black Face[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -143,72 +143,72 @@
     {
       "$id": 27,
       "style": 125,
-      "name": "There's somewhere else I need to go first.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Before that[XENO:line ][XENO:n ]\nThere's somewhere I need to go[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But what could be more important than...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Somewhere you need to go[XENO:line ]![XENO:wait wait=key ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Did you see it? Another vision?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Did you see something?[XENO:n ]\nAnother vision!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]A vision? What the heck's that?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]A vision?[XENO:n ]\nWhat's that?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "These visions sound pretty handy.[XENO:n ]\n[XENO:act act=EVT_EXT9 ]Well, out with it. What d'ya see?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I see. That's a handy power.[XENO:n ]\n[XENO:act act=EVT_EXT9 ][XENO:line ]So what did you see?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I was somewhere very high up.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Somewhere really high up[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "I was fighting at the peak of a huge tower.[XENO:n ]\nFighting Black Face.[XENO:wait wait=key ]"
+      "name": "I was fighting Black Face[XENO:n ]\nat what looked like the top of a huge tower.[XENO:wait wait=key ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "I heard a voice, and then the Monado's power[XENO:n ]\nwas unleashed. His armour instantly gave way.[XENO:wait wait=key ]"
+      "name": "I heard someone's voice,[XENO:n ]\nand the Monado's power was unleashed[XENO:line ][XENO:n ]\nI could cut through their armour with ease.[XENO:wait wait=key ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]The Monado doesn't work on Black Face[XENO:n ]\nat the moment, but if that vision comes true...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]We can't beat them with the Monado as it is.[XENO:n ]\nBut if what I saw in my vision is true[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]A tower? Doesn't give us much to go on.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]A tower[XENO:line ], eh?[XENO:n ]\nCan't tell much from that alone.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Can you remember anything else from your vision?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Didn't you see anything else[XENO:n ]\nthat might tell us where it was?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "I remember a huge horn.[XENO:wait wait=key ]"
+      "name": "A single horn[XENO:line ] Its head![XENO:wait wait=key ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]That's it! As I fought Black Face,[XENO:n ]\nI could see the Giant God's head.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]While I was fighting Black Face,[XENO:n ]\nI could see the Giant God's head below me.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
@@ -218,42 +218,42 @@
     {
       "$id": 42,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]I've never been.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]I've never been there myself.[XENO:wait wait=key ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But I've heard of a black tower[XENO:n ]\nat the head of the Giant God.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]But I've heard there's a huge black tower[XENO:n ]\non top of the Giant God's head.[XENO:wait wait=key ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "They say it was built by the ancient High Entia race.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "They say an ancient race called the High Entia[XENO:n ]\nbuilt it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The High Entia are real?[XENO:n ]\nI thought they were a myth![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I thought the High Entia[XENO:n ]\nwere just a legend?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]I wouldn't blame you, son.[XENO:n ]\nAn ancient race living at the top of the Giant God?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT4 ]Can't blame you for thinking that.[XENO:n ]\nThe High Entia are an ancient race in the Giant God's upper regions.[XENO:wait wait=key ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It does sound crazy. But Giant God is home to all kinds of[XENO:n ]\ndifferent people, not just us. That includes the High Entia.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]There's more than just us Homs in the Giant God Realm.[XENO:n ]\nThere are several races, all with different looks and cultures.[XENO:n ]\nThe High Entia are one of them.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The High Entia? I'd dismissed them as folklore as well.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The High Entia, eh?[XENO:n ]\nI've heard rumours about them myself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Never assume anything.[XENO:n ]\nSeeing is believing, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]You'll get a shock[XENO:n ]\nwhen you see what they look like![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
@@ -268,82 +268,82 @@
     {
       "$id": 52,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Dikson-san really is amazing![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]You're amazing, Dikson-san![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "What can I say? I'm well travelled.[XENO:wait wait=key ]"
+      "name": "East today, west tomorrow.[XENO:wait wait=key ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": "And it's all for your future. Day and night[XENO:n ]\nI've searched for new lands, met new cultures[XENO:n ]\nand gained knowledge for our people.[XENO:wait wait=key ]"
+      "name": "To safeguard your future, youngsters,[XENO:n ]\nI seek out uncharted lands day and night, meeting other races,[XENO:n ]\nbringing back their culture and technology to strengthen the Homs.[XENO:wait wait=key ]"
     },
     {
       "$id": 55,
       "style": 125,
-      "name": "The life of a wandering old fool.[XENO:n ]\nA lonely one at that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's why I wander the world.[XENO:n ]\nIt's a lonely life.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 56,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]Stop your whining.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT16 ]What's with the theatrics?[XENO:wait wait=key ]"
     },
     {
       "$id": 57,
       "style": 125,
-      "name": "You do it 'cos you enjoy it.[XENO:n ]\nAnd you make a tidy profit.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "You just do it for fun, don't you?[XENO:n ]\nAnd you make a fair bit out of it.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 58,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Who asked you, Dunban?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]That's a bit harsh, Dunban![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 59,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Well then, Shulk, what's it to be?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]So you're serious about this,[XENO:n ]\nShulk?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 60,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We'll head there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 61,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]There are alternatives. We could abandon[XENO:n ]\nthe colonies, find a place the Machine God Soldiers will not[XENO:n ]\ndiscover and live in secret.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We could abandon the colonies,[XENO:n ]\nfind somewhere beyond the Machine God Soldiers' reach[XENO:n ]\nand live in hiding together.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 62,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I realised something when we were fighting Zord. Wherever[XENO:n ]\nwe go, they'll follow. We can't run from these things.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Fighting Zord showed me how powerful they are[XENO:n ]\nand how relentless they can be.[XENO:n ]\nNo matter where we run, they'll find us sooner or later.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 63,
       "style": 125,
-      "name": "We must fight on.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In that case[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 64,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I see. Then I am obliged to join you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I see.[XENO:n ]\nThen I'll come too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 65,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Even Dunban-san?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]You too, Dunban-san!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 66,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Scared I'll get hurt?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Does that worry you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 67,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT15 ]No way! We know you're stronger than anything![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT15 ]Not at all![XENO:n ]\nI'd feel a lot more confident with you there![XENO:wait wait=key ]"
     },
     {
       "$id": 68,
@@ -358,57 +358,57 @@
     {
       "$id": 70,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I've recovered a great deal since we last met.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I'm feeling a lot better, too.[XENO:wait wait=key ]"
     },
     {
       "$id": 71,
       "style": 125,
-      "name": "And that miserly old coot over there made me this.[XENO:wait wait=key ]"
+      "name": "And there's this sword that money-grubber over there made.[XENO:wait wait=key ]"
     },
     {
       "$id": 72,
       "style": 125,
-      "name": "It's thin and light, but incredibly sharp. It should at[XENO:n ]\nleast let you strike before a Machine God Soldier can.[XENO:act act=EVT_EXT3 ][XENO:wait wait=key ]"
+      "name": "It's thin and light, but exceptionally sharp.[XENO:n ]\nI can at least get the jump on Machine God Soldiers.[XENO:act act=EVT_EXT3 ][XENO:wait wait=key ]"
     },
     {
       "$id": 73,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]I might not be in peak condition, but I'm useful.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Just think of me as the one clearing the way.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 74,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I can't thank you enough.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Oh, don't be so modest![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 75,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We're in it together now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I'm counting on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 76,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]You can count on us, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]And we're counting on you![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 77,
       "style": 125,
-      "name": "Who's a miser? It's specially carved from Machine[XENO:n ]\nGod Soldier armour. Of course it costs a lot![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tch. Who are you calling a money-grubber?[XENO:n ]\nIt's specially crafted from Machine God Soldier armour.[XENO:n ]\nOf course it costs a lot![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 78,
       "style": 125,
-      "name": "So you keep saying...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There you have it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 79,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]If you wanna go to the Giant God's head, you'll[XENO:n ]\nneed a guide to get to the upper regions.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Well, if you're headed for the top of the Giant God's head,[XENO:n ]\nlet me show you how to get to the upper regions.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 80,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We're at the bottom, so I guess[XENO:n ]\nthe only way to go is up.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We're still in the lower regions of the Giant God.[XENO:n ]\nWe need to reach the upper regions first.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 81,
@@ -418,22 +418,22 @@
     {
       "$id": 82,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But we'll need to go up[XENO:n ]\nthe lower back first.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]For us Homs travelling on foot,[XENO:n ]\nthe only way up is through the Giant God's waist.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 83,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]The lower back...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Its waist[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 84,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Colony 6 is right at the[XENO:n ]\ntop of the Giant God's leg.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yeah. Colony 6, where we are now,[XENO:n ]\nis right here on the Giant God—its crotch.[XENO:wait wait=key ]"
     },
     {
       "$id": 85,
       "style": 125,
-      "name": "So we'll have to head around the waist.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "So we'll go the long way round to reach its waist.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 86,

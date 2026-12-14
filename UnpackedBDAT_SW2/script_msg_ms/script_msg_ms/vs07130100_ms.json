@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Riki? You do know where[XENO:n ]\nthe Telethia is, don't you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]So you do know[XENO:n ]\nwhere the Telethia is, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]Melia-chan, you said you hurt the Dinobeast-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Melia-chan,[XENO:n ]\nyou said you wounded the Dinobeast-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,27 +38,27 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT18 ]I hear the injured Dinobeast[XENO:n ]\nrests by ether crystals-mo.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT18 ]A wounded Dinobeast[XENO:n ]\napparently rests near ether crystals-mo.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]So if we find the ether crystals, the[XENO:n ]\nDinobeast should be there too-mo![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]So if we look for ether crystals,[XENO:n ]\nwe're bound to find the Dinobeast-mo![XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Donga told me this, so it can't be wrong-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Donga told me, so it must be true-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]So you do know a thing or two about this monster.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]So you do know something useful.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Guess we'll be searching for some ether crystals then.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Let's check every ether crystal we come across, then.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

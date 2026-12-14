@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,22 +23,22 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "I can hear something.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can hear[XENO:line ] something.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "What? I can't hear anything.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What? I don't hear anything[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Maybe our sense of hearing isn't strong enough.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's probably a sound we can't hear.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Low sounds. More than one.[XENO:n ]\nWatch out! Something's here![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A low sound[XENO:line ] There are several, all around us.[XENO:n ]\nBe careful, something's here![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

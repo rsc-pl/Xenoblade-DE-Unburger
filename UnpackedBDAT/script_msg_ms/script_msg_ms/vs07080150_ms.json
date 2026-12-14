@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "So this big tree is where the Nopon live?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, so somewhere back there[XENO:n ]\nis a tree full of Nopon?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Ah! It's the Bird[XENO:n ]\nPerson-mo! Welcome back-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah! It's the Bird Person-mo![XENO:n ]\nWelcome back-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I shall take you to the village chief. Follow me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I'll take you to the village chief.[XENO:n ]\nCome on, follow me.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

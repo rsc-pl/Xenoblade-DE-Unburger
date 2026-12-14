@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "This is the Tomb. Defensive measures[XENO:n ]\nprevent intruders from entering.[XENO:wait wait=key ]"
+      "name": "This is the Tomb.[XENO:n ]\nThere's a defense system inside to repel intruders.[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "You will have to circumvent these[XENO:n ]\nto move within the Tomb.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "As long as the Tomb is operational,[XENO:n ]\nthere's no avoiding it. Stay alert.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,127 +28,127 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "I am from a long line of seers dedicated[XENO:n ]\nto serving the imperial family.[XENO:wait wait=key ]"
+      "name": "I'm descended from a line of seers[XENO:n ]\nwho've served the imperial family for generations.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]My visions help to protect the empire.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Our duty is to see the future[XENO:n ]\nand avert danger to the empire.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "But you're a Homs...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But you're a Homs?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes. But that is for another time.[XENO:n ]\nMy ancestry is not easily explained.[XENO:wait wait=key ][XENO:act act=EVT_EXT10 ]"
+      "name": "[XENO:act act=EVT1 ]Yes. I'll tell you how that came about another time.[XENO:n ]\nMy family history is complicated.[XENO:wait wait=key ][XENO:act act=EVT_EXT10 ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "And my ability to see the future[XENO:n ]\nis equally complicated.[XENO:wait wait=key ]"
+      "name": "And my ability to see the future[XENO:n ]\nworks a little differently.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "You might say I have my own ritual.[XENO:wait wait=key ]"
+      "name": "I have to make certain preparations[XENO:line ][XENO:n ]\nor rather, perform something like a ritual.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Is it not the same for you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Don't you have to do that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "No. My visions appear suddenly,[XENO:n ]\nwithout warning.[XENO:wait wait=key ]"
+      "name": "No. With me, images[XENO:n ]\njust flash into my mind without warning.[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "At first, they're obscure. Then as it gets closer[XENO:n ]\nto the event, I start to understand.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They're vague at first,[XENO:n ]\nbut get clearer as the event draws nearer.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "It seems you possess[XENO:n ]\na power greater than I.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then I'd say your power[XENO:n ]\nis probably much greater than mine.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "I still have not seen any danger[XENO:n ]\nbefall Her Highness.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In fact, I didn't foresee the danger[XENO:n ]\nHer Highness is about to face.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Not much use as a seer then, are you?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]If you can't see Melia's in danger,[XENO:n ]\nyou're not much of a seer, are you?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Nothing passes you by, does it?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT10 ]You're surprisingly perceptive.[XENO:n ]\nThat's why I asked for your help.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Now you see why I asked for your help. What a lucky[XENO:n ]\ncoincidence that I happened to see you in danger.[XENO:wait wait=key ][XENO:act act=EVT_EXT12 ][XENO:del del=this ]"
+      "name": "It was sheer luck[XENO:n ]\nthat I saw you were in danger.[XENO:wait wait=key ][XENO:act act=EVT_EXT12 ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]A coincidence?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]That was just luck?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But I've seen you use the Monado![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]But back then, you used the Monado![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "The Monado has been passed down[XENO:n ]\nthe imperial line for generations.[XENO:wait wait=key ]"
+      "name": "The lore of the Monado[XENO:n ]\nhas been passed down in the imperial family since ancient times.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "The sword of the Giant God. It is compelled[XENO:n ]\nto do its master's bidding.[XENO:wait wait=key ]"
+      "name": "The Monado was once the Giant God's sword. A wielder's will[XENO:line ][XENO:n ]\nwhat they want to happen.[XENO:wait wait=key ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Magnified greatly, it has the power to control[XENO:n ]\nthe very fabric of our world - ether.[XENO:wait wait=key ]"
+      "name": "It amplifies that will[XENO:n ]\nand acts upon ether, the fundamental principle of this world.[XENO:wait wait=key ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "Control the ether and your will is made reality.[XENO:n ]\nI willed it, and it happened. That is all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's apparently how it makes that will a reality.[XENO:n ]\nSo I focused on what I wanted.[XENO:n ]\nThat's all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Perhaps due to that power, the High Entia[XENO:n ]\nsealed away the Monado for centuries.[XENO:wait wait=key ]"
+      "name": "Perhaps because of that power,[XENO:n ]\nthe High Entia sealed it away long ago.[XENO:wait wait=key ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "Eventually, it found its way into the hands of[XENO:n ]\nthe Homs, and then you, Shulk.[XENO:wait wait=key ]"
+      "name": "After countless years, it fell into the hands of the Homs,[XENO:n ]\nand now it's in yours.[XENO:wait wait=key ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "A coincidence or something more?[XENO:n ]\nYou must discover this yourself.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Can that really be coincidence?[XENO:n ]\nIt's your responsibility to find out what it means.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "For you are the one who wields the Monado.[XENO:wait wait=key ]"
+      "name": "As the one entrusted with the Giant God's sword.[XENO:wait wait=key ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "The Giant God is stirring.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Giant God[XENO:line ][XENO:n ]\nis about to awaken.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

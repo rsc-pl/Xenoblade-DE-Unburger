@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "Look. It's a switch to activate a lift. If we[XENO:n ]\ncan get it to work, it should take us up.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "Look, that's the lift control.[XENO:n ]\nIf we get it working, we should be able to reach the next levels.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Let's ride it right away-mo~![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Let's ride it right away-moo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Boring![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Kyuu[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,17 +43,17 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Well, if we could find the main power supply...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Hmm[XENO:line ][XENO:n ]\nIf we could just find the main power supply[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]OK people, let's get lookin'.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]No choice, then. Let's look for it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah. If we can connect the power to the[XENO:n ]\nswitch, we should be able to use the lift.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah, once we've got power back to the controls,[XENO:n ]\nthe lift should work.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

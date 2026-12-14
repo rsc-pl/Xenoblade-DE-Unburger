@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "I...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You know[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I never forgot you, or the others.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I never forgot you, Shulk,[XENO:n ]\nor any of the others.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Then, why?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh? Then[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Because I wasn't me anymore.[XENO:n ]\nI wanted to call out, but I couldn't.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I wanted to call out to everyone, but I couldn't.[XENO:n ]\nI'd stopped being myself[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Back then, when the Machine God Soldiers[XENO:n ]\nattacked Colony 9[XENO:line len=2 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Back then, when the Machine God Soldiers attacked me in Colony 9[XENO:line len=2 ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

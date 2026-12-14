@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 50,
-      "name": "Attacks pierce Machine God Soldier armour[XENO:n ]\nand deal additional damage."
+      "name": "Machine God Soldier armour won't deflect[XENO:n ]\nattacks, which deal extra damage."
     },
     {
       "$id": 5,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 50,
-      "name": "Reduces aggro and increases[XENO:n ]\nphysical Art damage."
+      "name": "Reduces Hate and increases[XENO:n ]\nphysical Art damage."
     },
     {
       "$id": 17,
@@ -103,12 +103,12 @@
     {
       "$id": 19,
       "style": 50,
-      "name": "Taunt the enemy to draw aggro[XENO:n ]\nand direct their attacks at you."
+      "name": "Taunt the enemy to draw Hate[XENO:n ]\nand direct their attacks at you."
     },
     {
       "$id": 20,
       "style": 50,
-      "name": "Draw attention with a sweeping blow[XENO:n ]\nto gain aggro from nearby enemies."
+      "name": "Draw attention with a sweeping blow[XENO:n ]\nto gain Hate from nearby enemies."
     },
     {
       "$id": 21,
@@ -143,12 +143,12 @@
     {
       "$id": 27,
       "style": 50,
-      "name": "An aura that generates heavy aggro[XENO:n ]\nto draw enemies' attention."
+      "name": "An aura that generates heavy Hate[XENO:n ]\nto draw enemies' attention."
     },
     {
       "$id": 28,
       "style": 50,
-      "name": "An aura that lets you get back up once[XENO:n ]\nthrough sheer will before defeat."
+      "name": "An aura that lets you rise by sheer will[XENO:n ]\nonce, just before incapacitation."
     },
     {
       "$id": 29,
@@ -178,7 +178,7 @@
     {
       "$id": 34,
       "style": 50,
-      "name": "An aura that prevents knockback,[XENO:n ]\nbeing launched and loss of aggro."
+      "name": "An aura that prevents knockback,[XENO:n ]\nbeing launched and loss of Hate."
     },
     {
       "$id": 35,
@@ -283,7 +283,7 @@
     {
       "$id": 55,
       "style": 50,
-      "name": "An elusive stance that clears aggro[XENO:n ]\nand boosts critical rate."
+      "name": "An elusive stance that clears Hate[XENO:n ]\nand boosts critical rate."
     },
     {
       "$id": 56,
@@ -308,7 +308,7 @@
     {
       "$id": 60,
       "style": 50,
-      "name": "Draw attention with a flashy display[XENO:n ]\nto absorb battle members' aggro."
+      "name": "Draw attention with a flashy display[XENO:n ]\nto absorb battle members' Hate."
     },
     {
       "$id": 61,
@@ -348,7 +348,7 @@
     {
       "$id": 68,
       "style": 50,
-      "name": "Fire a healing ether round[XENO:n ]\nto greatly restore one ally's HP."
+      "name": "Fire a healing ether round[XENO:n ]\nto restore a large amount of one ally's HP."
     },
     {
       "$id": 69,
@@ -373,7 +373,7 @@
     {
       "$id": 73,
       "style": 50,
-      "name": "Fire a special ether round[XENO:n ]\nthat raises an ally's Tension."
+      "name": "Fire a special ether round[XENO:n ]\nthat raises allies' Tension."
     },
     {
       "$id": 74,
@@ -383,7 +383,7 @@
     {
       "$id": 75,
       "style": 50,
-      "name": "An aura that stops aggro buildup,[XENO:n ]\nmaking enemies less likely to target you."
+      "name": "An aura that stops Hate buildup,[XENO:n ]\nmaking enemies less likely to target you."
     },
     {
       "$id": 76,
@@ -423,7 +423,7 @@
     {
       "$id": 83,
       "style": 50,
-      "name": "An aura that lets Riki play dead[XENO:n ]\nand ambush unsuspecting enemies."
+      "name": "An aura: play dead to distract enemies,[XENO:n ]\nthen ambush them when off guard."
     },
     {
       "$id": 84,
@@ -433,7 +433,7 @@
     {
       "$id": 85,
       "style": 50,
-      "name": "An aura for a hero who faces the foe[XENO:n ]\nwith power bestowed by the heavens."
+      "name": "An aura for a hero who faces forward[XENO:n ]\nand fights with heaven-granted power."
     },
     {
       "$id": 86,
@@ -448,7 +448,7 @@
     {
       "$id": 88,
       "style": 50,
-      "name": "An aura that deals heavy damage[XENO:n ]\nwhen Riki suddenly loses his temper."
+      "name": "An aura that deals heavy damage[XENO:n ]\nwhen Riki flies into an inexplicable rage."
     },
     {
       "$id": 89,
@@ -458,7 +458,7 @@
     {
       "$id": 90,
       "style": 50,
-      "name": "Cheer allies on to heal them.[XENO:n ]\nMore debuffs mean more healing."
+      "name": "Cheer allies on to heal them.[XENO:n ]\nMore debuffs on an ally mean more healing."
     },
     {
       "$id": 91,
@@ -468,7 +468,7 @@
     {
       "$id": 92,
       "style": 50,
-      "name": "More debuffs mean greater damage,[XENO:n ]\nbut the enemy's debuffs are removed."
+      "name": "More debuffs on an enemy mean more damage,[XENO:n ]\nbut those debuffs are removed."
     },
     {
       "$id": 93,
@@ -528,7 +528,7 @@
     {
       "$id": 104,
       "style": 50,
-      "name": "Summon fire to raise Strength.[XENO:n ]\nDischarge it to inflict Blaze."
+      "name": "Summon fire to raise Strength.[XENO:n ]\nRelease it to inflict Burning Heat."
     },
     {
       "$id": 105,
@@ -763,7 +763,7 @@
     {
       "$id": 151,
       "style": 50,
-      "name": "Release special ether\nthat raises an ally's Tension."
+      "name": "Release special ether\nthat raises allies' Tension."
     },
     {
       "$id": 152,

@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Phew... Guess we're still in one piece.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Phew[XENO:line ] Looks like we made it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,77 +23,77 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "It happened so quickly that[XENO:n ]\nI didn't get a good look myself...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It happened so fast that I didn't get[XENO:n ]\na good look either[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "I saw some flickering around the capital,[XENO:n ]\nthen suddenly, a black beam...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The capital flickered, and the next thing I knew,[XENO:n ]\na black beam shot out of it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "A black beam...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A black beam[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Some new defensive measure, perhaps...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It may be a new defence system in the capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "The Junks... Can it fly?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Junks[XENO:line ] Can it still fly?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Some components sustained heavy damage.[XENO:n ]\nIt won't budge until we can swap them out.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Several parts are damaged,[XENO:n ]\nso not until I replace them with new ones.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "It won't budge until we can swap them out.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not until I replace them with new ones.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Right...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "It's fine! They're not particularly rare parts.[XENO:n ]\nThey'll have them in Achamoth.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't worry! The parts aren't anything special,[XENO:n ]\nso we should find them in the capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "*Sigh*[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Haah...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "You make it sound very simple.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Must be nice to think everything is so simple.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Remember, we are still very\nmuch in the dark here...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We have no idea[XENO:n ]\nwhat may lie ahead[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Good thing I came prepared.[XENO:n ]\nWe'll probably be needing this.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm glad I brought this along[XENO:n ]\nin case something like this happened.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Nee-chan! They're[XENO:n ]\ncoming from the right-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nee-chan![XENO:n ]\nThey're coming from the right-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Leave the right to Nene-mo![XENO:n ]\nKino will take the left-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Leave the right to me-mo![XENO:n ]\nKino, take the left-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
@@ -103,12 +103,12 @@
     {
       "$id": 19,
       "style": 125,
-      "name": "Those voices![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That voice![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "A-are those...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, that's[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,

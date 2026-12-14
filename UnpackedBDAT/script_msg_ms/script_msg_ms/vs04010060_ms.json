@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]If we just came up the Giant God's shin...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]We came up the Giant God's shin,[XENO:n ]\nso[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Then this must be its kneecap, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "this must be around the kneecap.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]Great! I love a good climb.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Right![XENO:n ]\nLet's go, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

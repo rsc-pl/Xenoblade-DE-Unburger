@@ -13,52 +13,52 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "I've never seen anywhere like this![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I never knew a place like this existed[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]Y'see? This is why I've been saying you[XENO:n ]\nneed to get out of the lab every now and then.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Told you, didn't I, Shulk?[XENO:n ]\nYou can't spend all day doing research. Get outside![XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We're aiming to get inside the Giant God.[XENO:n ]\nWe can get to the upper regions from there.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Right, we're heading for the far end of the marsh.[XENO:n ]\nFrom there we can reach the Giant God's upper regions.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Wow... I've never thought about going inside the Giant God.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Even those of us who lived in Colony 6[XENO:n ]\nhave never been that far in[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]The closer we get to the top, the more[XENO:n ]\nmonster trouble we're gonna run into.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Yeah.[XENO:n ]\nThe closer you get to the Giant God's upper regions,[XENO:n ]\nthe more active the monsters become.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "The only things that venture this far in are the[XENO:n ]\nenterprising Nopon and curious types like me.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "Only enterprising Nopon[XENO:n ]\nor an oddball like me would venture that far in.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]And you're planning to take us somewhere like that?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]You're taking us somewhere like that,[XENO:n ]\nare you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]You wanna get to the top?[XENO:n ]\nThen this is the only way.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Can't be helped.[XENO:n ]\nWe won't reach the Giant God's head otherwise.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]We'll push on. No matter what.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]We'll go.[XENO:n ]\n[XENO:line ]No matter what we're walking into.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]That's the spirit, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]That's the spirit![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

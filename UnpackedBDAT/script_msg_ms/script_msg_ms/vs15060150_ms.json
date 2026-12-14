@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]When you are ready to depart for[XENO:n ]\nthe Machine God, let my father know.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]When you're ready to head to the Machine God's back,[XENO:n ]\nplease let Father know.[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I will prepare the vessel.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "I'll start preparing for the flight myself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,27 +28,27 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Oi! Look at that! What the?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Hey, look![XENO:n ]\nIs that[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "The Machine God... It's moving...![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Machine God[XENO:line ] It's moving[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "There is little time left.[XENO:n ]\nWe must stop Egil this time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It seems we have little time left.[XENO:n ]\nThis time, we have to stop Egil[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]It is in your hands, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]We're counting on you, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I know.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

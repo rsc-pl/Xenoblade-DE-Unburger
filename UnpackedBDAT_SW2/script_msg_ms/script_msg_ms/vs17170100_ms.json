@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Where are we?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Waaah! What is this?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]What is this-mo? Night now-mo?![XENO:n ]\nDid Riki doze off-mo?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]What's this place-mo? When did it get dark-mo?![XENO:n ]\nDid Riki fall asleep-mo?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Look down! Look at all the stars![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Look! There's sky beneath our feet, too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "We're not on Giant God any more.[XENO:n ]\nThere's no land or sea either.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When did we get outside the Giant God[XENO:line ]?[XENO:n ]\nAnd there's no land or sea[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

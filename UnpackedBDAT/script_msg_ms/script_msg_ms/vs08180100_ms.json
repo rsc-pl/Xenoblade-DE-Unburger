@@ -18,27 +18,27 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "Those who enter the Tomb must do so alone.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The rite must be completed unaided.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Her life, or death, is in the hands of fate.[XENO:wait wait=key ]"
+      "name": "Even if she perishes, that is fate.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Those not worthy of the throne[XENO:n ]\nare exactly that![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]It simply means[XENO:n ]\nshe was not fit to rule![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "You can't seriously think that?[XENO:wait wait=key ]"
+      "name": "Are you seriously[XENO:n ]\nsaying that?[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]This is your younger sister! This is Melia![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]She's your little sister![XENO:n ]\nIt's Melia we're talking about![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,62 +48,62 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "But Dunban![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dunban[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]This ritual holds a special significance.[XENO:n ]\nIt is wrong for us to interfere.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It must be an important rite.[XENO:n ]\nWe're in no position to interfere.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]I don't like it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]But![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "But am I right in saying that the rules of this[XENO:n ]\nritual affect only High Entia?[XENO:wait wait=key ]"
+      "name": "But that's a rule[XENO:n ]\namong you High Entia, right?[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "And if some strange Homs happened to get[XENO:n ]\ninvolved, it wouldn't cause a problem?[XENO:wait wait=key ]"
+      "name": "Then surely you won't mind[XENO:n ]\nif a few Homs get involved?[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Or is there some rule that prohibits[XENO:n ]\nHoms from entering the Tomb?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Or is there a rule[XENO:n ]\nthat says Homs aren't allowed[XENO:n ]\ninside the tomb?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]No, I suppose not.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Well[XENO:line ] no, there isn't.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Then look at it this way.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Then relax a little.[XENO:wait wait=key ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "I don't need to know how big a deal this[XENO:n ]\nritual is to your people.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "I don't know how much[XENO:n ]\nthis pilgrimage to the tomb means to your people.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Nothing can outweigh your younger sister's life.[XENO:wait wait=key ]"
+      "name": "But[XENO:line ] surely it can't be worth[XENO:n ]\nyour younger sister's life?[XENO:wait wait=key ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]Cut us a break, and we'll save her.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]So,[XENO:n ]\nleave it to us.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Who are you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You are[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,47 +113,47 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "They want to crush the Machine God Soldiers.[XENO:n ]\nI suppose I'm something like their guardian.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They're out to crush the Machine God Soldiers.[XENO:n ]\nI'm something of a guardian to them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Dunban. I know you.[XENO:wait wait=key ]"
+      "name": "Dunban[XENO:line ][XENO:n ]\nI see. You are the one[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "A year ago at Sword Valley, he used the Monado[XENO:n ]\nto drive back the Machine God Soldier army, I'm told.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "who wielded the Monado in the battle at Sword Valley a year ago[XENO:n ]\nand drove back the Machine God Soldier army.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]You know a lot about a battle[XENO:n ]\nyou never showed up to.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]If you knew that much,[XENO:n ]\nyou could've come to help us back then.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]My apologies. We do not concern[XENO:n ]\nourselves with the wars of others.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]Forgive me[XENO:line ] We prefer not to fight[XENO:n ]\nwith other peoples,[XENO:wait wait=key ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Even if it were a Machine God Soldier...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "even if they happen to be[XENO:n ]\nMachine God Soldiers.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I was only joking![XENO:n ]\nYou had your reasons.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Just kidding, just kidding.[XENO:n ]\nEveryone has their reasons.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "I can see that with all these defence[XENO:n ]\nsystems you don't really need to fight.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I suppose that explains[XENO:n ]\nall those defensive installations floating around.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "Then it is decided.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like we've reached an agreement.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -163,7 +163,7 @@
     {
       "$id": 31,
       "style": 125,
-      "name": "Her Highness has already entered.[XENO:n ]\nShulk, you should hurry.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Her Highness should already have entered the tomb.[XENO:n ]\nShulk, you'd better hurry.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

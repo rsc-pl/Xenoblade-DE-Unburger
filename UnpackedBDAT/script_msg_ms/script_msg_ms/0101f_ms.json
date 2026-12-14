@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "This is Tephra Cave.[XENO:n ]\nI really don't like it in there.[XENO:wait wait=key ][System:PageBreak ]I have to find Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tephra Cave lies ahead[XENO:line ][XENO:n ]Why did I even come here?[XENO:wait wait=key ][System:PageBreak ]Right, I need to find Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "This is Tephra Cave.[XENO:wait wait=key ][System:PageBreak ]The debris siren is sounding.[XENO:n ]\nWe'd better go to the lab.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tephra Cave is up ahead.[XENO:wait wait=key ][System:PageBreak ]The debris siren is sounding.[XENO:n ]\nWe'd better go to the lab.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 126,
-      "name": "With things like this...[XENO:wait wait=key ][System:PageBreak ]That's it! If we[XENO:n ]\ngo to Dunban-san's![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "At a time like this[XENO:line ][XENO:wait wait=key ][System:PageBreak ]That's it![XENO:n ]We should go see Dunban-san![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -73,12 +73,12 @@
     {
       "$id": 13,
       "style": 126,
-      "name": "We gotta get it together.[XENO:wait wait=key ][System:PageBreak ]We ain't got no business here.[XENO:n ]\nThe Monado's in the lab![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come on, calm down[XENO:line ][XENO:wait wait=key ][System:PageBreak ]No point coming this way.[XENO:n ]The Monado is in the lab![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "The Monado's in the lab.[XENO:wait wait=key ][System:PageBreak ]Now is not the time for a stroll.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Monado's in the lab[XENO:line ][XENO:wait wait=key ][System:PageBreak ]We can't afford to make detours now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,

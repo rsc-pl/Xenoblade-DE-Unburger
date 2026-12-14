@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "I never expected to see any Homs[XENO:n ]\nall the way up here.[XENO:wait wait=key ][System:PageBreak ]You don't look hostile to me.[XENO:wait wait=key ][System:PageBreak ]If you want to go up higher, just[XENO:n ]\nride this ventilation duct here.[XENO:wait wait=key ][System:PageBreak ]It will carry you up.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I never thought I'd see Homs[XENO:n ]come all the way out here[XENO:line ][XENO:wait wait=key ][System:PageBreak ]You don't seem to be enemies.[XENO:wait wait=key ][System:PageBreak ]If you want to go on,[XENO:n ]step onto the air vent next to me.[XENO:wait wait=key ][System:PageBreak ]It'll lift you all the way up.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "My companions are nearby.[XENO:wait wait=key ][System:PageBreak ]They are all on standby in our[XENO:n ]\nhideout.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My companions are nearby too.[XENO:wait wait=key ][System:PageBreak ]There's a sort of hidden room[XENO:n ]where everyone's on standby.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 126,
-      "name": "あけおめ！"
+      "name": "Happy New Year!"
     },
     {
       "$id": 5,
@@ -38,52 +38,52 @@
     {
       "$id": 6,
       "style": 126,
-      "name": "見ない顔ですね"
+      "name": "I haven't seen you around before."
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "いつもここで彼と話をするんです"
+      "name": "I always come here to talk with him."
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "私はもう帰ります"
+      "name": "I'm going home now."
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "これから買い物に行くんです[XENO:wait ][System:PageBreak ]あと[XENO:wait ]\nあの人を見るために"
+      "name": "I'm off to do some shopping.[XENO:wait ][System:PageBreak ]And[XENO:wait ]\nto see that person."
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "花屋にいる女性が見えますか？[XENO:wait ][System:PageBreak ]とても綺麗ですよね"
+      "name": "Can you see the woman at the flower shop?[XENO:wait ][System:PageBreak ]She's beautiful, isn't she?"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "どうしても声をかける勇気が出ない！"
+      "name": "I just can't work up the courage to speak to her!"
     },
     {
       "$id": 12,
       "style": 126,
-      "name": "ああ…[XENO:wait ][System:PageBreak ]今日も声をかけられませんでした…"
+      "name": "Ah…[XENO:wait ][System:PageBreak ]I couldn't bring myself to talk to her today either…"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "私、花屋をしているんです[XENO:wait ][System:PageBreak ]良かったら買ってくださいね[XENO:wait ]"
+      "name": "I run a flower shop.[XENO:wait ][System:PageBreak ]Feel free to buy something if you like.[XENO:wait ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "その人、何も買わずに周りを歩いてて[XENO:wait ]\n何だか怖いです"
+      "name": "That person keeps hanging around without buying anything,[XENO:wait ]\nand it's rather frightening."
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "今日のお仕事は終わりましたから[XENO:wait ]\nまた明日来てくださいね"
+      "name": "I'm done for the day,[XENO:wait ]\nso please come again tomorrow."
     },
     {
       "$id": 16,
@@ -93,7 +93,7 @@
     {
       "$id": 17,
       "style": 126,
-      "name": "Mo-mo! This is expensive-mo![XENO:wait ]\nMake it a little cheaper-mo~!"
+      "name": "Mo-mo! This is expensive-mo![XENO:wait ]\nCan't you knock a bit off the price-mo~?!"
     },
     {
       "$id": 18,
@@ -103,122 +103,122 @@
     {
       "$id": 19,
       "style": 126,
-      "name": "I'll go home and sleep now-mo!"
+      "name": "I'm going home to bed now-mo!"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "大地であった神は死んだのに[XENO:wait ]\n我々は普通に生きている[XENO:wait ][System:PageBreak ]なんだか不思議に思うのは[XENO:wait ]\n私だけでしょうか"
+      "name": "The god that was our land has died,[XENO:wait ]\nyet we go on living as usual.[XENO:wait ][System:PageBreak ]Am I the only one[XENO:wait ]\nwho finds that strange?"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "この大地の向こうは海しかないと[XENO:wait ]\n聞きました[XENO:wait ][System:PageBreak ]本当にそうでしょうか？"
+      "name": "I heard there's nothing but sea[XENO:wait ]\nbeyond this land.[XENO:wait ][System:PageBreak ]Is that really true?"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "Unityチョットデキル"
+      "name": "I know a little Unity"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "UE4リカイシタ"
+      "name": "I understand UE4"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "こんにちは"
+      "name": "Hello."
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "畑を眺めるのが好きなんです[XENO:wait ][System:PageBreak ]アカモートにこういう場所は[XENO:wait ]\n少なかったですから[XENO:wait ][XENO:del ]"
+      "name": "I like looking out over the fields.[XENO:wait ][System:PageBreak ]There weren't many places like this[XENO:wait ]\nin Achamoth.[XENO:wait ][XENO:del ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "さようなら"
+      "name": "Goodbye."
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "朝の空気は新鮮ですね"
+      "name": "The morning air is so fresh, isn't it?"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "こいつとは気兼ねなく話せるんです"
+      "name": "I can talk freely with this guy."
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "仲間がいるというだけで人生は豊かになりますよ"
+      "name": "Just having companions enriches your life."
     },
     {
       "$id": 30,
       "style": 126,
-      "name": "夫と散歩することが日課なんです[XENO:wait wait=key ][System:PageBreak ]……あんなことがあったけど[XENO:n ]\n今はとても穏やかな気持ちでいられるんです[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Going for a walk with my husband is part of my daily routine.[XENO:wait wait=key ][System:PageBreak ]…After all that's happened,[XENO:n ]I feel so peaceful now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "ここはとても居心地がいいよ[XENO:wait wait=key ][System:PageBreak ]君も歩きまわるのが好きそうだね[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's very comfortable here.[XENO:wait wait=key ][System:PageBreak ]You look like you enjoy walking around too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "こんな辺境でも\n私たちは生きていける[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even in a remote place like this,\nwe can make a life for ourselves.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 126,
-      "name": "私は影のヒーローだからな[XENO:wait wait=key ][System:PageBreak ]夜な夜な集落の警護をしているんだ[XENO:n ]\n君たちのことも見ているからね[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm a hero who works in the shadows, you see.[XENO:wait wait=key ][System:PageBreak ]I guard the settlement night after night.[XENO:n ]I'm keeping an eye on you lot too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "わーーい"
+      "name": "Yaaay!"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "ここから見る星がきれいなんだ[XENO:wait wait=key ][System:PageBreak ]だからママに内緒で抜け出してきてるの[XENO:n ]\nいいところでしょ[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The stars look so pretty from here.[XENO:wait wait=key ][System:PageBreak ]That's why I sneak out without telling Mummy.[XENO:n ]It's a nice spot, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 126,
-      "name": "隣室に住んでいる人が怪しくて…[XENO:wait wait=key ][System:PageBreak ]夜遅くにどこかへ行ってるみたいなの[XENO:n ]\nちょっと怖いわ[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The person in the room next to mine seems suspicious…[XENO:wait wait=key ][System:PageBreak ]They seem to go somewhere late at night.[XENO:n ]It's a little frightening.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 126,
-      "name": "整備された道って好きじゃないのよね[XENO:wait wait=key ][System:PageBreak ]私は私の道を行くわ[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm not keen on well-maintained roads, you know.[XENO:wait wait=key ][System:PageBreak ]I'll go my own way.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 126,
-      "name": "待ち合わせしてるのよ[XENO:wait wait=key ][System:PageBreak ]急いでいるからごめんなさいね[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm meeting someone.[XENO:wait wait=key ][System:PageBreak ]Sorry, I'm in a hurry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "ふふふ\nそうなのよ"
+      "name": "Hehe,\nthat's right."
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "うふふ\n笑っちゃうわね"
+      "name": "Hehe,\nthat's funny."
     },
     {
       "$id": 41,
       "style": 126,
-      "name": "ふう\n今日も歩いたわ"
+      "name": "Phew,\nI've done a fair bit of walking again today."
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "人って空の青がどういうものか説明できないのよ"
+      "name": "People can't explain what the blue of the sky is really like, you know."
     }
   ]
 }

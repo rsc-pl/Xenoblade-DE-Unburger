@@ -13,57 +13,57 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "This is Colony 6?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ] Colony 6?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]It's like a fortress. Did people really live here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]It's like a fortress.[XENO:n ]\nThere's nothing left of the colony.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]So much has changed...[XENO:n ]\nIt's only been a month.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I can't believe it's changed so much[XENO:n ]\nin just one month.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]We'll find Juujuu and then smash some metal![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Once we get Juujuu and the others out,[XENO:n ]\nI'm going to smash it to pieces![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Wait! We can't just rush in.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Wait! It's too dangerous to go in through the front[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We could enter through the mine.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Let's go through the underground tunnels.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Mine?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "There's a massive ether deposit under the colony.[XENO:wait wait=key ]"
+      "name": "There's an Ether ore mine beneath the colony.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "The first settlers here built right on top of[XENO:n ]\nthe mine. That's how we got our colony.[XENO:wait wait=key ]"
+      "name": "[XENO:line ]Or rather, the colony grew out of a settlement[XENO:n ]\nbuilt on top of a huge mine.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "The mine is like a network of tunnels. It's much[XENO:n ]\nmore complicated than the colony streets.[XENO:wait wait=key ]"
+      "name": "The underground tunnels form a vast network.[XENO:n ]\nThey're larger and more complex than the city above[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "They can't have figured it all out[XENO:n ]\nin the space of a month.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I doubt they've taken control of all of them[XENO:n ]\nin just a month.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,17 +73,17 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]She means it's the best route[XENO:n ]\nif we want to remain unseen.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]So the tunnels are probably[XENO:n ]\nlightly guarded?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]You're catching on.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Exactly.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Great![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT3 ]Got it![XENO:wait wait=key ]"
     },
     {
       "$id": 16,
@@ -93,7 +93,7 @@
     {
       "$id": 17,
       "style": 125,
-      "name": "Through the Drainage Outlet.[XENO:n ]\nIt's just up ahead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a sealed drainage outlet[XENO:n ]\ndown the slope ahead. That's our way in.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

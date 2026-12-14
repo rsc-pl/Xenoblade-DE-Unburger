@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "There's no turning back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We're finally going into the fortress[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Right![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

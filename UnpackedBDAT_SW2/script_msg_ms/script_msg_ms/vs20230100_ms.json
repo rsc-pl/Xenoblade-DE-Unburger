@@ -13,27 +13,27 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "How many times have I told you?[XENO:n ]\nYou do not go there alone![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How many times have I told you[XENO:n ]\nnot to go to the capital alone?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "But, I really needed that material...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But I really needed those materials[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Doesn't matter! Why did you disobey me?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's not the point![XENO:n ]\nWhy did you go alone?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "If something happened to you, we would lose everything![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If anything had happened to you, it would have been too late![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -48,27 +48,27 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "Huh? Wait a second...[XENO:n ]\nYou know Melia-san, Talco-neechan?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh? Talco-neechan,[XENO:n ]\nyou know Melia-san?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Talco... your Nee-chan?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco[XENO:line ] Nee-chan?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "...Right, that explains how you came to the capital[XENO:n ]\njust in time to save Tet's skin...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I see. So you came to the capital[XENO:n ]\nand rescued Tet.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Uh... Sorry...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I'm sorry[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Sorry for the trouble. Truly.[XENO:n ]\nAlthough I am glad you were there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sorry we caused you trouble.[XENO:n ]\nThank you for rescuing Tet.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,27 +78,27 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "And you too, Kino, Nene.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And Kino and Nene, too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "But I never imagined Talco would[XENO:n ]\nbe helping Tet with his research.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But I never imagined[XENO:n ]\nyou'd be helping Tet with his research, Talco.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Yes, well...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's just how things turned out.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Talco... You've changed.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You've changed, Talco[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Tet. I'm going outside for a bit to get some air.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tet, I'm going outside for some fresh air.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -108,37 +108,37 @@
     {
       "$id": 20,
       "style": 125,
-      "name": "I was surprised that Melia-san[XENO:n ]\nand the others knew my older sister.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't believe you and your friends know my older sister,[XENO:n ]\nMelia-san![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Well, that's because Talco and I share an older brother.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco and I share an older brother.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Huh?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "Does that mean...you and Talco-neechan[XENO:n ]\nare sisters, then?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Does that mean[XENO:n ]\nyou and Talco-neechan are sisters?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "'Sisters'...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sisters[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "No, it's rather more complicated,[XENO:n ]\nbut sisters we are not.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, it's a little complicated.[XENO:n ]\nWe're not sisters.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Hmm... But you knew what[XENO:n ]\nNee-chan was like before, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm. But you knew[XENO:n ]\nmy older sister back then, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -153,37 +153,37 @@
     {
       "$id": 29,
       "style": 125,
-      "name": "I've only known Nee-chan here.[XENO:n ]\nI wondered what she used to be like before.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've only known my older sister here,[XENO:n ]\nso I wondered what she was like before.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "She, she was...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-well[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "She was strong.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She was strong[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "Both in body, and in her conviction for[XENO:n ]\ndoing what she thought was right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Physically, yes,[XENO:n ]\nbut even more so in her convictions.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "Oh, then she was just[XENO:n ]\nlike Nee-chan is now![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, then she's still[XENO:n ]\nthe older sister I know.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "When it comes to our research, she's[XENO:n ]\neven more committed than I am.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She's even more dedicated[XENO:n ]\nto this research than I am now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "So she has not forgotten her mother...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even now, she still thinks of her mother[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -193,22 +193,22 @@
     {
       "$id": 37,
       "style": 125,
-      "name": "Nee-chan saved me[XENO:n ]\nfrom the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My older sister[XENO:n ]\nsaved me from the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "On a trip to Achamoth, like today?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Were you in the capital alone, like today?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "What? No, no, no![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "N-no![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "At the time, everyone was still living there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone was still in the capital then.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
@@ -218,67 +218,67 @@
     {
       "$id": 42,
       "style": 125,
-      "name": "Yeah. And then, after we all escaped...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. And after we escaped the capital,[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "I was all alone, but[XENO:n ]\nTalco-neechan brought me here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco-neechan brought me here[XENO:n ]\nwhen I was all alone.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "One moment.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Wait a moment.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "Tet, was your father not still around...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I thought your father was still alive, Tet[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "My father...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dad[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "My father was killed by the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dad was killed by the Fog King[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 125,
-      "name": "Is that so...?[XENO:n ]\nI'm sorry...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:n ]\nI'm sorry[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "Tet is the same as Kino-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tet's just like Kino-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "That's admirable-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He's so brave-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 125,
-      "name": "I think I'll get some air, too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll go outside for some fresh air, too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 125,
-      "name": "Go ahead. I've still got things to ask[XENO:n ]\nTet, so I'll stay with him.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Okay. I've still got a few things[XENO:n ]\nto ask Tet, so I'll stay here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "Good, thank you. Shan't be long.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All right. Thank you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": " Melia-chan, Kino will go too-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan, Kino's coming too-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,

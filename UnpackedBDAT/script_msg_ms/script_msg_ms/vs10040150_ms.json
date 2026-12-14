@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]If that really was Fiorung,[XENO:n ]\nwhy didn't she reply to me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](If that was Fiorung[XENO:line ][XENO:n ]\nwhy, why wouldn't she answer me[XENO:line ]?)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Fiorung...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Fiorung[XENO:line ])[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT2 ](That's right. I should go see[XENO:n ]\nDunban-san. Dunban-san might...)[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT2 ](That's it. I'll go see Dunban-san.[XENO:n ]\nMaybe Dunban-san[XENO:line ])[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

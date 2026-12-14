@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Who's this?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This girl?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Ain't she the one who attacked us in the capital?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Isn't she the one who attacked us in the capital?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "You![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ugh[XENO:line ]![XENO:n ]\nY-you[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "What are you doing here?![XENO:wait wait=key ]"
+      "name": "Why are you here[XENO:line ]?![XENO:wait wait=key ]"
     },
     {
       "$id": 6,
@@ -43,27 +43,27 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Do not touch me! Vile girl![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't touch me! You filthy thing![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Watch it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-you![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Oh![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "H-hey![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Talco, you...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco, you[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Is she dead?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-is she dead?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,7 +73,7 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "Let's get her to the infirmary.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's get her to the infirmary first.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -83,12 +83,12 @@
     {
       "$id": 15,
       "style": 125,
-      "name": "Come on, why me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, fine. I guess I have to.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Please.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Please do.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

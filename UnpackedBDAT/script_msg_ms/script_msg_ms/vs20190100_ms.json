@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "The child is in danger![XENO:n ]\nQuickly![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A child's being attacked![XENO:n ]\nLet's help him.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Are you all right, child?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you all right, boy?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "How... How did you...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why[XENO:line ] are you here[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "Black haze is coming out-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's black mist coming out of it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,12 +63,12 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "Yeah, maybe so.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It could be.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Best give it our all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Stay on your guard.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

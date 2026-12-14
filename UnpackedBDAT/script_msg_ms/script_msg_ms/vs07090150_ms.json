@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "There's a Hom Hom-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There are Hom Hom here-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "A Hom Hom came all the way out here-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hom Hom came all the way here-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -53,37 +53,37 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Nopon of Frontier Village![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Hear me, Nopon of Frontier Village[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Melia Antiqua has returned. I request an audience with[XENO:n ]\nyour chief. Chief, will you hear my request?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Melia Ancient has returned.[XENO:n ]\nI wish to speak to your chief. Chief, show yourself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "It's Melia-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's Melia-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "It's the Bird Person-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's the Bird Person-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Melia came back-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia's back-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "The Bird Person came back-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Bird Person's back-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Bird Lady?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](The Bird Person[XENO:line ]?)[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

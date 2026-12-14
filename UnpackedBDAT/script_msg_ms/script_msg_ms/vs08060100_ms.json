@@ -13,52 +13,52 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]That the child of the Consort of Shadow[XENO:n ]\nshould survive by sheer good fortune...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]To think the child of the Consort of Shadow[XENO:n ]\nsurvived by sheer luck[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Please forgive me.[XENO:wait wait=key ]"
+      "name": "I beg your forgiveness[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I, Talco, shall fulfil Her Highness the Consort of Light's command.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I, Talco, will carry out[XENO:n ]\nHer Highness the Consort of Light's command without fail.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Whilst she is in the capital? Do not underestimate the lengths[XENO:n ]\nto which His Majesty and the child's loathsome goons will go.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here in the capital? His Majesty is taking[XENO:n ]\nparticular care to protect her.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "How, pray tell, will you avoid the guards?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You think you can slip past the Imperial Guard[XENO:n ]\nall on your own?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "I will do whatever it takes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll stake my life on it.[XENO:n ]\nI won't fail.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Oh, your stupidity bores me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm in no mood to listen to nonsense.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Your Highness-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I beg your[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Enough of your drivel.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Enough with the apologies.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "We will have our chance. Once she[XENO:n ]\nstakes her claim to the throne.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "An opportunity will surely arise,[XENO:n ]\nif she desires the imperial throne.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

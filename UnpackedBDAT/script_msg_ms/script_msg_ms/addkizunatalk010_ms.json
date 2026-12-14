@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "I was pondering the shape of things[XENO:n ]\nthat are to come.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was thinking about what lies ahead.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Ha! No, even beyond that...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, about what comes after that.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,22 +38,22 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "When this is over, when the battle[XENO:n ]\nis won...what will you do?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What do you plan to do when this battle is over?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Heh-heh-heh. Glad you asked-mo. Kino will[XENO:n ]\nreport all of Kino's exploits this time to Dad-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh heh! Glad you asked-mo! Kino will[XENO:n ]\ntell Dad all about his amazing deeds on this adventure-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Mm. What will you tell him?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh? What will you tell him?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Melia-chan and the others became my companions-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan and the others became my sidekicks-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,12 +63,12 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "F-friends-mo! I misspoke-mo![XENO:n ]\n Melia-chan, you look scary-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "F-friends-mo! I meant friends-mo![XENO:n ]\nMelia-chan, you look scary-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Haha... Just a joke.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh. I'm only teasing you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -88,12 +88,12 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "And yet, I hardly think you need to feel hurried.[XENO:n ]\nThis journey we're on is a certain first step[XENO:n ]\non the way to achieving your dream.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But there's no need to rush. You've[XENO:n ]\ntaken your first step toward becoming a hero on this journey.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "I know you will have many chances[XENO:n ]\nto prove yourself yet.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You'll have plenty more opportunities to grow.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
@@ -103,7 +103,7 @@
     {
       "$id": 19,
       "style": 125,
-      "name": "I think you cut a very fine figure,[XENO:n ]\npursuing your goal.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I admire the way you're working toward your dream.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,22 +113,22 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "Hahah... If you're asking that question,[XENO:n ]\nit's a sign you are not.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh. As long as you think like that, you've still got a way to go.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": " Melia-chan talks about difficult things-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": " What Melia-chan says is hard to understand-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "By the by, Kino.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "By the way, Kino...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "What will you do after you speak to Riki?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What will you do after you've told Riki about the trip?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -138,17 +138,17 @@
     {
       "$id": 26,
       "style": 125,
-      "name": "As laudable as it is to have made new friends,[XENO:n ]\nsurely it is but the first step to herodom?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's wonderful that you've made friends, but that's only the first[XENO:n ]\nstep toward becoming a hero, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Mo-mo! I have only been thinking[XENO:n ]\nabout my companions... friends-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo-mo! I've only been thinking of my sidekicks[XENO:line ] friends-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "After Dad came back from his adventure,[XENO:n ]\nDad boasted that he had many friends with him and[XENO:n ]\naccomplished great things-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When Dad came back from his adventure,[XENO:n ]\nhe bragged about all the great things he did with his many friends-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
@@ -158,12 +158,12 @@
     {
       "$id": 30,
       "style": 125,
-      "name": "What really counts is inside you. But you[XENO:n ]\nstill have much time. Perhaps it would do[XENO:n ]\nyou good to think on it awhile.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's your life, and you have plenty of time.[XENO:n ]\nWhy not give it some thought?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": " You won't tell me-mo?[XENO:n ]\n Melia-chan, that's mean-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": " You won't tell me-mo?[XENO:n ]\nMelia-chan, that's mean-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
@@ -178,7 +178,7 @@
     {
       "$id": 34,
       "style": 125,
-      "name": "You are forgetting something. The Junks is[XENO:n ]\nquite severely damaged. I expect we can repair it,[XENO:n ]\nbut it will not happen overnight.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Have you forgotten? The Junks is broken.[XENO:n ]\nEven if we repair it, that won't happen overnight.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
@@ -188,17 +188,17 @@
     {
       "$id": 36,
       "style": 125,
-      "name": "Everyone is waiting for the triumphant return of hero[XENO:n ]\nKino-mo. What should Kino do-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone is waiting for Hero Kino's triumphant return-mo![XENO:n ]\nWhat will Kino do-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "And I want to travel to lots[XENO:n ]\nof places, meet all sorts of people,[XENO:n ]\nand help anyone who's in trouble-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And I want to travel to lots[XENO:n ]\nof places, talk to all sorts of people,[XENO:n ]\nand help anyone who's in trouble-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "What should Kino do-mo? What should[XENO:n ]\nKino do-mo? Kino's grand plan will be delayed-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What to do-mo? What to do-mo?[XENO:n ]\nKino's grand plan will be delayed-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
@@ -208,7 +208,7 @@
     {
       "$id": 40,
       "style": 125,
-      "name": "Haha. I see you've taken my words to heart...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh. You seem to know what you want after all.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
@@ -218,12 +218,12 @@
     {
       "$id": 42,
       "style": 125,
-      "name": "To think it was only a little while ago you[XENO:n ]\nwere hiding behind Nene. You've come very[XENO:n ]\nfar in such a short time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not long ago, you always hid behind Nene. You've grown[XENO:n ]\nso much in such a short time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "Helping those you encounter, no matter the problem...[XENO:n ]\nYou've become quite forthright in our travels.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You want to help those in need[XENO:line ][XENO:n ]\nThis journey has made you much more willing to act.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
@@ -238,12 +238,12 @@
     {
       "$id": 46,
       "style": 125,
-      "name": "Well... Being told the answers does[XENO:n ]\nnot equal learning.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm[XENO:line ][XENO:n ]\nIf I simply tell you, you won't grow.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "How about this...[XENO:n ]\nWhy don't we think on it together?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How about we think it through together?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,

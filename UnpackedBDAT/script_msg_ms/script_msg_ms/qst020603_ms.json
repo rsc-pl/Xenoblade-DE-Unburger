@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "Found you![XENO:n ]\nWould this angle be good...?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Found it![XENO:line ][XENO:n ]I wonder if this is close enough[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "[XENO:type type=think ]I think I'm getting the hang of this...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]Now I want to take even more pictures.[XENO:wait wait=Key ][XENO:del del=this ]"
     }
   ]
 }

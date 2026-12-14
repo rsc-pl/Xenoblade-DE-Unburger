@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Zanza is inside the Giant God.[XENO:wait wait=key ]"
+      "name": "Zanza is inside the Giant God[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I just know it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sure of it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes. Probably Alviss as well.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, and probably Alviss as well[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]That's all good, but how[XENO:n ]\ndo we get to them?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT4 ]But how are we supposed to[XENO:n ]\nget to them?[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
@@ -48,77 +48,77 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]It just so happens I have the answer.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Well, about that[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "On the Giant God's chest is a massive[XENO:n ]\nhole that leads inside.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "We found a huge opening in the Giant God's chest[XENO:n ]\nthat leads right inside.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's the wound made by Egil's final attack.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It's the wound Egil inflicted with his final strike[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Then that means...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Then[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes. While the allied force[XENO:n ]\nkeeps the Telethia busy...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Yes. While the Giant God Realm Alliance[XENO:n ]\nfends off the Telethia,[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]You can sneak inside that[XENO:n ]\nwound and take out Zanza![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]you will enter through the wound in the Giant God's chest[XENO:n ]\nand defeat Zanza[XENO:line ]![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We will take Junks. Let my father[XENO:n ]\nknow when you are ready to depart.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]As soon as you're ready to depart on Junks,[XENO:n ]\nplease let Father know.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT5 ]Yeah! Time to knock some heads![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT5 ]All right![XENO:n ]\nLet's do this![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]I won't lose-mo! For my family,[XENO:n ]\nI absolutely won't lose-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]I won't lose-mo![XENO:n ]\nFor my family's sake, I just can't lose-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]We must show this god our[XENO:n ]\nunyielding will to survive![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Time we showed this god how hard we're[XENO:n ]\nwilling to fight to stay alive![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "The suffering of my people will not be in vain![XENO:act act=EVT1 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll avenge the suffering[XENO:line ][XENO:n ]\nof my people![XENO:act act=EVT1 ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]We'll make you atone for the sin of toying with all life![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]We'll make him atone for the sin[XENO:n ]\nof toying with all life![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Shulk![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Shulk[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Ready. We go to the Giant God's chest.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Yes, let's go to the Giant God's chest[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]We will free our world from Zanza's curse![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]To free our world from Zanza's curse[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

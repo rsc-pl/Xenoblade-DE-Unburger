@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Man, what were you doing wandering off by yourself?[XENO:n ]\nStay where I can keep an eye on you.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]Honestly![XENO:n ]\nYou keep running off on your own.[XENO:n ]\nDon't stray too far from me, all right?[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "It's pretty dangerous outside of the colony.[XENO:n ]\nThere are all kinds of monsters.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "The moment you step outside the colony,[XENO:n ]\nthere are things like that everywhere.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,42 +33,42 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "But thanks to you, we got its shell. Everyone[XENO:n ]\nin the colony's gonna be really happy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But thanks to you, we got its shell.[XENO:n ]\nI'm sure everyone in the colony will be pleased.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]I'm more worried about you than the shell.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT4 ]That's not what I meant[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Ah...whatever.[XENO:wait wait=key ]"
+      "name": "Oh, never mind.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Knowing what you're like, at least you'll[XENO:n ]\nmake a decent weapon out of it.[XENO:wait wait=key ]"
+      "name": "That's just like you.[XENO:n ]\nThat's why you make us such great weapons.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]This Junk Bunker's excellent.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]This Junk Bunker's a fine weapon, too![XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I just learned by watching[XENO:n ]\nDikson-san make weapons.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm just copying the weapons[XENO:n ]\nI've seen Dikson-san make.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "'Course, Dunban's weapon still beats them all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Still, it's no match for that thing Dunban has.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]The Monado...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]The Monado[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 13,
@@ -78,12 +78,12 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You will, Shulk. Anyway, we'd[XENO:n ]\nbetter get back to the colony.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I'm counting on you.[XENO:n ]\nCome on, let's head back to the colony.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "If I'm late for drills again, old Square-tache[XENO:n ]\nis gonna kill me.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Square-tache will give me a beating[XENO:n ]\nif I'm late for training.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -93,22 +93,22 @@
     {
       "$id": 17,
       "style": 125,
-      "name": "Oh, the Defence Force Colonel.[XENO:n ]\nHe's pretty scary.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Oh, the Defence Force captain.[XENO:n ]\nHe's scary, isn't he?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Tell me about it...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Exactly.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Sorry. I didn't mean for you to come all[XENO:n ]\nthe way out here during your break.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Sorry.[XENO:n ]\nIt was your break from Defence Force duty,[XENO:n ]\nand I dragged you along anyway.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Don't worry about it.[XENO:n ]\nLet's get back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't worry about it.[XENO:n ]\nCome on, let's hurry.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

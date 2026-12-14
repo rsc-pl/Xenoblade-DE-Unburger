@@ -18,17 +18,17 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Great. You saved my skin! My buggy short-circuited,[XENO:n ]\nand then there were those monsters, and... Well, thanks![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Um[XENO:line ], you really saved me.[XENO:n ]\nThe circuit just shorted out all of a sudden[XENO:line ][XENO:n ]\nThank you so much![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I fixed the circuit, but it's out of ether.[XENO:n ]\nChange the cylinder and it'll be as good as new.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I've fixed the circuit, but you're nearly out of ether, too.[XENO:n ]\nJust change the cylinder and it'll run again.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I think it's time for the introductions.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Right, time to introduce ourselves[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -43,12 +43,12 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Oh... Hi! I'm Juujuu.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Oh, I'm[XENO:line ][XENO:n ]\nJuujuu.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Where are you two heading? If you've got[XENO:n ]\ntime, you should come back to our camp![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Um, where are you two headed now?[XENO:n ]\nYou're welcome to stop by our camp if you like.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,7 +58,7 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah. It's not far.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, it's very close.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,17 +68,17 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Let's take him up on the offer. I'm surprised there's a[XENO:n ]\nHoms camp here, but they might have some information.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Let's take him up on it.[XENO:n ]\nA Homs camp out here[XENO:line ][XENO:n ]\nThere must be some reason for it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I suppose.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ][XENO:line ]Yeah.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Juujuu, can you tell us how to get there?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Juujuu, could you show us the way?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,12 +88,12 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]If you go back to the oasis,[XENO:n ]\nyou should see a tall stone post.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]If we go back to that oasis,[XENO:n ]\nyou should see a tower-shaped stone monument.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Head there first.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Let's head for that first.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 18,
@@ -103,7 +103,7 @@
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]There's a small path in the[XENO:n ]\nwoods next to the stone post.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]There's a little downhill path[XENO:n ]\ndeep in the woods beside the monument.[XENO:wait wait=key ]"
     },
     {
       "$id": 20,
@@ -113,7 +113,7 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]Got it. Now, let's make a move.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Right, got it.[XENO:n ]\nLet's set off, then.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

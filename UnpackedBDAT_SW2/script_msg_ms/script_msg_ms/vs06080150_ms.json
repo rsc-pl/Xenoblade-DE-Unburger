@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "What is this place?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Where are we[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]It's giving me the creeps.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]This place is kind of creepy[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]At a guess, I'd say we're inside the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Hmm. I suppose you could say[XENO:n ]\nwe're inside the Giant God's womb.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,37 +33,37 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]Nothing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Oh, nothing[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "It's just that... It feels like[XENO:n ]\nthe Giant God isn't really dead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's just[XENO:line ][XENO:n ]\nI find it hard to believe the Giant God is really dead[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Hmm?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]Wait a minute, Shulk.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT22 ]Hey, you're kidding, right?[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT24 ]If the Giant God starts moving around,[XENO:n ]\nthings won't look good for us![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT24 ]We'd be in real trouble if it came to life and started moving![XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Let's just keep moving.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come on, let's hurry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

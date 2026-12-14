@@ -23,42 +23,42 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "A vision of the future, mowing down those Faces![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That Future Sight where you cut down[XENO:n ]\nthose Faces left and right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Hold on a second.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I know[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Here we go. I knew you'd start overthinking.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We finally made it here.[XENO:n ]\nNo point hesitating now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]There's not much time, Shulk.[XENO:n ]\nWe've got to go now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Let's go, Shulk,[XENO:n ]\nwhile they're still held up.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Carna's right.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]That's right, Shulk![XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "There must be a way to defeat that[XENO:n ]\nFaced Machine God Soldier here![XENO:wait wait=key ]"
+      "name": "There has to be a way to defeat[XENO:n ]\nthose Faced Machine God Soldiers here![XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]And save Melia's father too![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Then we'll save Melia's father, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I... OK.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-Yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

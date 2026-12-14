@@ -18,17 +18,17 @@
     {
       "$id": 2,
       "style": 126,
-      "name": "Riki? What are you doing?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-what are you doing[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "What lovely hot water-mo![XENO:n ]\nNopon love hot springs-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Lovely hot water-moo![XENO:n ]\nNopon love hot springs-moo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]Oh, right. Gotcha.[XENO:wait wait=key ][System:PageBreak ]The water actually looks[XENO:n ]\nkinda chilly though...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]R-right[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But it looks awfully cold out here[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,17 +38,17 @@
     {
       "$id": 6,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]My mistake. I thought[XENO:n ]\nit just looked cold.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Oh, good.[XENO:n ]\nI thought you might be forcing yourself to stay in.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "Soaking in hot water[XENO:n ]\nwith a snowy view...[XENO:wait wait=key ][System:PageBreak ]It's the situation I've always dreamed of-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Watching the snow[XENO:n ]\nwhile soaking in hot water[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I've always dreamed of this sit-yoo-ay-shun-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I don't really see the appeal...[XENO:n ]\nBut if you like it, that's cool.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Oh, right. I don't really get it, but[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,7 +58,7 @@
     {
       "$id": 10,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT13 ]You want me to join you[XENO:n ]\nin there?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]What? You want me to get in too?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,32 +68,32 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT15 ]I guess you're right...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT15 ]You really think so...?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "Do not worry, Shulk! Shulk will[XENO:n ]\nlike water same as Riki.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't be shy-mo![XENO:n ]\nI'm sure Shulk will like it too[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "[XENO:type type=anger ][XENO:act act=EVT_EXT13 ]Aaah![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ][XENO:act act=EVT_EXT13 ]Ahh[XENO:line ]!![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "The geyser's blown him away![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like the geyser blew him away[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]Time for me to make a run for it![XENO:n ]\nSorry, Riki![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]I'd better escape while I can[XENO:line ][XENO:n ]\nSorry, Riki![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT13 ]I'm still a kid?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]A-a child[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
@@ -103,42 +103,42 @@
     {
       "$id": 19,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT15 ]It's gonna be a while then...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT15 ]Ha ha. So I have to wait that long[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "So Shulk should learn from Riki[XENO:n ]\nand become great Hom Hom adult![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's right-mo! Follow Riki's example[XENO:n ]\nand become a fine adult[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "[XENO:type type=anger ][XENO:act act=EVT_EXT13 ]Aaah![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ][XENO:act act=EVT_EXT13 ]Ahh[XENO:line ]!![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "The geyser's blown him away![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like the geyser blew him away[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]All things considered, I'm not sure[XENO:n ]\nRiki is the best role model...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Follow Riki's example[XENO:line ]?[XENO:n ]\nI don't know about that.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "[XENO:act act=EVT3 ]That can't be good for you, Riki![XENO:n ]\nBetter get out while you can.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]That can't be good for you![XENO:n ]\nBetter get out while you can.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "It'll be even colder when we get[XENO:n ]\nout of the hot spring-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But when I get out of the hot spring,[XENO:n ]\nit'll be even colder-mo![XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT4 ]Stop acting like a kid, Riki![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Come on, don't talk like a child![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -153,32 +153,32 @@
     {
       "$id": 29,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]S-sorry, Riki.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]S-sorry[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 126,
-      "name": "But you're right, Shulk-mo.[XENO:n ]\nRiki was being a little childish-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But Shulk is right-mo.[XENO:n ]\nRiki was a little childish-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "[XENO:type type=anger ][XENO:act act=EVT_EXT13 ]Aaah![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ][XENO:act act=EVT_EXT13 ]Ahh[XENO:line ]!![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "The geyser's blown him away![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like the geyser blew him away[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]I'm starting to wonder if Riki's[XENO:n ]\nlying about his age...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Is Riki really forty years old...?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Great! Now, I'll bring you a hot[XENO:n ]\ndrink so it'll be less cold.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I'll bring you something warm.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 35,
@@ -188,7 +188,7 @@
     {
       "$id": 36,
       "style": 126,
-      "name": "Back in a minute...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Just wait here a moment.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
@@ -198,12 +198,12 @@
     {
       "$id": 38,
       "style": 126,
-      "name": "Hey... What's going on?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]Where's Riki got to?[XENO:n ]\nRiki! Hey, Riki! You here?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Where did Riki go[XENO:line ]?[XENO:n ]\nHey! Riki?![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

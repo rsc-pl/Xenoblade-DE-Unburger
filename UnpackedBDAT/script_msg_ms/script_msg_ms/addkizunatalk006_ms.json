@@ -18,17 +18,17 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "Looks like this area isn't very heavily cultivated.[XENO:n ]\nThat might be why nature runs so rampant.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It looks like people haven't disturbed this place much.[XENO:n ]\nThat must be why there's so much greenery.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "This is a great discovery-mo! Kino will make this[XENO:n ]\nthe second Frontier Village-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What a discovery-mo![XENO:n ]\nLet's make this the second Frontier Village-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Frontier Village, huh...? I was amazed first time I saw it.[XENO:n ]\nAll the pollen factories...built into that giant tree...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Frontier Village[XENO:line ] I was amazed when I first visited.[XENO:n ]\nEven the pollen factory was built entirely out of wood.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Oh, right. It's true though, Riki never[XENO:n ]\ndid use a metal weapon.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see.[XENO:n ]\nCome to think of it, there's no metal in your weapon, either, Kino.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,12 +53,12 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "Kino heard this is a Gunberry that[XENO:n ]\nstores ether inside-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I heard this is a Gunberry that[XENO:n ]\nstores ether inside-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Kino just lets it absorb ether, then releases[XENO:n ]\nwhat is inside, so it looks like a gun-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Kino feeds it ether, and it[XENO:n ]\nshoots the ether out like a gun-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,12 +68,12 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "That is right-mo! Kino has never seen a[XENO:n ]\nGunberry just lying around anywhere-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That is right-mo! I've never seen a[XENO:n ]\nGunberry just lying around anywhere-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "The plants that bear them must be very rare.[XENO:n ]\nI knew Biters, but I didn't know you had[XENO:n ]\ncuriosities like these...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It must be a rare plant.[XENO:n ]\nSo Nopon use other weapons besides Biters, too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -83,22 +83,22 @@
     {
       "$id": 15,
       "style": 125,
-      "name": "Kino wanted to use a Biter at first too-mo,[XENO:n ]\nbut I was not strong enough to carry one-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Kino wanted to use a Biter at first too-mo.[XENO:n ]\nBut he wasn't strong enough to carry one-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Then, when Kino was feeling down, Dad[XENO:n ]\nbrought a Gunberry from somewhere-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then, when I was feeling down, Dad[XENO:n ]\nbrought a Gunberry from somewhere-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Riki did? So he can be a model father.[XENO:n ]\nI'm impressed.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki did?[XENO:n ]\nHe really is a good father.[XENO:n ]\nThat's amazing.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "That is right-mo! Dad is amazing-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes-mo![XENO:n ]\nDad is amazing-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -128,27 +128,27 @@
     {
       "$id": 24,
       "style": 125,
-      "name": "Though if he was going to make weapons,[XENO:n ]\nI would've been happy to help him out...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If I'd been there when he made it,[XENO:n ]\nI might have been able to lend a hand.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "Then show Kino how to shoot,[XENO:n ]\nShulk-mo! Sometimes my shots miss-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then show me how to shoot,[XENO:n ]\nShulk-mo! Sometimes my shots miss-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Pointers, eh? From what I saw, though,[XENO:n ]\nit seemed like you knew your stuff.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How to shoot?[XENO:n ]\nFrom what I've seen, you handle yourself pretty well in battle, Kino.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Kino thinks so too-mo! But Kino still misses-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Kino thinks so, too-mo![XENO:n ]\nBut the shots still miss-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "...Right. Then maybe...you'd best learn[XENO:n ]\nhow to properly handle the weapon.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I see.[XENO:n ]Then perhaps you should learn how to handle your weapon, Kino.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
@@ -158,7 +158,7 @@
     {
       "$id": 30,
       "style": 125,
-      "name": "Hm... Am I right...to assume you've never\nreally had proper training?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. You're a little careless with your weapon, aren't you, Kino?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
@@ -168,7 +168,7 @@
     {
       "$id": 32,
       "style": 125,
-      "name": "I reckon...the weapon's more beat up than it should be.[XENO:n ]\nYou don't want that. More prone to malfunctions.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It looks like your weapon's wearing out faster[XENO:n ]\nthan it should. If this keeps up, it could break easily.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -188,12 +188,12 @@
     {
       "$id": 36,
       "style": 125,
-      "name": "If the aim is a little off, it could potentially be[XENO:n ]\nbecause of that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That could even be[XENO:n ]\nwhy some of your shots go wide.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "Shulk, how do you know things[XENO:n ]\nlike that-mo!? Kino never noticed at all-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk, how do you know so much-mo!?[XENO:n ]\nKino never noticed-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
@@ -203,7 +203,7 @@
     {
       "$id": 39,
       "style": 125,
-      "name": "If you need a weapon maintained, I'm your guy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Leave the maintenance to me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -213,12 +213,12 @@
     {
       "$id": 41,
       "style": 125,
-      "name": "All right, but for now, let's reinforce this to[XENO:n ]\nhelp with your aim.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sure. I'll reinforce it so your shots won't go astray so easily.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "In return, could you...perhaps...[XENO:n ]\nshare some more stories?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And in return, I'd love to learn more about you, Kino.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,

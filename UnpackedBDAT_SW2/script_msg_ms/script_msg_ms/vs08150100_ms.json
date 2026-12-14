@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Melia...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I don't doubt that was Melia,[XENO:n ]\nbut why the mask?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Anyway, what's with Melia?[XENO:n ]\nWhy is she wearing a mask like that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I don't know...[XENO:wait wait=key ]"
+      "name": "I don't know[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "But she's different from the other High Entia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But there's something about her[XENO:n ]\nthat's different from the other High Entia.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,32 +38,32 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Melia-chan doesn't look much like the Bird[XENO:n ]\nPeople-mo. She looks like you Hom Hom-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan doesn't look much like the Bird People-mo.[XENO:n ]\nShe looks like you Hom Hom-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]You might be right. But there are things[XENO:n ]\nat play here we can't understand.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I see. There must be more to this[XENO:n ]\nthan we outsiders know.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Wait a minute![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ][XENO:line ]That's it![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]You'll give a Homs a heart attack[XENO:n ]\nshouting like that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]W-why are you shouting all of a sudden?[XENO:n ]\nYou scared me![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "We've got no time to lose! Melia needs our help![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We can't just sit around here![XENO:n ]\nMelia's in danger![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Again? You had another vision, didn't you?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Hey, wait![XENO:n ]\nAnother vision?![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,17 +73,17 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Out with it already![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]That's right.[XENO:n ]\nTell us everything![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Excuse me. We ordered room[XENO:n ]\nservice an hour ago.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's a rather threatening outfit[XENO:line ][XENO:n ]\nfor someone announcing lunch.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "I'm afraid you've already eaten your last meal.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]You will no longer need to worry about mealtimes.[XENO:n ]\nEver.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

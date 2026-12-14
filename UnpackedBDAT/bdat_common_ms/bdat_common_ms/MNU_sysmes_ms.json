@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 117,
-      "name": "You cannot carry any more of the same item."
+      "name": "You cannot carry any more of this item."
     },
     {
       "$id": 4,
@@ -373,12 +373,12 @@
     {
       "$id": 73,
       "style": 11,
-      "name": "Continue"
+      "name": "Continue Anyway"
     },
     {
       "$id": 74,
       "style": 11,
-      "name": "Continue"
+      "name": "Continue Anyway"
     },
     {
       "$id": 75,
@@ -698,12 +698,12 @@
     {
       "$id": 138,
       "style": 117,
-      "name": "The additional story takes place after the main story.\n[System:Color name=s1 ]We recommend playing the main story first.[/System:Color]"
+      "name": "The Extra Story takes place after the main story.\n[System:Color name=s1 ]We recommend playing the main story first.[/System:Color]"
     },
     {
       "$id": 139,
       "style": 11,
-      "name": "Start the Additional Story"
+      "name": "Start the Extra Story"
     },
     {
       "$id": 140,

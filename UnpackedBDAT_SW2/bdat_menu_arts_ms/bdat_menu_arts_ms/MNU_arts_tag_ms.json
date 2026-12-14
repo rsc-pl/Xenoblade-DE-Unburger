@@ -123,7 +123,7 @@
     {
       "$id": 23,
       "style": 20,
-      "name": "Forced activation at full Talent Gauge"
+      "name": "Full Talent Gauge: Auto-activation"
     },
     {
       "$id": 24,
@@ -193,7 +193,7 @@
     {
       "$id": 37,
       "style": 20,
-      "name": "Blaze Damage"
+      "name": "Burning Heat Damage"
     },
     {
       "$id": 38,
@@ -218,7 +218,7 @@
     {
       "$id": 42,
       "style": 20,
-      "name": "Automatic HP recovery on defeat"
+      "name": "Auto HP recovery when incapacitated"
     },
     {
       "$id": 43,
@@ -233,7 +233,7 @@
     {
       "$id": 45,
       "style": 20,
-      "name": "Blaze Damage"
+      "name": "Burning Heat Damage"
     },
     {
       "$id": 46,
@@ -273,7 +273,7 @@
     {
       "$id": 53,
       "style": 20,
-      "name": "Draws aggro within medium range on use"
+      "name": "On use: draws Hate in medium range"
     },
     {
       "$id": 54,
@@ -353,7 +353,7 @@
     {
       "$id": 69,
       "style": 20,
-      "name": "Clears aggro upon playing dead"
+      "name": "Clears Hate upon playing dead"
     },
     {
       "$id": 70,
@@ -373,7 +373,7 @@
     {
       "$id": 73,
       "style": 20,
-      "name": "Cures debuffs & grants temporary immunity"
+      "name": "Clears & temporarily blocks debuffs"
     },
     {
       "$id": 74,
@@ -398,7 +398,7 @@
     {
       "$id": 78,
       "style": 20,
-      "name": "Enemy Talent Arts cannot be reflected"
+      "name": "Cannot reflect enemy Talent Arts"
     },
     {
       "$id": 79,
@@ -413,7 +413,7 @@
     {
       "$id": 81,
       "style": 20,
-      "name": "Aggro Reduction"
+      "name": "Hate Reduction"
     },
     {
       "$id": 82,
@@ -483,7 +483,7 @@
     {
       "$id": 95,
       "style": 20,
-      "name": "Aggro Absorption"
+      "name": "Hate Absorption"
     },
     {
       "$id": 96,
@@ -493,7 +493,7 @@
     {
       "$id": 97,
       "style": 20,
-      "name": "Blaze Duration"
+      "name": "Burning Heat Duration"
     },
     {
       "$id": 98,
@@ -523,7 +523,7 @@
     {
       "$id": 103,
       "style": 20,
-      "name": "Prevents aggro loss from damage"
+      "name": "Prevents Hate loss from damage"
     },
     {
       "$id": 104,
@@ -538,7 +538,7 @@
     {
       "$id": 106,
       "style": 20,
-      "name": "Mad Taunt Aggro Increase"
+      "name": "Mad Taunt Hate Increase"
     },
     {
       "$id": 107,
@@ -578,12 +578,12 @@
     {
       "$id": 114,
       "style": 20,
-      "name": "On Hit: Gain Aggro"
+      "name": "On Hit: Gain Hate"
     },
     {
       "$id": 115,
       "style": 20,
-      "name": "No aggro gained while active"
+      "name": "No Hate gained while active"
     },
     {
       "$id": 116,
@@ -628,7 +628,7 @@
     {
       "$id": 124,
       "style": 20,
-      "name": "is doubled, rarely ×4, very rarely ×8,"
+      "name": "is ×2, rarely ×4, very rarely ×8,"
     },
     {
       "$id": 125,
@@ -653,12 +653,12 @@
     {
       "$id": 129,
       "style": 20,
-      "name": "Summons last summoned element"
+      "name": "Resummons the last element"
     },
     {
       "$id": 130,
       "style": 20,
-      "name": "On Hit: Remove Buff"
+      "name": "On Hit: Remove Buffs"
     },
     {
       "$id": 131,
@@ -673,7 +673,7 @@
     {
       "$id": 133,
       "style": 20,
-      "name": "Raises aggro of engaged enemies over time"
+      "name": "Engaged foes' Hate rises over time"
     },
     {
       "$id": 134,
@@ -708,7 +708,7 @@
     {
       "$id": 140,
       "style": 20,
-      "name": "Clears Aggro"
+      "name": "Clears Hate"
     },
     {
       "$id": 141,
@@ -743,7 +743,7 @@
     {
       "$id": 147,
       "style": 20,
-      "name": "Chance to force target to Topple"
+      "name": "Chance to force Topple on target"
     },
     {
       "$id": 148,
@@ -783,7 +783,7 @@
     {
       "$id": 155,
       "style": 20,
-      "name": "Hit Broken Enemy: Topple"
+      "name": "Hit Enemy with Break: Topple"
     },
     {
       "$id": 156,
@@ -848,12 +848,12 @@
     {
       "$id": 168,
       "style": 20,
-      "name": "Automatically activates Element Burst aura"
+      "name": "Auto-activates Element Burst aura"
     },
     {
       "$id": 169,
       "style": 20,
-      "name": "Shield expires after blocking one attack"
+      "name": "Shield expires after blocking once"
     },
     {
       "$id": 170,
@@ -893,7 +893,7 @@
     {
       "$id": 177,
       "style": 20,
-      "name": "Final hit has a melee area of effect."
+      "name": "Final hit affects close-range area"
     },
     {
       "$id": 178,
@@ -958,7 +958,7 @@
     {
       "$id": 190,
       "style": 20,
-      "name": "All other engaged enemies forced to Topple"
+      "name": "All other battle foes: Force Topple"
     },
     {
       "$id": 191,
@@ -988,7 +988,7 @@
     {
       "$id": 196,
       "style": 20,
-      "name": "Damage increases with target's debuff count"
+      "name": "More damage per debuff on target"
     },
     {
       "$id": 197,
@@ -998,12 +998,12 @@
     {
       "$id": 198,
       "style": 20,
-      "name": "Same HP recovery as revival after defeat"
+      "name": "Restores HP as when revived"
     },
     {
       "$id": 199,
       "style": 20,
-      "name": "Hits enemies in the area multiple times"
+      "name": "Multi-hit on enemies in range"
     },
     {
       "$id": 200,
@@ -1053,12 +1053,12 @@
     {
       "$id": 209,
       "style": 20,
-      "name": "Continues slashing on successful button input"
+      "name": "Correct input: repeated slashes"
     },
     {
       "$id": 210,
       "style": 20,
-      "name": "Mo-Mo-Mo Taunt Aggro Increase"
+      "name": "Mo-Mo-Mo Taunt Hate Increase"
     },
     {
       "$id": 211,

@@ -13,62 +13,62 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Shulk-dono. Forgive us for detaining you earlier.[XENO:wait wait=key ]"
+      "name": "Shulk-dono[XENO:line ][XENO:n ]\nForgive me for detaining you and your companions earlier.[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You and I are not of the same people.[XENO:n ]\nBut this I must say.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Above all, despite being outsiders,[XENO:n ]\nyou came to the aid of the heir to the throne[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Thank you for helping Melia Antiqua, my daughter.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "No,[XENO:n ]\nto Melia Ancient's aid.[XENO:n ]\nAs a father, I wish to thank you.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "It was no small feat.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You have done us a great service.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Not at all. I too must apologise for meddling in[XENO:n ]\nyour customs. We should not have interfered.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No, it was an important ceremony,[XENO:n ]\nand we outsiders disrupted it.[XENO:n ]\nI'm sorry for that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "She is a lucky girl.[XENO:wait wait=key ]"
+      "name": "My daughter is[XENO:n ]\nfortunate indeed.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "To have met such unselfish people.[XENO:wait wait=key ]"
+      "name": "To have met a young man[XENO:n ]\nof such integrity.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "In the times to come, a ruler will need[XENO:n ]\nsupport from individuals like you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That, too, is a virtue[XENO:n ]\nno ruler should lack.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]I hear you seek the Machine God Soldiers.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]I hear[XENO:n ]\nyou're pursuing the Machine God Soldiers.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Yes. Our home was attacked by the Machine God[XENO:n ]\nSoldiers, and many people lost their lives.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. The Machine God Soldiers attacked our home[XENO:n ]\nand many people lost their lives.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Revenge is your goal?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Revenge?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]It is.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,102 +78,102 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]I do not want to hide our true intentions.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT10 ]I won't try to dress up[XENO:n ]\nthe vow I made.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Our very existence is at stake.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]But I believe[XENO:n ]\nit will help us Homs survive.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Unwavering too.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Your resolve is unshakable, then[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Shulk-dono, you wield the Monado.[XENO:n ]\nThen there's something I must tell you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk-dono, as you wield the Monado,[XENO:n ]\nthere is something I must tell you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "What is it?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Me[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Long before our Founders established this nation...[XENO:wait wait=key ]"
+      "name": "Long before[XENO:n ]\nour ancestors founded this country,[XENO:wait wait=key ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Two titans - the Giant God and the Machine God -[XENO:n ]\nfought a vicious battle.[XENO:wait wait=key ]"
+      "name": "the Giant God, god of this world, and the Machine God,[XENO:n ]\ngod of another world, fought a fierce battle.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Is this known among Homs?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You Homs know this legend as well, do you not?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Yes, it is told to us as children.[XENO:wait wait=key ]"
+      "name": "Yes.[XENO:n ]\nI often heard it as a child.[XENO:wait wait=key ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "The two fought and died, killing many[XENO:n ]\ncreatures in the process.[XENO:wait wait=key ]"
+      "name": "The two gods struck each other down and lay dead,[XENO:n ]\nand many species died out.[XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Their remains became our worlds, bringing forth[XENO:n ]\nnew life on Giant God. That's how we were made.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Afterward, their remains became the land.[XENO:n ]\nThe creatures of the Giant God Realm gradually multiplied,[XENO:n ]\nand eventually we came into being.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "The Giant God shall awaken once again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And now that very Giant God[XENO:n ]\nis about to awaken.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Alviss told me the same thing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Alviss said[XENO:n ]\nsomething like that too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "This is not just the vision of a seer.[XENO:wait wait=key ]"
+      "name": "The Seer's prediction is not our only evidence.[XENO:wait wait=key ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "All of Makna knows.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Consider what happened in Makna.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "The Telethia are as old as the Giant God itself.[XENO:wait wait=key ]"
+      "name": "The Telethia are said to be the oldest creatures,[XENO:n ]\nborn into this world alongside the Giant God.[XENO:wait wait=key ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "And now they disturb the ether.[XENO:n ]\nThat disturbance can only lead to one thing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Telethia disrupt ether.[XENO:n ]\nIf the disturbance keeps spreading[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ]"
+      "name": "[XENO:jaw jaw=off ][XENO:line ]?[XENO:wait wait=key ][XENO:jaw jaw=on ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "But why is this happening now?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why have these ether disturbances[XENO:n ]\nbegun only now?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "A legend inscribed there by the Founder.[XENO:wait wait=key ]"
+      "name": "That comes from[XENO:n ]\nan inscription left by the Founder[XENO:line ] a legend.[XENO:wait wait=key ]"
     },
     {
       "$id": 34,
@@ -183,102 +183,102 @@
     {
       "$id": 35,
       "style": 125,
-      "name": "Descendants of Antiqua, when the ether cries,[XENO:n ]\nthe Giant God awakes.[XENO:wait wait=key ]"
+      "name": "When ether, the origin of all things, is disturbed,[XENO:n ]\nthe Giant God awakens.[XENO:wait wait=key ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "Mistake not the signs,[XENO:n ]\nand heed the sword's return.[XENO:wait wait=key ]"
+      "name": "Do not overlook the signs.[XENO:n ]\nThey shall appear in the Giant God's sword.[XENO:wait wait=key ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "Trap its power and assure eternal prosperity.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Take every precaution and seal it away.[XENO:n ]\nThis shall ensure eternal prosperity[XENO:line ] so it says.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "All life born on Giant God affects the ether.[XENO:wait wait=key ]"
+      "name": "Life and death in the Giant God Realm[XENO:n ]\nalso have a profound effect on ether.[XENO:wait wait=key ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "The Mechon's assault is just the beginning.[XENO:wait wait=key ]"
+      "name": "I suspect[XENO:n ]\nthe invasion from the Machine God Realm is the cause.[XENO:wait wait=key ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "And these events were set in motion[XENO:n ]\nwhen you used the sword against them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And you Homs[XENO:n ]\nbroke the seal on the Giant God's sword[XENO:line ] the Monado,[XENO:n ]\nand used it to fight the Machine God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "We used it because we-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's true,[XENO:n ]\nbut this is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "Because you needed to.[XENO:n ]\nWithout it, you could not survive.[XENO:wait wait=key ]"
+      "name": "I understand.[XENO:n ]\nYou Homs needed the Monado to survive.[XENO:wait wait=key ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "I cannot dispute this fact.[XENO:wait wait=key ]"
+      "name": "That is a fact.[XENO:n ]\nI do not blame you.[XENO:wait wait=key ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "I believe the inscription speaks of[XENO:n ]\nthese very events with the Mechon.[XENO:wait wait=key ]"
+      "name": "I believe this inscription ultimately[XENO:n ]\nrefers to the war with the Machine God Realm.[XENO:wait wait=key ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "But if their assault continues,[XENO:n ]\nif more lives are lost...[XENO:wait wait=key ]"
+      "name": "The Giant God lives.[XENO:n ]\nIf the invasion from the Machine God Realm continues[XENO:n ]\nand many more lives are lost,[XENO:wait wait=key ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "Soon the Giant God will awake, and not only[XENO:n ]\nthe High Entia, but all life will perish![XENO:wait wait=key ]"
+      "name": "the Giant God will awaken in the near future,[XENO:n ]\nand the battle between the two gods will destroy the High Entia[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 48,
       "style": 125,
-      "name": "Do you see, Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, all life in the Giant God Realm.[XENO:n ]\nThat is what I believe the inscription foretells.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "You're talking about total extinction.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You mean all life in the Giant God Realm[XENO:n ]\nwill perish?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "Correct.[XENO:wait wait=key ]"
+      "name": "Yes.[XENO:wait wait=key ]"
     },
     {
       "$id": 51,
       "style": 125,
-      "name": "Which is why the Mechon's[XENO:n ]\ninvasion must be stopped.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That is why we must stop the invasion[XENO:n ]\nfrom the Machine God Realm at all costs.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Then you'll help us?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT3 ]In that case,[XENO:n ]\nwe want the same thing![XENO:wait wait=key ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Your Majesty, we need imperial sanction[XENO:n ]\nto enter Prison Island.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Your Majesty, Melia told me we need your permission[XENO:n ]\nto go to Prison Island.[XENO:wait wait=key ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": "Will you permit us entry?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "Will you grant it?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 55,
@@ -288,72 +288,72 @@
     {
       "$id": 56,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]I saw it in a vision... This Monado[XENO:n ]\ncutting down a Faced Machine God Soldier.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT10 ]In my vision,[XENO:n ]\nI saw this Monado cut down a Faced Machine God Soldier.[XENO:wait wait=key ]"
     },
     {
       "$id": 57,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]They must pay for what they did.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]I[XENO:line ] want to defeat them![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 58,
       "style": 125,
-      "name": "I see... So you, too, saw it in a vision...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:n ]\nSo \"you too\" saw it in a vision[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 59,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Him?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 60,
       "style": 125,
-      "name": "They say the royal Founders sealed something else,[XENO:n ]\nlike the Monado, that lies dormant on Prison Island.[XENO:wait wait=key ]"
+      "name": "It is said that something else lies dormant on Prison Island,[XENO:n ]\nsealed away by the founders of the imperial family,[XENO:n ]\njust as they sealed away the Monado.[XENO:wait wait=key ]"
     },
     {
       "$id": 61,
       "style": 125,
-      "name": "All records have been lost, and there[XENO:n ]\nis now no way to know what it was.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The records from that time have been lost.[XENO:n ]\nThere is no way to know what it is now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 62,
       "style": 125,
-      "name": "Is it connected to the awakening of the Giant God?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could that also[XENO:n ]\nhave something to do with the Giant God's awakening?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 63,
       "style": 125,
-      "name": "I do not know. But since the Founders[XENO:n ]\nsealed it away, we must carry on their will.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I do not know. I truly do not. But our founders sealed it away,[XENO:n ]\nand we must honor their wishes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 64,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 65,
       "style": 125,
-      "name": "Shulk-dono. Allow me some time to deliberate.[XENO:wait wait=key ]"
+      "name": "Shulk-dono,[XENO:n ]\nwould you give me a little more time to think?[XENO:wait wait=key ]"
     },
     {
       "$id": 66,
       "style": 125,
-      "name": "Above all else, I will consider the safety of Giant God.[XENO:wait wait=key ]"
+      "name": "We, too,[XENO:n ]\nare concerned about the Giant God Realm.[XENO:wait wait=key ]"
     },
     {
       "$id": 67,
       "style": 125,
-      "name": "You are our Giant God brethren.[XENO:n ]\nWe will not ignore your plight.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Homs share this land with us.[XENO:n ]\nWe will not turn our backs on them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 68,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I understand. This is not our homeland.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ][XENO:line ]I understand.[XENO:n ]\nI know this country has its own concerns.[XENO:wait wait=key ]"
     },
     {
       "$id": 69,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]If you decide not to let us go,[XENO:n ]\nI will accept your decision.[XENO:wait wait=key ][XENO:act act=EVT_EXT12 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Even if you cannot let us go to Prison Island,[XENO:n ]\nwe'll look for another way.[XENO:wait wait=key ][XENO:act act=EVT_EXT12 ][XENO:del del=this ]"
     },
     {
       "$id": 70,
@@ -363,12 +363,12 @@
     {
       "$id": 71,
       "style": 125,
-      "name": "It's OK.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 72,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]One more thing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]One more thing[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 73,
@@ -378,27 +378,27 @@
     {
       "$id": 74,
       "style": 125,
-      "name": "I ask this not as Emperor Sorean Antiqua,[XENO:n ]\nbut as a father.[XENO:wait wait=key ]"
+      "name": "I ask this not as Emperor Sorean Ancient,[XENO:n ]\nbut as a father[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 75,
       "style": 125,
-      "name": "I do not demand that you[XENO:n ]\nact as Melia's protector.[XENO:wait wait=key ]"
+      "name": "I won't ask you[XENO:n ]\nto be the one Melia relies on.[XENO:wait wait=key ]"
     },
     {
       "$id": 76,
       "style": 125,
-      "name": "But I would be honoured[XENO:n ]\nif you would be her friend.[XENO:wait wait=key ]"
+      "name": "I only ask that, as her friend,[XENO:n ]\nyou remain close to her.[XENO:wait wait=key ]"
     },
     {
       "$id": 77,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]This is my humble request.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]I know full well[XENO:n ]\nthat it is a selfish request.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 78,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]It would be my honour.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes![XENO:n ]\nOf course![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

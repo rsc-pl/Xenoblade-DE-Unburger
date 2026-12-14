@@ -13,37 +13,37 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "She has done well to survive such injury.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ][XENO:n ]\nI'm amazed she's held out this long.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]What do you mean? Is she sick?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]What does that mean?[XENO:n ]\nIs it some terrible illness?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]Since you seem to have knowledge of[XENO:n ]\nHoms medicine, I'll explain it like this.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]You seem to know quite a bit about Homs medicine.[XENO:n ]\nIn that case, let me put it this way.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I'm afraid she's had several of her[XENO:n ]\norgans removed.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Right now,[XENO:n ]\nshe's missing several organs.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Wasn't she incorporated into a Machine[XENO:n ]\nGod Soldier until just recently?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Wasn't she part of a Machine God Soldier[XENO:n ]\nuntil just recently?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]That's right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Yes, she was[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]She had been made into the central[XENO:n ]\nunit of a Machine God Soldier.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]She was turned into a Machine God Soldier's central unit.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
@@ -53,47 +53,47 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]How?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]I think the Machine God Soldier was built[XENO:n ]\nto handle the functions of her immune system.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I think the Machine God Soldier was designed[XENO:n ]\nto perform the functions of her immune system.[XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "That's why her strength has depleted.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's why she's so weak now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]But you can treat her, can't you? Please![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]You can treat her, right?[XENO:n ]\nPlease help her.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]Of course.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Of course[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Even as a Machina doctor, I cannot turn[XENO:n ]\na blind eye to this butchery.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]As a Machina doctor, I can't condone what they did to her either.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]With our equipment she will regain her strength, but...[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]With our technology, we can have her moving again in no time.[XENO:n ]\nBut[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "She will be stuck with this body.[XENO:n ]\nI cannot restore her flesh and blood Homs body.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That means she can live in a mechanical body.[XENO:n ]\nIt won't restore her flesh-and-blood Homs body.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "That's OK.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's fine[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
@@ -103,17 +103,17 @@
     {
       "$id": 19,
       "style": 125,
-      "name": "I don't care if I have a machine body.[XENO:n ]\nJust make it so I can fight beside him.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm fine with a mechanical body.[XENO:n ]\nPlease help me fight by Shulk's side.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Fiorung...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Leave it to me. If that is[XENO:n ]\nyour wish, I'll do my best.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Leave it to me.[XENO:n ]\nI can help you with that.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

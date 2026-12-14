@@ -13,47 +13,47 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Report![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What is happening?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Yes, sir! The southern guard reports that[XENO:n ]\na group of Machine God Soldiers is approaching![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sir![XENO:n ]\nThe southern guard reports[XENO:n ]\nthat a group of Machine God Soldiers is approaching![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Impossible![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Kallian. Your sister's time has come.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Kallian, Melia has grown into someone we can count on.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Your Majesty.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]There is only one course of action left.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I have no regrets left now[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "We will not waver from our destinies.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Now I must embrace my fate and see it through![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Father![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Father[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Kallian! Take charge of the capital's defences.[XENO:n ]\nI will go to Prison Island![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Kallian! Strengthen the capital's defences![XENO:n ]\nI will go to Prison Island![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

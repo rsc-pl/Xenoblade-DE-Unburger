@@ -18,52 +18,52 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "Is she going to be OK on her own?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes.[XENO:n ]\nBut will she be all right on her own?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "It'll be fine. Talco feels the same way[XENO:n ]\nwe do. Someday we'll walk the same path.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She'll be fine.[XENO:n ]\nI'm sure Talco wants the same thing we do.[XENO:n ]\nOne day we'll walk the same path.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah, you're right.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Yes, I'm sure we will[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Melia, what did you mean just now?[XENO:n ]\nWhen you said you and Talco are alike.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, Melia, what did you mean earlier[XENO:n ]\nwhen you said Talco was like you[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Talco must be half Homs, just like me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco probably has mixed Homs blood, like me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "What?! But the wings on her head...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What?! But the wings on her head[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Not all half-blooded High Entia have small wings,[XENO:n ]\nonly the majority. Some are indistinguishable from[XENO:n ]\npure-blooded High Entia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mixed blood doesn't necessarily mean smaller wings.[XENO:n ]\nIt's simply that the vast majority have smaller wings.[XENO:n ]\nSome look no different from pureblooded High Entia.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Dominant and recessive inheritance.[XENO:n ]\nI've studied this.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dominant and recessive inheritance, right?[XENO:n ]\nI learnt about that once.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "So that's why...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, I see[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Melia, do you think Yumea[XENO:n ]\nknew this would happen?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia, perhaps Yumea, the Consort of Light,[XENO:n ]\nknew that would happen[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,17 +73,17 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "Actually, she had to have known.[XENO:n ]\nAt least, that's what I believe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, I'm sure she did.[XENO:n ]\nI[XENO:line ] believe that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "She was her mother, after all.[XENO:n ]\nShe must have been aware.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She was her mother, after all.[XENO:n ]\nI'm sure she did.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Yes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

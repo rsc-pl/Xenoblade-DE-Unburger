@@ -43,22 +43,22 @@
     {
       "$id": 7,
       "style": 126,
-      "name": "[XENO:type type=think ]Gado...[XENO:wait wait=key ][System:PageBreak ]Please hold on just a little longer.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]Gado[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Please hold on just a little longer.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "[XENO:type type=think ]Just take it easy.[XENO:wait wait=key ][System:PageBreak ]I'll keep Carna safe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]Just rest for now.[XENO:wait wait=key ][System:PageBreak ]I'll make sure Carna is safe.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "[XENO:type type=think ]We must find Egil and avenge[XENO:n ]\nwhat he did to Gado.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]For his sake too, we must stop Egil now[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "[XENO:type type=think ]For his sake too, we have to go[XENO:n ]\nto Egil now-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]For his sake too,[XENO:n ]we have to go to Egil now-mo.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

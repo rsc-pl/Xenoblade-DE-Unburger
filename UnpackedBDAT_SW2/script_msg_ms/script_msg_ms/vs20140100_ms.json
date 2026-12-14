@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "There are so many Bird People-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There are lots of bird people-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Are there really...only High Entia living here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are the High Entia[XENO:n ]\nthe only people living here?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "...Ho there, strangers![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I haven't seen your faces around here before.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Ah, hello...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,12 +38,12 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "However, I suggest you steer clear of Achamoth.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But you'd best stay away from the capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Even if you do somehow get there in one piece,[XENO:n ]\ndon't expect the transporters to be running.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not that you could, anyway.[XENO:n ]\nWe've disabled the transporter.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,37 +53,37 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "The thing that shot at you was no defence platform.[XENO:n ]\nIt was a monster we've taken to calling the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You weren't attacked by a defence system.[XENO:n ]\nIt was a monster we call the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "The Fog King?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Fog King[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Yeah. Suddenly showed up in Achamoth a few months back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. It appeared in the capital out of nowhere a few months ago.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "From what I gather, you're from the Imperial Guard.[XENO:n ]\nAre the swords you carry just for show?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You seem to be with the Imperial Guard.[XENO:n ]\nEven you couldn't stand against it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Taking a sword to it is folly.[XENO:n ]\nIt laughs at our attacks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Swords won't hurt it. No other attack will either.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "It's like hacking at smoke.[XENO:n ]\nBlows pass clean through it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's like trying to fight smoke.[XENO:n ]\nYou can't feel a thing when you strike it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Ghosts too-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A ghost-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -98,72 +98,72 @@
     {
       "$id": 18,
       "style": 125,
-      "name": "We fought in defence of our home. We were ready to die,[XENO:n ]\nand many of us did, but in the end...it won us nothing at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We fought to defend our home, ready to die for it.[XENO:n ]\nWe could do nothing as our comrades fell one by one.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "The Fog King's attacks tore into us hard...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Fog King's attacks were relentless[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Eventually, we gathered the High Entia[XENO:n ]\nand anyone else we found...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In the end we gathered the other High Entia[XENO:n ]\nand people of the other races[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "and gave up the capital so that we might live.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "and chose to flee our home, the capital[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "How awful...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So that's what happened[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "My grieving heart belongs there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The souls of our fallen comrades still linger back home, full of regret.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Our heartland... Our capital...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Our home[XENO:line ] The capital[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "Yet I cannot even mourn it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And we can't even lay them to rest[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Maxis-san...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Maxis-san.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "Mh? ...Yes?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]What is it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "Please, you have to tell us how to get inside.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Please tell us how to activate the transporter.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "Shulk, be serious![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk, what are you doing?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "Boy, are you hard of hearing?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Weren't you listening to a word I said?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
@@ -178,22 +178,22 @@
     {
       "$id": 34,
       "style": 125,
-      "name": "No matter the situation, we have to go.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even so, we have to go.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "If I fix the Junks, we can all leave this place.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If we repair Junks, we can get everyone out of here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "Then...once we're in Colony 9, we can[XENO:n ]\nmake plans to retake Achamoth.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And once we're back in Colony 9,[XENO:n ]\nwe can plan how to retake the capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "No point.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
@@ -203,7 +203,7 @@
     {
       "$id": 39,
       "style": 125,
-      "name": "Shulk...[XENO:n ]\nDo you think we took all that lying down?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk,[XENO:n ]\ndo you think we've just been sitting here doing nothing?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -218,22 +218,22 @@
     {
       "$id": 42,
       "style": 125,
-      "name": "It's true... I want to go home...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But we were desperate to go home[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "But that's a dream that won't come to pass.[XENO:n ]\nAnd it already cost too many lives.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And we lost so many lives[XENO:n ]\nchasing that impossible dream.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "Maxis...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Maxis[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
@@ -243,7 +243,7 @@
     {
       "$id": 47,
       "style": 125,
-      "name": "Still... I have to be blunt with you.[XENO:n ]\nLet it go.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So please try to understand[XENO:n ]\nhow I feel having to say no.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

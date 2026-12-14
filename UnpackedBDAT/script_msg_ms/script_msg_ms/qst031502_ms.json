@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "So that's what was behind it...[XENO:n ]\nA drink made by this Bahn miscreant\nput them in that state...?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:n ]So the drink made by that Bahn fellow[XENO:n ]is what put them in that state[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "Nothing that passed through the hands[XENO:n ]\nof Bahn can ever be believed beneficial[XENO:n ]\nto High Entia or Homs physiology.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Anything Bahn makes[XENO:n ]can't possibly be good for either High Entia or Homs.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "It would behove us to thwart him[XENO:n ]\nbefore he concocts any further plots.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "We must stop Bahn's plans[XENO:n ]before he commits any more misdeeds.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "May we ask for your help? You could[XENO:n ]\ndeliver the drink to Radam and ask him[XENO:n ]\nto look into finding a cure.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Could you give the drink to Radam[XENO:n ]\nand ask him to look into[XENO:n ]\nhow to treat the symptoms?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 126,
-      "name": "I shall count on you then, Maxis.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I'm counting on you, Maxis.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "It's you...![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "You're[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -83,7 +83,7 @@
     {
       "$id": 15,
       "style": 126,
-      "name": "You, Emperor?[XENO:n ]\nSurely you jest![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Emperor?[XENO:n ]Don't be ridiculous![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -98,32 +98,32 @@
     {
       "$id": 18,
       "style": 126,
-      "name": "The prototype tasted horrible.[XENO:n ]\nPororo's tongue must be strange[XENO:n ]\nif he called that delicious-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "The prototype tasted absolutely vile[XENO:line ][XENO:n ]I can't believe Pororo said that stuff was delicious.[XENO:n ]There must be something wrong with his taste buds-mo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "To turn the prototype into a delicious[XENO:n ]\ndrink, first I tried mixing in the growth[XENO:n ]\npromoter I found in the storehouse-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "How could I make the prototype taste good?[XENO:line ][XENO:n ]First I mixed in some growth stimulant I found in the storeroom-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "Growth stimulant...?[XENO:n ]\nDon't tell me you used-[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Growth stimulant?[XENO:n ]Could that be[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "Just listen to the end-mo. Even after[XENO:n ]\nmixing in the growth promoter, it still[XENO:n ]\ntasted horrible-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Just let me finish-mo![XENO:n ]Even with the growth stimulant, it still tasted awful-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "So, for my next move-mo.[XENO:n ]\nFish are delicious-mo,[XENO:n ]\nright? So I decided to mix in fish-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "So I tried something else-mo.[XENO:n ]Fish are tasty, right-mo?[XENO:n ]I decided to mix some fish into it-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "Hmph.[XENO:n ]\nAnd to catch those fish, you stole[XENO:n ]\nthe fish trap, did you not?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Hmm.[XENO:n ]So that's why you stole[XENO:n ]the fish-catching machine[XENO:line ] to catch those fish.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -133,7 +133,7 @@
     {
       "$id": 25,
       "style": 126,
-      "name": "When mix in fish, for some reason drink[XENO:n ]\nbecome disgusting on top of revolting...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Even after I added fish to the prototype,[XENO:n ]somehow it tasted worse than ever[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
@@ -158,12 +158,12 @@
     {
       "$id": 30,
       "style": 126,
-      "name": "That must be it-mo. He overheard the[XENO:n ]\nconversation with Radam-san-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "That must be it-mo. He eavesdropped on[XENO:n ]\nthe conversation with Radam-san-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "After much trial and error,[XENO:n ]\n\"Energy Bahn\" is complete! This[XENO:n ]\ntaste will surely be addictive-mo![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "After much trial and error,[XENO:n ]\n\"Energy Bahn\" is complete! People[XENO:n ]\nare bound to get hooked on this taste-mo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
@@ -173,17 +173,17 @@
     {
       "$id": 33,
       "style": 126,
-      "name": "I was going to take control of[XENO:n ]\nGiant God's Shoulder economy in one[XENO:n ]\nstroke and build a great empire-mo!![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I was going to take control of the[XENO:n ]\nGiant God's Shoulder economy in one[XENO:n ]\nstroke and build a great empire-mo!![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "Do you seriously think true empires are[XENO:n ]\nfounded on such selfish foundations?![XENO:n ]\nI cannot believe you![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "We can't let you build an empire[XENO:n ]for such selfish reasons![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "[XENO:type type=anger ]Shut up-mo! At[XENO:n ]\nthis point, I'll defeat you[XENO:n ]\nhere and continue the plan-mo![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Shut up-mo! In that case,[XENO:n ]\nI'll defeat you here[XENO:n ]\nand carry on with my plan-mo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -193,12 +193,12 @@
     {
       "$id": 37,
       "style": 126,
-      "name": "We'll settle this somewhere wide[XENO:n ]\nopen, where I can clearly see the[XENO:n ]\nlooks of humiliation on your faces-mo![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "We'll settle this in[XENO:n ]a wide-open place where I can get a good look[XENO:n ]at you making fools of yourselves-mo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 126,
-      "name": "No, stop right there![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Wha[XENO:line ] Wait![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
@@ -213,7 +213,7 @@
     {
       "$id": 41,
       "style": 126,
-      "name": "He must be heading for the[XENO:n ]\nHalcyon Wheats! Chase him down,[XENO:n ]\nbut please be careful![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "He probably headed[XENO:n ]for Halcyon Wheatfield![XENO:n ]Please be very careful![XENO:wait wait=Key ][XENO:del del=this ]"
     }
   ]
 }

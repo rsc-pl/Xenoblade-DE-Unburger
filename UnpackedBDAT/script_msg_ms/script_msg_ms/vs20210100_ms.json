@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "Those things can't follow us all the way out here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They can't follow us outside.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Yeah, sure. The Telethia will keep us safe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, apparently the Telethia protect us.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "The Telethia will?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Telethia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,22 +43,22 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Though I don't think they realise it themselves...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't think they even realise they're doing it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Ah![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "!![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Right... Your mother was one of the affected...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see. If I remember right, your mother was one of them too[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Yeah....[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,42 +68,42 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "Thanks a million for saving me back there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you for saving me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Why were you alone in such a place?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why were you all alone in a place like that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "You could have been hurt![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't you know how dangerous it is?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Uh- Sorry, Miss...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I'm sorry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "He got scolded-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He's getting told off-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Don't say anything unnecessary-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't butt in-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "I snuck in to gather research material.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I went to collect some research materials.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "But then I tripped over some rubble, and, uh...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But my foot got caught in the rubble[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,12 +113,12 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "Were you the one who activated the transporter?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Were you the one who activated the transporter, Tet?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Yeah. I was given special permission[XENO:n ]\nso I could conduct my research.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. I've got special permission[XENO:n ]\nto use it for my research.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
@@ -133,17 +133,17 @@
     {
       "$id": 25,
       "style": 125,
-      "name": "Well, we're not actually related.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, we're not related by blood.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "We've just been living here together.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We just live together here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "If I remember correctly, you wanted to[XENO:n ]\ntransform Telethia back?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tet, wasn't your research about[XENO:n ]\nturning Telethia back into their original selves?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
@@ -153,17 +153,17 @@
     {
       "$id": 29,
       "style": 125,
-      "name": "...Oh, hey![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, I know![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "My lab's over on the far end of Xen's Thoroughfare.[XENO:n ]\nYou wanna come with?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My lab's just beyond Xen's Cave Gate.[XENO:n ]\nWould you like to come?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "We can talk more there, where it's safe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We could talk properly there.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
@@ -173,17 +173,17 @@
     {
       "$id": 33,
       "style": 125,
-      "name": "Not as grand as my old one, mind.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's nothing like the one in the capital, though.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "We still don't understand the Fog King,[XENO:n ]\nor the monster that attacked Tet...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Fog King and that monster that attacked Tet,[XENO:n ]\nthe one that looked like it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "Maybe the Telethia are connected to all this.[XENO:n ]\nTet's research could help us make sense of it all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If the Telethia are involved too,[XENO:n ]\nTet's research might give us some answers.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -193,7 +193,7 @@
     {
       "$id": 37,
       "style": 125,
-      "name": "The thing that attacked...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The thing that attacked me[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
@@ -203,17 +203,17 @@
     {
       "$id": 39,
       "style": 125,
-      "name": "'Fogbeast'...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fogbeast?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "Is that what you've been calling them[XENO:n ]\naround here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is that what people here[XENO:n ]\ncall that thing?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "Fogbeasts always appear around the Fog King,[XENO:n ]\nso the name seemed appropriate.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They're always found where the Fog King is,[XENO:n ]\nso that's what we started calling them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
@@ -223,22 +223,22 @@
     {
       "$id": 43,
       "style": 125,
-      "name": "Right, I'll be going on ahead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll go on ahead, then.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "You won't be guiding us on the way?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Aren't you going to show us the way?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "I need to clean up, else there won't be anywhere to stand.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I need to tidy up! You can barely move in there.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "All right, see you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "See you there![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
@@ -248,37 +248,37 @@
     {
       "$id": 48,
       "style": 125,
-      "name": "He's gone now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There he goes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "What is it about science boffins always[XENO:n ]\ndoing whatever they please?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why are so many people who love research[XENO:n ]\nso selfish?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "Huh?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 125,
-      "name": "He got scolded-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He's getting told off-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 125,
-      "name": "He brought it on himself-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He asked for it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "Thrice-damned fools.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How foolish.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": "They think to second-guess the will of the divine...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Have you no regard for God's choice[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

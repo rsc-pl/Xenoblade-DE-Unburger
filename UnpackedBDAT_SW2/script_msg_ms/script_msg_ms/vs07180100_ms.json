@@ -28,57 +28,57 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Look at him. Barely hit a toe[XENO:n ]\nand he gets all the praise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Look at him, pleased with himself.[XENO:n ]\nHe didn't do a thing, you know![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Let him have his glory. A few days ago the[XENO:n ]\nvillagers wouldn't give him the time of day.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Oh, let him have his moment.[XENO:n ]\nYou can't help liking the little guy.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Besides, won't you miss him just a little bit?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Now that we have to say goodbye,[XENO:n ]\nwon't you miss him a little?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Chief Donga![XENO:wait wait=key ]"
+      "name": "Donga![XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Riki defeated the Dinobeast-mo.[XENO:n ]\nThat means all Riki's debt is gone now-mo! Right-mo?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Riki defeated the Dinobeast-mo![XENO:n ]\nNow all my debts are gone-mo![XENO:n ]\nRight-mo?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Indeed. That clears your old debt-ja-mo.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Indeed. That clears what I lent you before you left-ja-mo.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But while you were away, those little ones ate and[XENO:n ]\nate, so now you'll have to pay that back-ja-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]But while you were away,[XENO:n ]\nthat lot of yours ate and ate.[XENO:n ]\nNow you'll have to pay for that-ja-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Fellow Nopon! A new[XENO:n ]\nprophecy is now fulfilled-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]My fellow Nopon![XENO:n ]\nA new prophecy is being fulfilled before us-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Hero Riki, who defeated the Dinobeast, shall lead[XENO:n ]\nhis Hom Hom attendants and depart this village-mo![XENO:wait wait=key ]"
+      "name": "Hero Riki, who slew the Dinobeast,[XENO:n ]\nshall lead his Hom Hom attendants[XENO:n ]\nout of this village-mo![XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "And he'll bring true peace to the Giant God Realm-ja-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "And he shall bring[XENO:n ]\ntrue peace to the Giant God Realm-ja-mo[XENO:line ]![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I-I never heard about this-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]N-no one told me about that-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,32 +88,32 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]That's a lie-mo! You looked like you only just[XENO:n ]\nthought of it-mo! Didn't you-mo?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]That's a lie-mo![XENO:n ]\nIt looked like you just made it up-mo![XENO:n ]\nDidn't you-mo?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Riki, go with them-ja-mo. That[XENO:n ]\nwill help protect us Nopon-ja-mo.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Riki, go with them-ja-mo.[XENO:n ]\nThat's how you'll help protect us Nopon-ja-mo.[XENO:wait wait=key ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Well... it's just my intuition-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:line ]Well, that's my hunch-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]*groan*[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]Urgh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Don't worry-mo. In return, I'll make sure those little[XENO:n ]\nones are properly looked after-ja-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Don't worry-mo.[XENO:n ]\nIn return, I'll make sure[XENO:n ]\nthose little ones are well looked after-ja-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Dad, tummy rumbling-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dad, my tummy's rumbling-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
@@ -123,22 +123,22 @@
     {
       "$id": 23,
       "style": 125,
-      "name": "Dad, grub-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dad, feed me-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Dad?! Hey, Riki, don't tell me these are...![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Dad?![XENO:n ]\n[XENO:line ]Hey, Riki, are these[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "They're Riki's wife and children-mo. What about it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They're Riki's wife and children-mo.[XENO:n ]\nWhat about it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "You have got to be joking![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "WHAAAT?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -148,17 +148,17 @@
     {
       "$id": 28,
       "style": 125,
-      "name": "Riki is forty this[XENO:n ]\nyear-mo. What about it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm forty this year-mo.[XENO:n ]\nWhat about it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Not puzzled...just surprised![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]What do you mean, what about it[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "The extra amount you borrowed has already[XENO:n ]\nbeen eaten up by these children-mo.[XENO:wait wait=key ]"
+      "name": "Everything you borrowed this time[XENO:n ]\nwas eaten up by these kids ages ago-mo.[XENO:wait wait=key ]"
     },
     {
       "$id": 31,
@@ -168,17 +168,17 @@
     {
       "$id": 32,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Um... ah... so that's how it is-mo.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]Um, well[XENO:n ]\n[XENO:line ]That's how it is-mo.[XENO:wait wait=key ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Everyone, let's get along from now on-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Everyone, hope we keep getting along-mo![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Don't give me that 'let's get along-mo'![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Don't give me that “hope we keep getting along-mo”![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

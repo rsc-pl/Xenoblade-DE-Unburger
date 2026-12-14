@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "What is happening over there...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is something about to happen[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": " Melia-chan, ahead! Ahead-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan, look out! In front of you-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "The fog...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fog[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Wha-? Fogbeasts?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What?! A Fogbeast?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "No time for deliberations.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks like there's no time to think.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,

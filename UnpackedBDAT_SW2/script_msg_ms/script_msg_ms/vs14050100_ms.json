@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Are you saying that Zanza is to blame[XENO:n ]\nfor Machine God' devastation?![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]Is it true Zanza destroyed[XENO:n ]\nyour Machine God Realm?[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]It's Zanza's sword that I'm using![XENO:n ]\nDoes this mean we're enemies?![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]But I'm carrying Zanza's very sword![XENO:n ]\nDoes that make me your enemy?![XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "And if so, why are you...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then why did you[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,37 +33,37 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]Sorry...I...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]S-sorry[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "I will take you to the Machine God capital, Agniratha.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We're heading up to the Machine God Capital, Agniratha.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Is that your plan? Lead us straight to the gates[XENO:n ]\nof our enemy? Deliver us into Egil's hands?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]The capital of the Machine God Realm? Why?[XENO:n ]\nAre you taking us straight to Egil?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "It will be quicker to show you than to explain.[XENO:wait wait=key ]"
+      "name": "It'll be quicker if you see for yourselves[XENO:n ]\nthan if I try to explain it in words.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "The history of the Machine God Realm... the battle[XENO:n ]\nbetween the Machine God and the Giant God...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The history of the Machine God Realm[XENO:line ][XENO:n ]\nthe battle between the Machine God and the Giant God[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Up ahead is a lift that leads to the Central[XENO:n ]\nFactory within the chest of the Machine God.[XENO:wait wait=key ]"
+      "name": "There's a lift ahead that takes us up to the Central Factory,[XENO:n ]\ninside the Machine God's chest.[XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "The capital, Agniratha,[XENO:n ]\nlies just beyond there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Our destination, Agniratha,[XENO:n ]\nlies beyond the Central Factory.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

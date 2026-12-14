@@ -13,47 +13,47 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Rein, it's all very well going after that metal-faced Mechon.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rein, I'm all for going after that black one, but[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But shouldn't we have some kind of plan?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Do we have any leads?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]How about checking out Colony 6?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]How about we head to Colony 6 first?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Colony 6...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ][XENO:line ]Colony 6, huh?[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "The only other Homs colony left.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's the only Homs colony left[XENO:n ]\nbesides this one.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Colony 6 is on the way to Sword Valley, where[XENO:n ]\nthere's supposed to be a Mechon base.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It's between Colony 9 and Sword Valley,[XENO:n ]\nwhere they're supposed to have their base.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "If that's where they came from, maybe[XENO:n ]\nthe people in Colony 6 saw something.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "If they're coming from Sword Valley,[XENO:n ]\nsomeone in Colony 6 might have seen[XENO:n ]\nsomething, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]Good point. They might even know something[XENO:n ]\nabout that metal-faced Mechon.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Right. In Colony 6,[XENO:n ]\nwe might find a lead[XENO:n ]\non Black Face.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]So we go past the Mag Mell Ruins and up through[XENO:n ]\nTephra Cave. Then we should arrive at the Giant God's knee.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]If we pass through the Mag Mell Ruins and climb through Tephra Cave,[XENO:n ]\nwe should come out at the Giant God's knee, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Sounds like a plan![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]That's right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,

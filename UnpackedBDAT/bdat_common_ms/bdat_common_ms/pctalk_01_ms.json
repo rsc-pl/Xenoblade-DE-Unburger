@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 126,
-      "name": "Tell us more about it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come on, tell me more.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Please tell me more.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you don't mind, could you tell me more?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,17 +33,17 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "Tell us a little more about it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could you tell me more about it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "You should tell the Hero all about it-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You should tell the hero all about it-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "Tell me in greater detail.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's hear the details.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -58,12 +58,12 @@
     {
       "$id": 10,
       "style": 126,
-      "name": "Sorry. I'll help you next time, OK?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sorry, some other time, okay?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "Apologies. I'll help you next time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sorry. Ask me again another time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "I'm sorry. We have something we must do.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sorry. I have something I must attend to.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 126,
-      "name": "Sure, we'll get it done in no time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sure thing! I'll get it done in a flash.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
@@ -108,7 +108,7 @@
     {
       "$id": 20,
       "style": 126,
-      "name": "Easy-mo! Riki is the Hero-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Easy-mo! Riki's the hero-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
@@ -123,7 +123,7 @@
     {
       "$id": 23,
       "style": 126,
-      "name": "Well, that's that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And that's another problem solved.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -138,7 +138,7 @@
     {
       "$id": 26,
       "style": 126,
-      "name": "I'm glad.[XENO:n ]\nAs long as I could help, that's enough.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm glad.[XENO:n ]\nIf I was any help, that's enough for me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -158,17 +158,17 @@
     {
       "$id": 30,
       "style": 126,
-      "name": "What is it?[XENO:wait wait=key ][System:PageBreak ]You're looking down in the dumps.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong?[XENO:wait wait=key ][System:PageBreak ]You look pretty glum.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "Hey?[XENO:wait wait=key ][System:PageBreak ]What's up? A bit of trouble?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh?[XENO:wait wait=key ][System:PageBreak ]Is something going wrong?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "Hm?[XENO:wait wait=key ][System:PageBreak ]I can see the anguish on your face.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm?[XENO:wait wait=key ][System:PageBreak ]I can see the worry written all over your face.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -183,7 +183,7 @@
     {
       "$id": 35,
       "style": 126,
-      "name": "[XENO:type type=think ]That face[XENO:line ][XENO:n ]\nSomething is deeply troubling them[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]That look[XENO:line ][XENO:n ]\nSomething must be weighing heavily on them.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -198,12 +198,12 @@
     {
       "$id": 38,
       "style": 126,
-      "name": "That is a worry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's worrying.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "That is indeed a problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's a problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -213,17 +213,17 @@
     {
       "$id": 41,
       "style": 126,
-      "name": "That's a terrible predicament-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's big trouble-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "What a predicament.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's a tough spot.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "Try talking to Hero Kino-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talk to Hero Kino about it-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
@@ -253,7 +253,7 @@
     {
       "$id": 49,
       "style": 126,
-      "name": "Please tell us a little more-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could you tell me a little more-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,

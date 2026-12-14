@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "You things just don't give up, do ya?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Damn it![XENO:n ]\nThey're not giving up![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT15 ]I've gotta hurry. If I can get up there,[XENO:n ]\nI should be able to reach him.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT15 ]I have to hurry[XENO:line ][XENO:n ]\nIf I climb up there, I should find him.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

@@ -18,17 +18,17 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]I have. She said she was going out to get[XENO:n ]\nsome air. I don't think she went far.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Yes, she said she was going out for some fresh air.[XENO:n ]\nI think she's nearby[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Thanks. I'll take a look.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]All right.[XENO:n ]\nI'll go look for her.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Haah[XENO:line ] haah[XENO:line ])[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "Ah, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, Shulk[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,42 +48,42 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]It's nothing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No[XENO:line ] It's nothing[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "It's...so peaceful.[XENO:wait wait=key ]"
+      "name": "It's quiet, isn't it[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "It's hard to believe that we defeated[XENO:n ]\na horde of Telethia just minutes ago.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's hard to believe we were under attack[XENO:n ]\nfrom the Telethia just a little while ago[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Zanza wants to finish us all. So he can[XENO:n ]\nmake the vision he's had come true.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Zanza wants to settle things with us.[XENO:n ]\nHe wants his vision to come true.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "We're in the calm before the storm.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This calm will only last a little while.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]They'll be back, won't they? The Telethia...[XENO:n ]\nTo remove us all from this world...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]The Telethia will come again, won't they?[XENO:n ]\nTo wipe us from this world.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I won't let that happen.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]I won't ever let that happen.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Whatever the future holds, we can never give in.[XENO:n ]\nNot to Zanza... No, not even to our destiny.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]No matter what happens, we mustn't yield.[XENO:n ]\nTo Zanza[XENO:line ] no, to the fate that binds us.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -93,27 +93,27 @@
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Which part?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Said what?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Does this world belong to us, or to Zanza?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]About deciding whether this world belongs to us[XENO:n ]\nor to Zanza.[XENO:wait wait=key ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]Why would he side with Zanza?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Why did he side with Zanza[XENO:line ]?[XENO:wait wait=key ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Power? Or maybe he wants to live forever.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Does he want power?[XENO:n ]\nDoes he want to be the only one to survive?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]Who knows...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]I wonder[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 22,
@@ -123,57 +123,57 @@
     {
       "$id": 23,
       "style": 125,
-      "name": "Otherwise, why would he speak[XENO:n ]\nto me in my dreams?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Otherwise, why would he have spoken to me[XENO:n ]\nso often in my dreams?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]He spoke to you in your dreams?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]He spoke to you, Shulk, in your dreams[XENO:line ]?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]That's another reason why I have to find Zanza.[XENO:n ]\nI have to find out why.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I have to find out[XENO:n ]\nfor myself. I have to go[XENO:n ]\nto Zanza![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah, me too. I have to carry[XENO:n ]\nout what Maynus entrusted to me![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ] I have to carry out the wish[XENO:n ]\nMaynus entrusted to me, too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Shulk? You wanted to speak[XENO:n ]\nto me about something?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Shulk,[XENO:n ]\nweren't you looking for me?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "Oh, that's right.[XENO:n ]\nLinada-san's looking for you.[XENO:wait wait=key ]"
+      "name": "Oh, that's right.[XENO:n ]\nLinada-san was looking for you, Fiorung.[XENO:wait wait=key ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]She wants to examine you.[XENO:n ]\nShe's back at Junks.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]She wants to check how you're doing.[XENO:n ]\nShall we go back to Junks?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "Oh...[XENO:wait wait=key ]"
+      "name": "I-I see[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Sorry, Shulk. Go back ahead of me.[XENO:n ]\nI'll visit Linada-san later.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Sorry, Shulk. Go on without me.[XENO:n ]\nI'll see Linada-san later.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "I need a few minutes to myself.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I want to stay here a little longer.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]OK. No problem.[XENO:n ]\nTake your time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Okay[XENO:line ] I understand.[XENO:n ]\nI'll go on ahead, then.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
@@ -183,22 +183,22 @@
     {
       "$id": 35,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]What can I do?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ][XENO:line ]What am I going to do?[XENO:wait wait=key ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]If I go to see Linada-san, she'll[XENO:n ]\nfind out about this body, won't she?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]If I go to see Linada-san,[XENO:n ]\nshe'll find out what's happening to my body.[XENO:wait wait=key ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "I need to come up with a good excuse.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "I have to think of a good excuse[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "Please... Let me be with Shulk[XENO:n ]\njust a little bit longer...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Please let me stay with Shulk[XENO:n ]\njust a little longer[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

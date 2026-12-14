@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "W-what is this place-mo?! Riki's never seen this-mo![XENO:wait wait=key ]"
+      "name": "W-w-what is this place-mo?![XENO:n ]\nRiki's never seen anything like this-mo![XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "This isn't Makna-mo! Riki[XENO:n ]\ndoesn't know this place-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This can't be Makna-mo![XENO:n ]\nI've never been anywhere like this-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]To think it has caused this much damage.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]I had no idea the mutation had progressed this far![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Telethia absorb and drain the[XENO:n ]\nsurrounding area of all its ether.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Telethia absorb ether from the surrounding field until it's depleted.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,12 +48,12 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "The Telethia is sucking up all the ether, which is[XENO:n ]\ncausing the natural environment to change.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If the ether field is depleted,[XENO:n ]\nthe surrounding ecosystem is severely disrupted.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk, the Telethia can read your mind.[XENO:n ]\nExpect it to know what you will do before you do it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Shulk, Telethia read people's minds.[XENO:n ]\nYou should assume direct attacks won't work.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,42 +63,42 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I'll aim for its antenna and stop[XENO:n ]\nits ability to read my thoughts.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]And if we cut off their antennae,[XENO:n ]\nthey can't read our thoughts.[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "With the Monado at our side,[XENO:n ]\nit doesn't stand a chance.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Don't worry.[XENO:n ]\nWith the Monado, I'm sure we can defeat it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]It is much more powerful than its offspring.[XENO:n ]\nDo not expect it to fall so easily.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]This is nothing like the offshoots you defeated![XENO:n ]\nIt won't go down so easily![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]I won't. But we have to trust in the Monado.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Maybe not.[XENO:n ]\nBut we've got to try, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Shulk has only met Telethia once,[XENO:n ]\nand they were merely the spawn.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Though they were only offshoots,[XENO:n ]\nShulk has faced Telethia before.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]So why is he so sure of himself?[XENO:n ]\nIs it confidence or a trust in something?[XENO:wait wait=key ]"
+      "name": "[XENO:jaw jaw=off ](So how can he be so determined?[XENO:n ]\nConfidence[XENO:line ]? No, trust.)[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Yes. It is trust. He trusts in[XENO:n ]\nthe power of that sword.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Yes, Shulk has complete faith[XENO:n ]\nin the power of that sword.)[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]What did he say it was called?[XENO:n ]\nThe Monado? I see...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](That sword, the one he called the Monado[XENO:line ][XENO:n ]\nI see!)[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

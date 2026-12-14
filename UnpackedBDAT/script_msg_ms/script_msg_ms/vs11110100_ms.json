@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "They are of surprisingly little use...[XENO:n ]\nThose visions.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm surprised how little use[XENO:n ]\nFuture Sight is.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Because he could not save His Majesty?[XENO:n ]\nThat was within the margin of fate.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You mean not being able to save His Majesty?[XENO:n ]\nThat was \"within the bounds of the flow.\"[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,37 +28,37 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Hmm. So you side with the boy?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hmm, taking his side, are you?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Did you find anything out?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]So, did you learn anything?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "I did. It is most fascinating, this spear.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, this is exciting stuff.[XENO:n ]\nLook at this spear.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "The green fluid alters and destroys the structure of the ether,[XENO:n ]\nwhich is the building block of life on Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This green liquid seems to alter[XENO:line ] and destroy[XENO:n ]\nthe ether structure of life in the Giant God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "It appears to have been created from ether[XENO:n ]\nenergy drawn from the blood of the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They've probably taken ether energy[XENO:n ]\nfrom the Giant God's blood and modified it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Could that explain the ether flowing[XENO:n ]\nthrough Sword Valley?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So that's what the ether stream[XENO:n ]\nrunning through Sword Valley is for.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I do not think it is the only reason,[XENO:n ]\nbut it is too early to draw conclusions.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There may be other reasons too,[XENO:n ]\nbut I can't say for sure yet.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,22 +68,22 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Creating antibodies is a simple matter.[XENO:n ]\nWe will be ready.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Making antibodies won't be difficult.[XENO:n ]\nWe should have them ready \"in time.\"[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "That is good news.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:n ]\nThat's good.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Hey, why did you call that guy Dikson?[XENO:n ]\nYou know I can't stand him![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hey, why'd you call that guy Dikson here?[XENO:n ]\nYou know I can't stand him![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]We should respect our elders. He's known[XENO:n ]\n\"him\" longer than we have, after all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Respect your elders. He's known[XENO:n ]\n\"him\" longer than we have, after all.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

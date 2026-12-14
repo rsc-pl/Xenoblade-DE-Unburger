@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Medic. Why are you here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Medic Carna, why have you come back[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Odama-san. Isn't Gado with you?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Odama-san[XENO:line ][XENO:n ]\nIsn't Gado with you!?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "We have much to discuss.[XENO:wait wait=key ]"
+      "name": "It seems we've both got[XENO:n ]\na lot to tell each other.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "You'd better come with me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Come with me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Sir.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ][XENO:line ]Yes, sir.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

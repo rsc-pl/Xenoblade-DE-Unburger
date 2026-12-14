@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Gado and I planned a surprise attack[XENO:n ]\nto set everyone free.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Gado and I launched a surprise attack[XENO:n ]\nto try to free[XENO:n ]\neveryone they'd taken captive[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "When I woke, Gado was nowhere to be seen.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When I came to[XENO:line ][XENO:n ]\nGado was nowhere to be seen.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

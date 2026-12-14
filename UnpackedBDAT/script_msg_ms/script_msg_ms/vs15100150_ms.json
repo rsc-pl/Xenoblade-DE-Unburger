@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "We're inside the Machine God's core, but where's[XENO:n ]\nthe Apocrypha field generator we came for?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We've made it inside the Machine God Core,[XENO:n ]\nbut where's that Apocrypha field generator we need?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,17 +23,17 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "The fight against Egil's not going to be easy with[XENO:n ]\nthe Monado in its current state. And we don't know[XENO:n ]\nwhat kind of toll it'll take on Shulk's body.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ]"
+      "name": "Fighting Egil will be tough with the Monado like this.[XENO:n ]\nAnd worse, there's no telling[XENO:n ]\nhow much strain it'll put on Shulk's body.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "We have to destroy that generator.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We have to destroy that generator, whatever it takes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "It's up ahead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's up ahead[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "There's a strong energy coming[XENO:n ]\nfrom up ahead. That has to be it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can feel pressure from up ahead, like something's holding me down.[XENO:n ]\nI'm sure of it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,12 +53,12 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]Then this is it! Egil's gonna be scrap metal[XENO:n ]\nwhen I'm through with him![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Right, let's go.[XENO:n ]\nLet's show Egil a thing or two.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

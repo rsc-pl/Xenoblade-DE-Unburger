@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]It wasn't a dream.[XENO:n ]\nWas it a vision?[XENO:wait wait=key ]"
+      "name": "[XENO:jaw jaw=off ](It wasn't a dream[XENO:line ][XENO:n ]\nWas that Future Sight?)[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ](What should I do? Should[XENO:n ]\nI tell Rein? No, but...)[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](What do I do? Tell Rein[XENO:line ]?[XENO:n ]\nNo, but[XENO:line ])[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

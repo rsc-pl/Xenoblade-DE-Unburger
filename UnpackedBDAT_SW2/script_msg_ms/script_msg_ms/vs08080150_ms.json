@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Idiot birdbrains! What did we do?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]For crying out loud[XENO:line ] What did we ever do?![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]A fancy prison is still a prison.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Nice room and all, but we're practically under house arrest![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]What happened to Melia? I don't[XENO:n ]\nsee her locked up in here with us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I wonder what happened to Melia.[XENO:n ]\nAt least they seemed to give her[XENO:n ]\na very respectful welcome.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Exactly! She's in on this![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Exactly! There's something fishy about her![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk, any thoughts here?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]What do you think, Shulk?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Melia won't let us down.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I[XENO:line ] want to trust Melia.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,17 +48,17 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "And she's not the kind of person[XENO:n ]\nto break a promise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She's not the sort of person[XENO:line ][XENO:n ]\nwho would break a promise.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]OK, Shulk, you win.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT4 ]All right, all right.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I believe you. And if you believe Melia,[XENO:n ]\nthen no arguments from me.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I trust you, Shulk.[XENO:n ]\nIf you say so, I'll trust her too.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

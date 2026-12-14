@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT15 ]Riki is hungry-mo! And really sleepy-mo![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT15 ]Riki's hungry-mo![XENO:n ]\nAnd really, really sleepy-mo![XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Rest now, or Riki can't move anymore-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]I can't move another step without a rest-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,17 +33,17 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]We can't have that, can we?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT16 ]You're a handful.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "We'll rest here before going any further.[XENO:n ]\nMelia, do you need to rest?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All right, we'll rest a little.[XENO:n ]\nIs that all right with you, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I am fine.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I don't mind.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,

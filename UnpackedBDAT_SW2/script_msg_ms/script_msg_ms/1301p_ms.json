@@ -13,27 +13,27 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "So cold... So tired...[XENO:n ]\nI can't go on...[XENO:wait wait=key ][System:PageBreak ]I'm starting to feel so...relaxed...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm cold[XENO:line ]I'm sleepy[XENO:line ][XENO:n ]I can't go on[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]I'm starting to feel[XENO:n ]quite comfortable now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "Huh... What are you doing here?[XENO:wait wait=key ][System:PageBreak ]Someone asked you to come[XENO:n ]\nand help me?[XENO:wait wait=key ][System:PageBreak ]Sorry about all this.[XENO:wait wait=key ][System:PageBreak ]I never imagined things would ever[XENO:n ]\nturn out like this.[XENO:wait wait=key ][System:PageBreak ]Thanks for taking the trouble to[XENO:n ]\ncome all the way here.[XENO:wait wait=key ][System:PageBreak ]I really appreciate it...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Y-you're[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Did someone send you[XENO:n ]to rescue us?[XENO:wait wait=key ][System:PageBreak ]I'm sorry.[XENO:wait wait=key ][System:PageBreak ]I never imagined[XENO:n ]anything like this would happen.[XENO:wait wait=key ][System:PageBreak ]Thank you for coming[XENO:n ]all this way to get us.[XENO:wait wait=key ][System:PageBreak ]You've really saved us[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Why are there such strong[XENO:n ]\nmonsters here?![XENO:wait wait=key ][System:PageBreak ]It's crazy! It doesn't make any[XENO:n ]\nsense![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why's there something that strong here?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]It doesn't make any[XENO:n ]sense at all![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "Who's there?[XENO:wait wait=key ][System:PageBreak ]My eyes are blurry.[XENO:n ]\nI can't see too well.[XENO:wait wait=key ][System:PageBreak ]But your voice seems familiar.[XENO:wait wait=key ][System:PageBreak ]Ah, it's you![XENO:wait wait=key ][System:PageBreak ]Have you come to save us?[XENO:wait wait=key ][System:PageBreak ]Thank you so much.[XENO:n ]\nWe didn't think we'd make it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Who's there?[XENO:wait wait=key ][System:PageBreak ]My vision's so blurry I can hardly see.[XENO:wait wait=key ][System:PageBreak ]But I recognise that voice.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Oh, it's you.[XENO:wait wait=key ][System:PageBreak ]Have you come to rescue us?[XENO:wait wait=key ][System:PageBreak ]Thank you so much[XENO:line ][XENO:n ]You've really saved us.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "[XENO:qst_start ]We're here to survey-mo.[XENO:wait wait=key ][System:PageBreak ]But the Chilkins and Antols are[XENO:n ]\nfighting, so we can barely work-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:qst_start ]We're here to carry out[XENO:n ]a survey-mo.[XENO:wait wait=key ][System:PageBreak ]But the Chilkin tribe and the Antols[XENO:n ]are fighting, so we can hardly get any work done-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,17 +43,17 @@
     {
       "$id": 7,
       "style": 126,
-      "name": "So I want to ask you for help-mo.[XENO:wait wait=key ][System:PageBreak ]Please thin out the Chilkins[XENO:n ]\nand Antols a little-mo.[XENO:wait wait=key ][System:PageBreak ]Can you do it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's why I've got a favour to ask you-mo.[XENO:wait wait=key ][System:PageBreak ]Could you thin out the Chilkin[XENO:n ]and Antol populations a little-mo?[XENO:wait wait=key ][System:PageBreak ]Can you do that for me-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "We don't mind helping out.[XENO:wait wait=key ][System:PageBreak ]But why are they fighting[XENO:n ]\neach other?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't mind[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But why are they[XENO:n ]fighting in the first place?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "It's an everyday occurrence on Valak Mountain-mo.[XENO:wait wait=key ][System:PageBreak ]They've been fighting for longer[XENO:n ]\nthan anyone can remember-mo.[XENO:wait wait=key ][System:PageBreak ]But I'd really like[XENO:n ]\nit to end soon-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It happens every day on Valak Snow Mountain-mo.[XENO:wait wait=key ][System:PageBreak ]They've been fighting for longer[XENO:n ]\nthan anyone can remember-mo.[XENO:wait wait=key ][System:PageBreak ]But I'd really like[XENO:n ]\nit to end soon-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -68,12 +68,12 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "Ugh, why won't you do it-mo?[XENO:wait wait=key ][System:PageBreak ]That's awful-mo.[XENO:wait wait=key ][System:PageBreak ]So cruel-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ugh, why won't you do it-mo?[XENO:wait wait=key ][System:PageBreak ]That's awful-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]You're so cruel-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "Fewer Antols and Chilkins[XENO:n ]\nmake research easier-mo.[XENO:wait wait=key ][System:PageBreak ]Do your[XENO:n ]\nbest for us-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The fewer Antols and Chilkin there are,[XENO:n ]the easier our survey will be-mo.[XENO:wait wait=key ][System:PageBreak ]Do your best[XENO:n ]for us-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -83,7 +83,7 @@
     {
       "$id": 15,
       "style": 126,
-      "name": "This is a thank-you from all of us-mo.[XENO:n ]\nTake it-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here's something from all of us to thank you-mo.[XENO:n ]Please take it-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -93,7 +93,7 @@
     {
       "$id": 17,
       "style": 126,
-      "name": "How can you not[XENO:n ]\nknow-mo?[XENO:wait wait=key ][System:PageBreak ]Well, never mind-mo. I want you to help[XENO:n ]\nwith our research-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How can you not know-mo?[XENO:n ]Oh well-mo.[XENO:wait wait=key ][System:PageBreak ]I want you to help[XENO:n ]with our survey-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
@@ -103,17 +103,17 @@
     {
       "$id": 19,
       "style": 126,
-      "name": "I can imagine being so small[XENO:n ]\nwould make it difficult.[XENO:wait wait=key ][System:PageBreak ]Even so, you seem to be doing all[XENO:n ]\nright in this freezing cold place.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Must be tough when you're so small.[XENO:wait wait=key ][System:PageBreak ]I'm impressed you can keep up the survey[XENO:n ]in a place this cold, though.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "Nopon don't feel the cold much-mo.[XENO:wait wait=key ][System:PageBreak ]We're always nice and warm-mo...[XENO:wait wait=key ][System:PageBreak ]Oh, I got sidetracked-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nopon don't feel the cold much-mo.[XENO:wait wait=key ][System:PageBreak ]We're always nice and warm-mo.[XENO:wait wait=key ][System:PageBreak ]I've gone off topic-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "I'd like you to go near Befalgar[XENO:n ]\nPedestal and Kaana Peak,[XENO:wait wait=key ][System:PageBreak ]and survey the views[XENO:wait wait=key ][System:PageBreak ]from those places-mo.[XENO:wait wait=key ][System:PageBreak ]Then just tell me what you[XENO:n ]\nthought, and we're done-mo.[XENO:wait wait=key ][System:PageBreak ]Will you do it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What I'd like you to do is[XENO:line ][XENO:wait wait=key ][System:PageBreak ]go near Befalgar Pedestal[XENO:n ]and Kaana Peak[XENO:line ][XENO:wait wait=key ][System:PageBreak ]and take a look at the views from there-mo.[XENO:wait wait=key ][System:PageBreak ]Tell me what you thought afterwards,[XENO:n ]and you're done-mo.[XENO:wait wait=key ][System:PageBreak ]Will you do it-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
@@ -123,37 +123,37 @@
     {
       "$id": 23,
       "style": 126,
-      "name": "You really are good people-mo![XENO:wait wait=key ][System:PageBreak ]Off you go, then. Good luck with the survey-mo![XENO:wait wait=key ][System:PageBreak ]I look forward to hearing from you-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You really are good people-mo![XENO:wait wait=key ][System:PageBreak ]Well then, do your best[XENO:n ]and go take a look-mo![XENO:wait wait=key ][System:PageBreak ]I can't wait to hear about it-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "Strong wind sends Nopon[XENO:n ]\nrolling downhill-mo.[XENO:wait wait=key ][System:PageBreak ]Y-you want to see that-mo!?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If a strong wind blows, a Nopon[XENO:n ]will go tumbling down-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]D-don't tell me that's what you want to see-mo!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "Visit Befalgar Pedestal[XENO:n ]\nand Kaana Peak-mo.[XENO:wait wait=key ][System:PageBreak ]Check the views near both-mo.[XENO:wait wait=key ][System:PageBreak ]Then just tell me[XENO:n ]\nwhat you thought-mo.[XENO:wait wait=key ][System:PageBreak ]Good luck-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Near Befalgar Pedestal[XENO:n ]and Kaana Peak[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'd like you to look at the scenery from both places-mo.[XENO:wait wait=key ][System:PageBreak ]Then all you have to do is[XENO:n ]tell me what you thought-mo.[XENO:wait wait=key ][System:PageBreak ]Good luck out there-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "Did you see them-mo?[XENO:wait wait=key ][System:PageBreak ]Which one had the best view-mo?[XENO:wait wait=key ][System:PageBreak ]Tell me what you thought-mo.[XENO:wait wait=key ][System:PageBreak ]It'll help with our next survey-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Did you go and see them-mo?[XENO:wait wait=key ][System:PageBreak ]Which place had the better view-mo?[XENO:wait wait=key ][System:PageBreak ]Tell me what you thought-mo.[XENO:wait wait=key ][System:PageBreak ]It'll help with our next survey-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "[XENO:jaw jaw=off ][XENO:tail_off ][XENO:sel sel=・Befalgar Pedestal/・Kaana Peak ][XENO:del del=all ]"
+      "name": "[XENO:jaw jaw=off ][XENO:tail_off ][XENO:sel sel=・From Befalgar Pedestal/・From Kaana Peak ][XENO:del del=all ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "I see, I see. So that's how you felt-mo.[XENO:wait wait=key ][System:PageBreak ]That's useful feedback-mo.[XENO:wait wait=key ][System:PageBreak ]Going to see them really helped-mo.[XENO:wait wait=key ][System:PageBreak ]Good work-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see, I see.[XENO:wait wait=key ][System:PageBreak ]So that's what you thought of it-mo.[XENO:wait wait=key ][System:PageBreak ]That's useful feedback for our survey-mo.[XENO:wait wait=key ][System:PageBreak ]Going out there for us was a big help-mo.[XENO:n ]Thanks for your hard work-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "Thanks to you, our research is[XENO:n ]\nmoving forward-mo![XENO:wait wait=key ][System:PageBreak ]I'm so happy-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks to you,[XENO:n ]we've made progress with the survey-mo![XENO:wait wait=key ][System:PageBreak ]I'm so happy-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -168,7 +168,7 @@
     {
       "$id": 32,
       "style": 126,
-      "name": "Kaana Peak's view survey is complete-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That concludes our survey[XENO:n ]of the view from Kaana Peak-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -183,32 +183,32 @@
     {
       "$id": 35,
       "style": 126,
-      "name": "The view survey from Befalgar Pedestal is[XENO:n ]\ncomplete-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That concludes our survey[XENO:n ]of the view from Befalgar Pedestal-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 126,
-      "name": "[XENO:qst_start ]Ugh, I'm hungry-mo...[XENO:wait wait=key ][System:PageBreak ]I'm freezing to[XENO:n ]\ndeath-mo.[XENO:wait wait=key ][System:PageBreak ]I want something warm to eat-mo...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:qst_start ]Uuugh[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm hungry-mo.[XENO:n ]I'm going to freeze to death-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I want something warm to eat-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 126,
-      "name": "W-what is it-mo?[XENO:wait wait=key ][System:PageBreak ]You'll bring me something-mo?[XENO:wait wait=key ][System:PageBreak ]Thank you-mo![XENO:wait wait=key ][System:PageBreak ]At this rate, I can't get back with[XENO:n ]\nmy hard-earned information-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-what is it-mo?[XENO:wait wait=key ][System:PageBreak ]Will you bring me[XENO:n ]something-mo?[XENO:wait wait=key ][System:PageBreak ]I'd be so grateful-mo![XENO:wait wait=key ][System:PageBreak ]At this rate, I won't be able to take back[XENO:n ]the information I worked so hard to find-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 126,
-      "name": "Bring me something to warm me up-mo![XENO:wait wait=key ][System:PageBreak ]I need Hogs Flints[XENO:n ]\nand Antol Fire Pouches.[XENO:wait wait=key ][System:PageBreak ]And some Feris Aged Spirits-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'd like you to bring me[XENO:n ]something to warm me up-mo![XENO:wait wait=key ][System:PageBreak ]Some Hogs Flints[XENO:n ]and Antol Fire Pouches[XENO:line ][XENO:wait wait=key ][System:PageBreak ]And some Feris 1000yr Spirits,[XENO:n ]please-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "I thought Nopon didn't really[XENO:n ]\nfeel the cold.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I thought Nopon were supposed[XENO:n ]to handle the cold well?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "On an empty stomach, I'm no match[XENO:wait wait=key ][System:PageBreak ]for this bitter cold-mo. I want to go back[XENO:n ]\nto the warm cave where everyone is-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "On an empty stomach, even I[XENO:n ]can't stand the freezing cold-mo.[XENO:wait wait=key ][System:PageBreak ]I want to go back to the warm cave[XENO:n ]where everyone else is-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
@@ -218,47 +218,47 @@
     {
       "$id": 42,
       "style": 126,
-      "name": "Thank you-mo![XENO:wait wait=key ][System:PageBreak ]Ahh, I can't wait to fill my[XENO:n ]\nstomach and warm up-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you-mo![XENO:wait wait=key ][System:PageBreak ][XENO:line ]Ah,[XENO:n ]I can't wait to eat my fill and warm up-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "But...[XENO:wait wait=key ][System:PageBreak ]I have to take this information[XENO:n ]\nback for everyone...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh no[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But I have to get this information[XENO:line ][XENO:n ]back to everyone[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 126,
-      "name": "I need something warm-mo.[XENO:wait wait=key ][System:PageBreak ]Bring it from hot-bodied monsters-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I need something to warm me up-mo.[XENO:wait wait=key ][System:PageBreak ]Get it from monsters[XENO:n ]that give off heat-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 126,
-      "name": "[XENO:act act=talk1 ]Ahh, this is piping hot-mo![XENO:wait wait=key ][System:PageBreak ]It's seriously the best-mo![XENO:wait wait=key ][System:PageBreak ]My stomach is full, and I'm getting[XENO:n ]\nwarmer and warmer-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=talk1 ]Ah, this is piping hot-mo![XENO:wait wait=key ][System:PageBreak ]This really is the best-mo![XENO:wait wait=key ][System:PageBreak ]My stomach's full,[XENO:n ]and I'm starting to warm up-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 126,
-      "name": "W-wait, it's too hot-mo![XENO:wait wait=key ][System:PageBreak ]Ouch, ouch-mo![XENO:wait wait=key ][System:PageBreak ]But I feel better now-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Wait, it's too hot-mo![XENO:wait wait=key ][System:PageBreak ]Ow, that's hot-mo![XENO:wait wait=key ][System:PageBreak ]But I feel much better now-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 126,
-      "name": "Now I can go back to my companions-mo![XENO:wait wait=key ][System:PageBreak ]I'll bring them some excellent information-mo![XENO:wait wait=key ][System:PageBreak ]Everyone will be amazed-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Now I can get back to the others-mo![XENO:wait wait=key ][System:PageBreak ]I've got some fantastic information to take back-mo![XENO:wait wait=key ][System:PageBreak ]Everyone's going to be amazed-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 126,
-      "name": "[XENO:qst_start ]H-help finally came-mo!![XENO:wait wait=key ][System:PageBreak ]I messed up and got caught by[XENO:n ]\nthe Chilkins.[XENO:wait wait=key ][System:PageBreak ]Now I can return to the survey[XENO:n ]\nteam-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:qst_start ]A-at last, someone's come to save me-mo!![XENO:wait wait=key ][System:PageBreak ]I messed up and got caught[XENO:n ]by the Chilkin tribe[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But now I can get back to the rest of the survey team-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 126,
-      "name": "Th-this is bad-mo.[XENO:wait wait=key ][System:PageBreak ]The guards come around at[XENO:n ]\nthis time-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]O-oh no-mo.[XENO:wait wait=key ][System:PageBreak ]This is when the guards come round-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 126,
-      "name": "Could it be that the exit[XENO:n ]\nwas blocked?[XENO:wait wait=key ][System:PageBreak ]It looks like we came along[XENO:n ]\nat a bad time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could they have blocked[XENO:n ]off the exit?[XENO:wait wait=key ][System:PageBreak ]It looks like we've come[XENO:n ]at a bad time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
@@ -268,7 +268,7 @@
     {
       "$id": 52,
       "style": 126,
-      "name": "The Chilkin won't let me escape-mo.[XENO:wait wait=key ][System:PageBreak ]I want you to fight[XENO:n ]\nthem off-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Chilkin aren't going to let me get away-mo.[XENO:wait wait=key ][System:PageBreak ]I'd like you to fight them off-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
@@ -278,12 +278,12 @@
     {
       "$id": 54,
       "style": 126,
-      "name": "The Chilkins' morale is low right[XENO:n ]\nnow, but be careful-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Chilkin's morale is low right[XENO:n ]now, but be careful-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,
       "style": 126,
-      "name": "We'll take down those Chilkins one by one-mo![XENO:wait wait=key ][System:PageBreak ]I'll be cheering you on, though-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Go knock those Chilkin flat-mo![XENO:wait wait=key ][System:PageBreak ]But my job is to cheer you on-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 56,
@@ -293,47 +293,47 @@
     {
       "$id": 57,
       "style": 126,
-      "name": "Are the Chilkins weak lately-mo?[XENO:wait wait=key ][System:PageBreak ]Here's why...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Have the Chilkin been weak lately-mo?[XENO:wait wait=key ][System:PageBreak ]Well, the reason for that is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 58,
       "style": 126,
-      "name": "Oh, right! I don't have time[XENO:n ]\nto relax here-mo.[XENO:wait wait=key ][System:PageBreak ]I need to rejoin everyone and tell them[XENO:n ]\nthe incredible information I found-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, that's right. I don't have time[XENO:n ]to sit around here-mo.[XENO:wait wait=key ][System:PageBreak ]I've got to rejoin the others and give them[XENO:n ]some incredible information-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 59,
       "style": 126,
-      "name": "It's top-secret information about[XENO:n ]\nthe Chilkins-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's top-secret information about the Chilkin-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 60,
       "style": 126,
-      "name": "[XENO:qst_start ]You helped one of our companions-mo.[XENO:wait wait=key ][System:PageBreak ]Let me thank you properly-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:qst_start ]I hear you saved one of our team-mo.[XENO:wait wait=key ][System:PageBreak ]Let me thank you again-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 61,
       "style": 126,
-      "name": "I'm really glad he's[XENO:n ]\nsafe-mo.[XENO:wait wait=key ][System:PageBreak ]By the way, I've seen how strong you[XENO:n ]\nare, and I have a request-mo.[XENO:wait wait=key ][System:PageBreak ]I want you to investigate the Chilkin[XENO:n ]\nlair near Bagnar Snowfield-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm so glad-mo.[XENO:wait wait=key ][System:PageBreak ]Now, since you're so strong,[XENO:n ]I've got a favour to ask you-mo.[XENO:wait wait=key ][System:PageBreak ]I'd like you to investigate the Chilkin Lair[XENO:n ]near Bagnar Snowfield-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 62,
       "style": 126,
-      "name": "According to our secret information,[XENO:n ]\nthe Chilkin leader seems to have gone missing-mo.[XENO:wait wait=key ][System:PageBreak ]This is our chance to investigate-mo.[XENO:n ]\nBut if we're caught again,[XENO:wait wait=key ][System:PageBreak ]we might get eaten this time-mo.[XENO:n ]\nPlease investigate in our place,[XENO:wait wait=key ][System:PageBreak ]since you're so strong-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "According to our top-secret information,[XENO:n ]the Chilkin leader seems to be missing-mo.[XENO:wait wait=key ][System:PageBreak ]This is our chance to investigate-mo.[XENO:wait wait=key ][System:PageBreak ]But if we get caught again,[XENO:n ]we really might get eaten this time-mo.[XENO:wait wait=key ][System:PageBreak ]You're strong, so I'd like you[XENO:n ]to investigate for us instead-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 63,
       "style": 126,
-      "name": "So they have no leader...[XENO:wait wait=key ][System:PageBreak ]Does that happen regularly?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Their leader is missing[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Does that happen often?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 64,
       "style": 126,
-      "name": "Not many, but not exactly few either-mo.[XENO:wait wait=key ][System:PageBreak ]If their leader is gone, they[XENO:n ]\nchoose another-mo.[XENO:wait wait=key ][System:PageBreak ]They've done that for[XENO:n ]\nages-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not often, but I wouldn't say it's rare-mo.[XENO:wait wait=key ][System:PageBreak ]When a leader disappears,[XENO:n ]they can always choose the next one-mo.[XENO:wait wait=key ][System:PageBreak ]That's what they've been doing for a long time-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 65,
       "style": 126,
-      "name": "So the Chilkins are just like[XENO:n ]\nus Homs in that respect?[XENO:wait wait=key ][System:PageBreak ]I must admit this information has[XENO:n ]\nsomewhat captured my interest.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see. So the Chilkin are just like[XENO:n ]the Homs in that respect.[XENO:wait wait=key ][System:PageBreak ]Put that way,[XENO:n ]I'm starting to get curious.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 66,
@@ -343,52 +343,52 @@
     {
       "$id": 67,
       "style": 126,
-      "name": "Thank you-mo.[XENO:wait wait=key ][System:PageBreak ]There may still be Chilkins there, but[XENO:n ]\ngo inside the lair and investigate-mo.[XENO:wait wait=key ][System:PageBreak ]Chilkins without a leader are[XENO:n ]\nnothing to fear-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you-mo.[XENO:wait wait=key ][System:PageBreak ]There may still be Chilkin there, but[XENO:n ]go inside the lair and investigate-mo.[XENO:wait wait=key ][System:PageBreak ]Chilkin without a leader are[XENO:n ]nothing to fear-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 68,
       "style": 126,
-      "name": "That's a shame-mo.[XENO:wait wait=key ][System:PageBreak ]Come back if you get[XENO:n ]\ncurious-mo.[XENO:wait wait=key ][System:PageBreak ]There could be heaps of[XENO:n ]\ntreasure. What a waste-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What a shame-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]If you get curious, please come and talk to me again-mo.[XENO:wait wait=key ][System:PageBreak ]There could be heaps of gold, silver and treasure there.[XENO:n ]Such a waste-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 69,
       "style": 126,
-      "name": "I look forward to learning how[XENO:n ]\nthe Chilkins fit into the ecosystem-mo.[XENO:wait wait=key ][System:PageBreak ]Go and give it your all-mo![XENO:wait wait=key ][System:PageBreak ]Oh, the geyser erupting out front[XENO:n ]\nwill give you a shortcut-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't wait to find out[XENO:n ]how the Chilkin fit into the ecosystem-mo.[XENO:wait wait=key ][System:PageBreak ]Go and give it your best-mo.[XENO:wait wait=key ][System:PageBreak ]Oh, right[XENO:line ]You can take a shortcut[XENO:n ]by riding the geyser erupting just ahead-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 70,
       "style": 126,
-      "name": "The Antols have taken over-mo?![XENO:n ]\nAnd there are cocoons already?[XENO:wait wait=key ][System:PageBreak ]This is no time for a survey-mo.[XENO:wait wait=key ][System:PageBreak ]It could become a serious problem[XENO:n ]\nand upset the ecosystem around here-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Antols have taken over-mo!?[XENO:n ]And there are cocoons, too?[XENO:wait wait=key ][System:PageBreak ]This is no time for a survey-mo.[XENO:wait wait=key ][System:PageBreak ]The local ecosystem could be thrown off balance.[XENO:n ]This could be a serious problem-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 71,
       "style": 126,
-      "name": "This is serious,[XENO:n ]\nbut please wait-mo.[XENO:wait wait=key ][System:PageBreak ]Let us all think it over first-mo.[XENO:wait wait=key ][System:PageBreak ]What would be best[XENO:n ]\nfor this mountain?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is serious, but give us a moment-mo.[XENO:wait wait=key ][System:PageBreak ]I'd like us all to think it over first-mo.[XENO:wait wait=key ][System:PageBreak ]What would be best for this mountain[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 72,
       "style": 126,
-      "name": "There aren't any Chilkins here.[XENO:n ]\nMaybe Antols got them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Chilkin are gone[XENO:line ][XENO:n ]It looks like the Antols have taken over.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 73,
       "style": 126,
-      "name": "There are no Chilkins here. It's[XENO:n ]\npossible that Antols got them all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Chilkin are gone[XENO:line ][XENO:n ]Looks like the Antols have taken over.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 74,
       "style": 126,
-      "name": "There are no Chilkins-mo! It looks like[XENO:n ]\nthe Antols took over-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Chilkin are gone-mo![XENO:n ]Looks like the Antols have taken over-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 75,
       "style": 126,
-      "name": "How can we preserve the[XENO:n ]\necological balance of this mountain-mo?[XENO:wait wait=key ][System:PageBreak ]Hmm...[XENO:wait wait=key ][System:PageBreak ]To overcome this problem, we'll[XENO:n ]\nneed a will harder than ice-mo.[XENO:wait wait=key ][System:PageBreak ]So I want to ask someone so strong-willed[XENO:n ]\nyou could call them stubborn-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How can we maintain the ecological balance[XENO:n ]on this mountain-mo?[XENO:wait wait=key ][System:PageBreak ]Hmm, hmm.[XENO:wait wait=key ][System:PageBreak ]We'll need a will harder than ice[XENO:n ]to get through this crisis-mo.[XENO:wait wait=key ][System:PageBreak ]I'd like to consult someone so strong-willed[XENO:n ]you could call them stubborn-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 76,
       "style": 126,
-      "name": "How can we preserve the ecological[XENO:n ]\nbalance of this mountain-mo?[XENO:wait wait=key ][System:PageBreak ]Hmm...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How can we maintain the ecological balance[XENO:n ]on this mountain-mo?[XENO:wait wait=key ][System:PageBreak ]Hmm, hmm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 77,
@@ -398,62 +398,62 @@
     {
       "$id": 78,
       "style": 126,
-      "name": "That's right-mo.[XENO:wait wait=key ][System:PageBreak ]Nothing here is ever simple-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's right-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]None of this is straightforward-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 79,
       "style": 126,
-      "name": "What? Isn't it a simple matter?[XENO:wait wait=key ][System:PageBreak ]There are two forces against[XENO:n ]\neach other.[XENO:wait wait=key ][System:PageBreak ]One side has a leader.[XENO:n ]\nThe other side doesn't.[XENO:wait wait=key ][System:PageBreak ]The balance of power has simply[XENO:n ]\nbeen disrupted. Correct?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Isn't it quite simple?[XENO:wait wait=key ][System:PageBreak ]Two forces are fighting each other[XENO:line ][XENO:wait wait=key ][System:PageBreak ]One leader is growing stronger,[XENO:n ]while the other is missing.[XENO:wait wait=key ][System:PageBreak ]And as a result, the balance of power[XENO:n ]is starting to shift. Is that right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 80,
       "style": 126,
-      "name": "That's the situation-mo.[XENO:wait wait=key ][System:PageBreak ]Should we defeat the stronger leader-mo?[XENO:n ]\nThen they'll be evenly matched-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's the situation-mo.[XENO:wait wait=key ][System:PageBreak ]So we should take down the stronger leader-mo?[XENO:n ]Then they'll be evenly matched-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 81,
       "style": 126,
-      "name": "That may restore a temporary[XENO:n ]\nbalance.[XENO:wait wait=key ][System:PageBreak ]However the problem is the Chilkin[XENO:n ]\nleader's disappearance.[XENO:wait wait=key ][System:PageBreak ]It may be that he is just in hiding[XENO:n ]\nand observing the situation.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Perhaps, in the short term.[XENO:wait wait=key ][System:PageBreak ]But the issue is that the other one is missing.[XENO:wait wait=key ][System:PageBreak ]Perhaps he's just hiding[XENO:n ]and watching how things unfold.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 82,
       "style": 126,
-      "name": "If that's true, the balance still won't[XENO:n ]\nbe restored-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If that's true, the balance will be upset again-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 83,
       "style": 126,
-      "name": "That's why we only have one[XENO:n ]\noption available to us.[XENO:wait wait=key ][System:PageBreak ]We must eliminate both leaders.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then there's only one course of action.[XENO:wait wait=key ][System:PageBreak ]We defeat both leaders.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 84,
       "style": 126,
-      "name": "I see. If both leaders fall,[XENO:wait wait=key ][System:PageBreak ]the two species will be so busy fighting[XENO:wait wait=key ][System:PageBreak ]over who succeeds them that they'll[XENO:n ]\nstop fighting over territory-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:wait wait=key ][System:PageBreak ]If both leaders go down[XENO:line ][XENO:wait wait=key ][System:PageBreak ]the two species will be busy fighting over who succeeds them[XENO:n ]and stop fighting over territory-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 85,
       "style": 126,
-      "name": "And the former power balance of[XENO:n ]\nValak Mountain will be restored.[XENO:wait wait=key ][System:PageBreak ]Although I doubt that conflict[XENO:n ]\nitself will cease.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That should restore the balance of power[XENO:n ]Valak Snow Mountain had before.[XENO:wait wait=key ][System:PageBreak ]Though the fighting itself[XENO:n ]may not stop[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 86,
       "style": 126,
-      "name": "The Chilkin-Antol war has[XENO:n ]\nlasted ages here-mo.[XENO:wait wait=key ][System:PageBreak ]I think that's simply how[XENO:n ]\nthis mountain is-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The fighting between the Chilkin and Antols[XENO:n ]must have gone on here for a long time-mo.[XENO:wait wait=key ][System:PageBreak ]I think that's just the way this mountain is-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 87,
       "style": 126,
-      "name": "That may be true.[XENO:wait wait=key ][System:PageBreak ]If you agree, then we will help.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Perhaps you're right[XENO:line ][XENO:wait wait=key ][System:PageBreak ]If you're happy with that plan, we'll help.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 88,
       "style": 126,
-      "name": "Is that really all right-mo?[XENO:wait wait=key ][System:PageBreak ]Luckily, I know where[XENO:n ]\nthe Antol leader is-mo.[XENO:wait wait=key ][System:PageBreak ]It's in Antol Den, in the cave[XENO:n ]\nbeyond Hollow Bone-mo.[XENO:wait wait=key ][System:PageBreak ]We'll just have to find[XENO:n ]\nthe missing Chilkin leader-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you sure-mo?[XENO:wait wait=key ][System:PageBreak ]Fortunately, we know where[XENO:n ]the Antol leader is-mo.[XENO:wait wait=key ][System:PageBreak ]It's in Antol Den, in a cave[XENO:n ]beyond the Giant God's Ring Bone-mo.[XENO:wait wait=key ][System:PageBreak ]As for the missing Chilkin leader,[XENO:n ]we'll have to find it somehow-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 89,
       "style": 126,
-      "name": "Understood.[XENO:wait wait=key ][System:PageBreak ]Sorry everyone but I really think[XENO:n ]\nwe should accept this request.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Understood[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Sorry, everyone, but I'm going[XENO:n ]to take this mission on.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 90,
@@ -468,92 +468,92 @@
     {
       "$id": 92,
       "style": 126,
-      "name": "We know where the Antol leader is-mo.[XENO:wait wait=key ][System:PageBreak ]It's in Antol Den, in the cave[XENO:n ]\nbeyond Hollow Bone-mo.[XENO:wait wait=key ][System:PageBreak ]Climb up first, then enter the cave,[XENO:n ]\nand you should reach it-mo.[XENO:wait wait=key ][System:PageBreak ]You'll just have to search[XENO:n ]\nfor the Chilkin-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We know where[XENO:n ]\nthe Antol leader is-mo.[XENO:wait wait=key ][System:PageBreak ]It's in Antol Den, in the cave[XENO:n ]\nbeyond the Giant God's Ring Bone-mo.[XENO:wait wait=key ][System:PageBreak ]Climb up first, then enter the cave,[XENO:n ]\nand you should reach it-mo.[XENO:wait wait=key ][System:PageBreak ]We'll have to search for the Chilkin-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 93,
       "style": 126,
-      "name": "Daruku awaits Dunban-dono's report-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Daruku will be waiting for your report, Dunban-dono-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 94,
       "style": 126,
-      "name": "I have defeated the Chilkin leader[XENO:n ]\nand Antol leader.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We've defeated the leaders[XENO:n ]of both the Chilkin and the Antols.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 95,
       "style": 126,
-      "name": "Ohhh![XENO:wait wait=key ][System:PageBreak ]Just as I thought-mo.[XENO:wait wait=key ][System:PageBreak ]Both the Chilkins and Antols have calmed[XENO:n ]\ndown a little-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ohhh![XENO:wait wait=key ][System:PageBreak ]Just as I thought-mo.[XENO:wait wait=key ][System:PageBreak ]Both the Chilkin and Antols have calmed[XENO:n ]down a little-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 96,
       "style": 126,
-      "name": "Hopefully this will preserve the[XENO:n ]\nbalance on Valak Mountain.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, that should maintain the balance[XENO:n ]on Valak Snow Mountain.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 97,
       "style": 126,
-      "name": "That was a hard job, but[XENO:n ]\nyou did it-mo.[XENO:wait wait=key ][System:PageBreak ]How did you manage that-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sure it was a difficult job.[XENO:n ]Well done-mo![XENO:wait wait=key ][System:PageBreak ]How do you manage to do things like that-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 98,
       "style": 126,
-      "name": "I have a strong will.[XENO:wait wait=key ][System:PageBreak ]I just told myself that I will protect[XENO:n ]\nthis mountain's ecosystem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It takes a strong will.[XENO:wait wait=key ][System:PageBreak ]I told myself I was going to protect[XENO:n ]this mountain's ecosystem, no matter what.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 99,
       "style": 126,
-      "name": "In this cold, harsh place, that[XENO:n ]\nindomitable spirit is impressive-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's impressive that you never gave up[XENO:n ]in such cold, harsh conditions-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 100,
       "style": 126,
-      "name": "Well...I wouldn't go that far.[XENO:wait wait=key ][System:PageBreak ]Fiorung always just used to say[XENO:n ]\nI was obstinate.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I wouldn't go that far.[XENO:wait wait=key ][System:PageBreak ]Fiorung often told me I was just[XENO:n ]stubborn, you know.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 101,
       "style": 126,
-      "name": "Your determination has been[XENO:n ]\na great help to us, Dunban-dono-mo.[XENO:wait wait=key ][System:PageBreak ]On behalf of this mountain,[XENO:n ]\nlet me thank you-mo! Thank you-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But your determination has been a great help[XENO:n ]to us, Dunban-dono-mo.[XENO:wait wait=key ][System:PageBreak ]On behalf of this mountain, let me thank you-mo![XENO:wait wait=key ][System:PageBreak ]Thank you-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 102,
       "style": 126,
-      "name": "There's a frozen flower.[XENO:n ]\nIt's transparent like glass.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a frozen flower here.[XENO:n ]It's as clear as glass.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 103,
       "style": 126,
-      "name": "There's a frozen flower.[XENO:n ]\nIt's transparent like glass.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a frozen flower here.[XENO:n ]It's as clear as glass.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 104,
       "style": 126,
-      "name": "There's a frozen flower-mo![XENO:n ]\nIt's so clear, like glass-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a frozen flower here-mo![XENO:n ]It's as clear as glass-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 105,
       "style": 126,
-      "name": "This statue has a different glow[XENO:n ]\nto the one in Achamoth...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It has a different glow[XENO:n ]from the statue in Achamoth[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 106,
       "style": 126,
-      "name": "This statue has a different glow[XENO:n ]\nto the one in Achamoth...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It has a different glow[XENO:n ]from the statue in Achamoth[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 107,
       "style": 126,
-      "name": "This statue has a different gleam[XENO:n ]\nfrom the ones in Achamoth-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It has a different glow[XENO:n ]from the statue in Achamoth-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 108,
       "style": 126,
-      "name": "This statue has a different glow[XENO:n ]\nto the one in Achamoth...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It has a different glow[XENO:n ]from the statue in Achamoth[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 109,
       "style": 126,
-      "name": "Great power lies dormant in the ruins up[XENO:n ]\nahead-mo! Well, that was a long time ago-mo.[XENO:wait wait=key ][System:PageBreak ]Now they're just the remains[XENO:wait wait=key ][System:PageBreak ]of what was once there-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A great power lies dormant[XENO:n ]in the ruins up ahead-mo![XENO:wait wait=key ][System:PageBreak ]Well, it did a long time ago-mo.[XENO:wait wait=key ][System:PageBreak ]Now they're just ruins.[XENO:n ]Only their shape remains-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 110,
@@ -568,37 +568,37 @@
     {
       "$id": 112,
       "style": 126,
-      "name": "Ugh...[XENO:wait wait=key ][System:PageBreak ]The Giant God moved-mo.[XENO:wait wait=key ][System:PageBreak ]Something feels wrong-mo.[XENO:wait wait=key ][System:PageBreak ]Is everyone in the village safe-mo?[XENO:n ]\nI'm worried-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ugh[XENO:line ][XENO:wait wait=key ][System:PageBreak ]The Giant God moved-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Something isn't right-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Is everyone in the village all right-mo?[XENO:n ]I'm worried-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 113,
       "style": 126,
-      "name": "One of our members went to study[XENO:n ]\nthe Chilkin and hasn't come back-mo![XENO:wait wait=key ][System:PageBreak ]Something must[XENO:n ]\nhave happened-mo![XENO:wait wait=key ][System:PageBreak ]What should Daruku do-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "One of our team went to investigate[XENO:n ]the Chilkin and hasn't come back yet-mo![XENO:wait wait=key ][System:PageBreak ]Something must have happened-mo![XENO:wait wait=key ][System:PageBreak ][XENO:line ]What should Daruku do-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 114,
       "style": 126,
-      "name": "He said he'd go a little[XENO:n ]\nway down the mountain-mo.[XENO:wait wait=key ][System:PageBreak ]I'm worried, but I can't go and look-mo.[XENO:wait wait=key ][System:PageBreak ]The captain can't leave here.[XENO:n ]\nI just hope he'll turn up again-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He said he'd go a little further[XENO:n ]down the mountain, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm worried, but I can't go and look-mo.[XENO:wait wait=key ][System:PageBreak ]As captain, I can't leave my post here-mo.[XENO:n ]I'm hoping he'll just turn up again-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 115,
       "style": 126,
-      "name": "If you keep heading down from here,[XENO:n ]\nyou'll reach Sword Valley-mo.[XENO:wait wait=key ][System:PageBreak ]There should be more dangers there than[XENO:n ]\nanything you've faced so far-mo.[XENO:wait wait=key ][System:PageBreak ]Be careful-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you head down from here,[XENO:n ]you'll reach Sword Valley-mo.[XENO:wait wait=key ][System:PageBreak ]You'll probably face far more dangers there[XENO:n ]than you have so far-mo.[XENO:wait wait=key ][System:PageBreak ]Be careful on your way-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 116,
       "style": 126,
-      "name": "Things have finally settled down a little[XENO:n ]\non the mountain, so we'll resume our survey-mo.[XENO:wait wait=key ][System:PageBreak ]Daruku and the others will keep[XENO:n ]\nsurveying here, so come by any time-mo.[XENO:wait wait=key ][System:PageBreak ]We'll be delighted to see you-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The mountain's finally settled down a little,[XENO:n ]so we're going to resume our survey-mo.[XENO:wait wait=key ][System:PageBreak ]Daruku and the others will be here working,[XENO:n ]so come by any time-mo.[XENO:wait wait=key ][System:PageBreak ]You'll be more than welcome-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 117,
       "style": 126,
-      "name": "I saw a flying machine belonging to the Bird[XENO:n ]\nPeople heading for the Sealed Tower-mo.[XENO:wait wait=key ][System:PageBreak ]Apparently something terrible[XENO:n ]\nhas happened in Achamoth-mo.[XENO:wait wait=key ][System:PageBreak ]Are those people all right-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I saw one of the Bird People's flying machines[XENO:n ]heading for the Sealed Tower-mo.[XENO:wait wait=key ][System:PageBreak ]Apparently something terrible has happened[XENO:n ]to Achamoth-mo.[XENO:wait wait=key ][System:PageBreak ]Are those people all right-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 118,
       "style": 126,
-      "name": "The people of Achamoth are delicate.[XENO:n ]\nI'm worried about whether they can live[XENO:wait wait=key ][System:PageBreak ]in conditions like these-mo. I'm thinking[XENO:n ]\nof bringing them relief supplies before long-mo.[XENO:wait wait=key ][System:PageBreak ]If you have the time, please go[XENO:n ]\nand see how they're doing too-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The people of Achamoth are delicate,[XENO:n ]so I'm worried about how they'll cope here-mo.[XENO:wait wait=key ][System:PageBreak ]I'm thinking of bringing them[XENO:n ]some relief supplies soon-mo.[XENO:wait wait=key ][System:PageBreak ]If you have time, I'd like you[XENO:n ]to go and see how they're doing, too-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 119,
@@ -608,22 +608,22 @@
     {
       "$id": 120,
       "style": 126,
-      "name": "Thanks to you, I made it back to[XENO:n ]\nmy companions-mo![XENO:wait wait=key ][System:PageBreak ]I'm really grateful-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks to you, I've made it[XENO:n ]back to the others-mo![XENO:wait wait=key ][System:PageBreak ]I'm really grateful-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 121,
       "style": 126,
-      "name": "Did you learn the[XENO:n ]\nChilkins' secret-mo?[XENO:wait wait=key ][System:PageBreak ]Even weakened, I couldn't escape-mo.[XENO:wait wait=key ][System:PageBreak ]You really saved[XENO:n ]\nme-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Did you find out the Chilkin's secret-mo?[XENO:wait wait=key ][System:PageBreak ]No matter how weak they were,[XENO:n ]I'd never have escaped by myself-mo.[XENO:wait wait=key ][System:PageBreak ]You really did save[XENO:n ]me-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 122,
       "style": 126,
-      "name": "Something about the mountain has[XENO:n ]\nseemed strange for a while-mo.[XENO:wait wait=key ][System:PageBreak ]It's almost like it's afraid[XENO:n ]\nof something-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Something's been strange about[XENO:n ]the snowy mountain for a while now-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It's almost as though it's afraid[XENO:n ]of something-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 123,
       "style": 126,
-      "name": "Valak Mountain has lots of[XENO:n ]\nmysterious places-mo.[XENO:wait wait=key ][System:PageBreak ]The ruins in the center are way bigger[XENO:n ]\nthan the tree in Frontier Village-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Valak Snow Mountain has lots of[XENO:n ]\nmysterious places-mo.[XENO:wait wait=key ][System:PageBreak ]The ruins in the center are way bigger[XENO:n ]\nthan the tree in Frontier Village-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 124,
@@ -633,17 +633,17 @@
     {
       "$id": 125,
       "style": 126,
-      "name": "I've seen many Dinobeasts since[XENO:n ]\nthe Giant God moved-mo.[XENO:wait wait=key ][System:PageBreak ]We have no news from Frontier Village,[XENO:n ]\nso I don't know what's happening-mo.[XENO:wait wait=key ][System:PageBreak ]Is everyone safe-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Since the Giant God moved,[XENO:n ]I've seen a lot of Dinobeasts-mo.[XENO:wait wait=key ][System:PageBreak ]There's been no news from Frontier Village,[XENO:n ]so I don't know what's happening-mo.[XENO:wait wait=key ][System:PageBreak ]Is everyone safe-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 126,
       "style": 126,
-      "name": "Do you know how to get to[XENO:n ]\nSword Valley-mo?[XENO:wait wait=key ][System:PageBreak ]The Sealed Tower is in the center[XENO:n ]\nof Valak Mountain-mo.[XENO:wait wait=key ][System:PageBreak ]Head toward it and keep going[XENO:n ]\nstraight down-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Do you know how to get to[XENO:n ]\nSword Valley-mo?[XENO:wait wait=key ][System:PageBreak ]The Sealed Tower is in the center[XENO:n ]\nof Valak Snow Mountain-mo.[XENO:wait wait=key ][System:PageBreak ]Head toward it and keep going[XENO:n ]\nstraight down-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 127,
       "style": 126,
-      "name": "Go straight down from the Sealed Tower[XENO:n ]\nand you'll enter the Great Glacier-mo.[XENO:wait wait=key ][System:PageBreak ]From there, it's not much farther to the[XENO:n ]\nGiant God's wrist-mo![XENO:wait wait=key ][System:PageBreak ]Keep going-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you head straight down from the Sealed Tower,[XENO:n ]you'll reach the Great Glacier-mo.[XENO:wait wait=key ][System:PageBreak ]Then it's not far[XENO:n ]to the Giant God's Wrist-mo![XENO:wait wait=key ][System:PageBreak ]Good luck-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 128,
@@ -653,27 +653,27 @@
     {
       "$id": 129,
       "style": 126,
-      "name": "At night on Valak Mountain, light[XENO:n ]\nstretches up into the sky-mo.[XENO:wait wait=key ][System:PageBreak ]So even during a blizzard, it's safe[XENO:n ]\nto travel at night-mo![XENO:wait wait=key ][System:PageBreak ]If you travel during the day, you[XENO:n ]\nmight collapse like I did-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "At night, light rises from[XENO:n ]Valak Snow Mountain into the sky-mo.[XENO:wait wait=key ][System:PageBreak ]So it's safe to travel at night,[XENO:n ]even in a blizzard-mo![XENO:wait wait=key ][System:PageBreak ]If you travel during the day,[XENO:n ]you might collapse on the way, like I did-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 130,
       "style": 126,
-      "name": "A Bird People flying machine flew[XENO:n ]\ntoward the Sealed Tower-mo.[XENO:wait wait=key ][System:PageBreak ]What's happening-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "One of the Bird People's flying machines[XENO:n ]flew towards the Sealed Tower-mo.[XENO:wait wait=key ][System:PageBreak ]What's going on-mo[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 131,
       "style": 126,
-      "name": "Then lots of Dinobeasts[XENO:n ]\nflew away-mo.[XENO:wait wait=key ][System:PageBreak ]Oh, I'm scared-mo.[XENO:n ]\nSo scared-mo.[XENO:wait wait=key ][System:PageBreak ]What's going to happen to the Giant God Realm-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And then lots of Dinobeasts[XENO:n ]flew off-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Ugh, I'm scared-mo[XENO:line ][XENO:n ]I'm scared-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]What's going to happen to the Giant God Realm-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 132,
       "style": 126,
-      "name": "Want to know how to reach[XENO:n ]\nthat tall tower-mo?[XENO:wait wait=key ][System:PageBreak ]Follow this slope all the way[XENO:n ]\ndown to Bagnar Snowfield-mo.[XENO:wait wait=key ][System:PageBreak ]There's a tunnel down to the lower level[XENO:n ]\nat Hollow Bone in the snowfield-mo.[XENO:wait wait=key ][System:PageBreak ]There's a survey team member at Hollow[XENO:n ]\nBone, so head there first-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Want to know how to reach that tall tower-mo?[XENO:wait wait=key ][System:PageBreak ]Follow this slope all the way[XENO:n ]\ndown to Bagnar Snowfield-mo.[XENO:wait wait=key ][System:PageBreak ]There's a tunnel down to the lower level[XENO:n ]\nat the Giant God's Ring Bone in the snowfield-mo.[XENO:wait wait=key ][System:PageBreak ]There's a survey team member at the Giant God's[XENO:n ]\nRing Bone, so head there first-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 133,
       "style": 126,
-      "name": "There's a strong Setor Eks[XENO:n ]\nstraight down. Be careful-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you go straight down, watch out for[XENO:n ]a powerful monster called Setor Eks-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 134,
@@ -683,47 +683,47 @@
     {
       "$id": 135,
       "style": 126,
-      "name": "There's a Nopon survey-team camp[XENO:n ]\non the other side of the tunnel-mo.[XENO:wait wait=key ][System:PageBreak ]Ask them about the route from[XENO:n ]\nthere-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "On the other side of the tunnel is[XENO:n ]the Nopon survey team's camp-mo.[XENO:wait wait=key ][System:PageBreak ]You can ask them there[XENO:n ]how to get the rest of the way-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 136,
       "style": 126,
-      "name": "How to get to the tower[XENO:n ]\nyou can see there-mo?[XENO:wait wait=key ][System:PageBreak ]If you follow this path a little, it forks-mo.[XENO:wait wait=key ][System:PageBreak ]There's a huge geyser on the right,[XENO:n ]\nso that's the shorter way down-mo.[XENO:wait wait=key ][System:PageBreak ]The tower entrance is covered in crystals,[XENO:n ]\nso you'll know it when you see it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Want to know how to get to that tower over there-mo?[XENO:wait wait=key ][System:PageBreak ]Go a little way along this path, and it forks-mo.[XENO:wait wait=key ][System:PageBreak ]There's a huge geyser on the right,[XENO:n ]so taking the right path down is quicker-mo.[XENO:wait wait=key ][System:PageBreak ]There are lots of crystals at the tower entrance,[XENO:n ]so you'll know it when you see it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 137,
       "style": 126,
-      "name": "You can use the geyser to get back[XENO:n ]\nto the upper level-mo.[XENO:wait wait=key ][System:PageBreak ]I was secretly swimming there before and[XENO:n ]\ngot launched all the way up-mo.[XENO:wait wait=key ][System:PageBreak ]You should be careful-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You can ride the geyser back up to the upper level-mo.[XENO:wait wait=key ][System:PageBreak ]I was secretly swimming there the other day[XENO:n ]and got sent flying all the way up. It was quite a scare-mo.[XENO:wait wait=key ][System:PageBreak ]You should be careful-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 138,
       "style": 126,
-      "name": "A poet should be able to inspire[XENO:n ]\nthe masses at a time like this.[XENO:wait wait=key ][System:PageBreak ]But, alas, it is beyond me.[XENO:n ]\nI have nothing to say, you see.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "At a time like this, a poet ought to be able[XENO:n ]to lift everyone's spirits with beautiful words.[XENO:wait wait=key ][System:PageBreak ]But I can't[XENO:line ][XENO:n ]Nothing comes to mind.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 139,
       "style": 126,
-      "name": "I fail to think of a single word[XENO:n ]\nto write, let alone a verse.[XENO:wait wait=key ][System:PageBreak ]I just need some inspiration.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't think of a single word,[XENO:n ]let alone a verse.[XENO:wait wait=key ][System:PageBreak ]If only I could find[XENO:n ]something to inspire me[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 140,
       "style": 126,
-      "name": "Despite all that has happened,[XENO:n ]\nnature never ceases to amaze.[XENO:wait wait=key ][System:PageBreak ]But those who transformed into[XENO:n ]\nTelethia will sadly never see this.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even after all that's happened, nature[XENO:n ]remains unchanged in all its grandeur.[XENO:wait wait=key ][System:PageBreak ]But those who've become Telethia[XENO:n ]probably can't even appreciate that any more.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 141,
       "style": 126,
-      "name": "They have become little more[XENO:n ]\nthan beasts.[XENO:wait wait=key ][System:PageBreak ]Driven only by violent urges, they[XENO:n ]\nno longer have the ability to think.[XENO:wait wait=key ][System:PageBreak ]I cannot keep my mind on poetry[XENO:n ]\nwhen I think of their terrible fate.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Driven by violent urges,[XENO:n ]without a shred of intellect[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Is there really nothing left of their minds[XENO:n ]beyond the thoughts of wild beasts?[XENO:line ][XENO:wait wait=key ][System:PageBreak ]When I think of them,[XENO:n ]I can't even think about poetry[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 142,
       "style": 126,
-      "name": "It's rare to see Hom[XENO:n ]\nHom here-mo![XENO:wait wait=key ][System:PageBreak ]Welcome to the freezing land of Valak[XENO:n ]\nMountain-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's rare to see Hom Hom[XENO:n ]up here-mo![XENO:wait wait=key ][System:PageBreak ]Welcome to the freezing land[XENO:n ]of Valak Snow Mountain-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 143,
       "style": 126,
-      "name": "Apparently, lots of Hom Hom came[XENO:n ]\nhere years ago-mo![XENO:wait wait=key ][System:PageBreak ]But not one of them ever came back-mo.[XENO:wait wait=key ][System:PageBreak ]What happened to those Hom[XENO:n ]\nHom-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hear a lot of Hom Hom[XENO:n ]came here years ago-mo![XENO:wait wait=key ][System:PageBreak ]But apparently not one of them[XENO:n ]ever made it back-mo.[XENO:wait wait=key ][System:PageBreak ]What happened[XENO:n ]to those Hom Hom-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 144,
@@ -738,22 +738,22 @@
     {
       "$id": 146,
       "style": 126,
-      "name": "Brrr...[XENO:wait wait=key ][System:PageBreak ]So cold-mo...[XENO:wait wait=key ][System:PageBreak ]But it's my job.[XENO:n ]\nI'll endure it-mo![XENO:wait wait=key ][System:PageBreak ]Need anything? Buy it here-mo![XENO:wait wait=key ][System:PageBreak ]Great selection-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Brrr[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It's so cold-mo.[XENO:wait wait=key ][System:PageBreak ]But it's my job, so I'll put up with it-mo![XENO:wait wait=key ][System:PageBreak ]If there's anything you need,[XENO:n ]buy it here-mo![XENO:wait wait=key ][System:PageBreak ]I've got a great range of goods-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 147,
       "style": 126,
-      "name": "I was shocked when I first[XENO:n ]\ncame here-mo.[XENO:wait wait=key ][System:PageBreak ]It was so cold I[XENO:n ]\nnearly froze-mo.[XENO:wait wait=key ][System:PageBreak ]The temperature is nothing like Makna-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was shocked when I first came here-mo.[XENO:wait wait=key ][System:PageBreak ]It was so cold[XENO:n ]I nearly froze-mo.[XENO:wait wait=key ][System:PageBreak ]It's so much colder than Makna-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 148,
       "style": 126,
-      "name": "A Nopon surveyor[XENO:n ]\ntold me-mo.[XENO:wait wait=key ][System:PageBreak ]A huge jump from Agul Mountain Range[XENO:n ]\nleads to 3 Great Sages' Summit-mo.[XENO:wait wait=key ][System:PageBreak ]But there are very strong enemies there-mo.[XENO:wait wait=key ][System:PageBreak ]Be careful if you go-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I heard it from a Nopon survey team member-mo.[XENO:wait wait=key ][System:PageBreak ]Apparently, if you make a big jump from the Agul Mountain Range,[XENO:n ]you can get to the 3 Great Sages' Summit-mo.[XENO:wait wait=key ][System:PageBreak ]But I hear there are really strong enemies[XENO:n ]there-mo.[XENO:wait wait=key ][System:PageBreak ]Be careful if you go-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 149,
       "style": 126,
-      "name": "I saw lots of Dinobeasts earlier-mo.[XENO:wait wait=key ][System:PageBreak ]Are there really that many[XENO:n ]\nDinobeasts-mo?[XENO:wait wait=key ][System:PageBreak ]Something seems off too. It's a[XENO:n ]\nlittle scary-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I saw a whole lot of Dinobeasts[XENO:n ]just now-mo.[XENO:wait wait=key ][System:PageBreak ]Are there really that many[XENO:n ]Dinobeasts-mo?[XENO:wait wait=key ][System:PageBreak ]They're acting strange, too,[XENO:n ]so I'm a little scared-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 150,
@@ -763,97 +763,97 @@
     {
       "$id": 151,
       "style": 126,
-      "name": "Everyone's so tired.[XENO:wait wait=key ][System:PageBreak ]I'm still feeling all right so I'm[XENO:n ]\nkeeping watch over the entrance.[XENO:wait wait=key ][System:PageBreak ]Zain's got a lot on his plate at the[XENO:n ]\nmoment so it's the least I can do.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone's exhausted.[XENO:wait wait=key ][System:PageBreak ]I've still got some energy left,[XENO:n ]so I'd better keep watch at the entrance.[XENO:wait wait=key ][System:PageBreak ]Zain's looking out for everyone,[XENO:n ]so it's the least I can do[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 152,
       "style": 126,
-      "name": "How could things have[XENO:n ]\nturned out like this?[XENO:wait wait=key ][System:PageBreak ]Friends, acquaintances, parents, brothers[XENO:n ]\nand sisters... They've all become monsters.[XENO:wait wait=key ][System:PageBreak ]It's a nightmare.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How did it all[XENO:n ]come to this?[XENO:wait wait=key ][System:PageBreak ]Friends, people I knew, parents, brothers and sisters,[XENO:n ]they've all turned into monsters.[XENO:wait wait=key ][System:PageBreak ]It's a nightmare[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 153,
       "style": 126,
-      "name": "I wonder if the other survivors[XENO:n ]\nare safe.[XENO:wait wait=key ][System:PageBreak ]These're harsh times.[XENO:wait wait=key ][System:PageBreak ]I hope they don't end up pushing[XENO:n ]\nanyone over the edge...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I wonder if the other survivors are safe.[XENO:wait wait=key ][System:PageBreak ]With things as they are,[XENO:wait wait=key ][System:PageBreak ]I hope nobody gets any strange ideas[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 154,
       "style": 126,
-      "name": "It's times like these when we need[XENO:n ]\nhope more than ever before.[XENO:wait wait=key ][System:PageBreak ]That's why you've all gotta be[XENO:n ]\nthe best you can be![XENO:wait wait=key ][System:PageBreak ]You're everyone's hope![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In times like these, more than ever,[XENO:n ]we mustn't lose hope.[XENO:wait wait=key ][System:PageBreak ]So please,[XENO:n ]keep doing your best![XENO:wait wait=key ][System:PageBreak ]You're everyone's[XENO:n ]hope, after all![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 155,
       "style": 126,
-      "name": "Thanks for bringing Zain back[XENO:n ]\nin one piece![XENO:wait wait=key ][System:PageBreak ]He's the only mate I've got.[XENO:wait wait=key ][System:PageBreak ]Makes me feel a lot better about[XENO:n ]\nthings now he's back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks for bringing Zain back[XENO:n ]safe and sound![XENO:wait wait=key ][System:PageBreak ]He's the only partner I've got,[XENO:n ]you know.[XENO:wait wait=key ][System:PageBreak ]I'm so relieved[XENO:n ]he's back.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 156,
       "style": 126,
-      "name": "There are ruins left by the Giants[XENO:n ]\nat 3 Great Sages' Summit.[XENO:wait wait=key ][System:PageBreak ]But those beast people[XENO:n ]\nhave settled there, right?[XENO:wait wait=key ][System:PageBreak ]So it's hard[XENO:n ]\nto get near it.[XENO:wait wait=key ][System:PageBreak ]Well, I won't let him do anything[XENO:n ]\nreckless on his own again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There are Giant ruins at the 3 Great Sages' Summit,[XENO:n ]but those beast people have settled there, haven't they?[XENO:wait wait=key ][System:PageBreak ]That makes it hard to get near the place.[XENO:wait wait=key ][System:PageBreak ]Well, from now on,[XENO:n ]I won't let him do anything reckless alone.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 157,
       "style": 126,
-      "name": "Me and Zain are an adventure duo.[XENO:wait wait=key ][System:PageBreak ]I know things are bad at[XENO:n ]\nthe moment.[XENO:wait wait=key ][System:PageBreak ]But I'm just thinking about when[XENO:n ]\nwe can get back to adventuring.[XENO:wait wait=key ][System:PageBreak ]Hopes and dreams are more[XENO:n ]\nimportant now than ever.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Zain and I are adventuring partners.[XENO:wait wait=key ][System:PageBreak ]Even in a situation like this,[XENO:wait wait=key ][System:PageBreak ]I keep thinking about when[XENO:n ]we'll be able to go adventuring again.[XENO:wait wait=key ][System:PageBreak ]Now's when we really need to hold on to our dreams and hopes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 158,
       "style": 126,
-      "name": "I was always arguing with Zain[XENO:n ]\nwhen we were back in Achamoth.[XENO:wait wait=key ][System:PageBreak ]But even that was fun.[XENO:wait wait=key ][System:PageBreak ]All I want is for us to set out on[XENO:n ]\nanother adventure...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Back in Achamoth,[XENO:n ]Zain and I used to argue.[XENO:wait wait=key ][System:PageBreak ]But even that was fun.[XENO:wait wait=key ][System:PageBreak ]It'd be wonderful[XENO:n ]to go adventuring again[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 159,
       "style": 126,
-      "name": "You can't abandon hope until[XENO:n ]\nthe very end.[XENO:wait wait=key ][System:PageBreak ]I read that in a story I found in[XENO:n ]\nsome ruins somewhere.[XENO:wait wait=key ][System:PageBreak ]I've been thinking about it ever[XENO:n ]\nsince I came here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You must never give up hope, not even at the end.[XENO:wait wait=key ][System:PageBreak ]I remember reading something like that[XENO:n ]in a story in some ruins.[XENO:wait wait=key ][System:PageBreak ]Ever since I came here,[XENO:n ]I haven't been able to get that story out of my head.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 160,
       "style": 126,
-      "name": "In the story, all kinds of evil came[XENO:n ]\nflooding out of a box...[XENO:wait wait=key ][System:PageBreak ]Until finally, only one thing[XENO:n ]\nwas left, right at the bottom.[XENO:wait wait=key ][System:PageBreak ]It's what people cling to till[XENO:n ]\nthe very end...[XENO:wait wait=key ][System:PageBreak ]It can get people through even[XENO:n ]\nthe worst of times...[XENO:wait wait=key ][System:PageBreak ]That thing is hope.[XENO:wait wait=key ][System:PageBreak ]Those words I read in those ruins[XENO:n ]\nfit this situation perfectly.[XENO:wait wait=key ][System:PageBreak ]You can't move on if you give up.[XENO:wait wait=key ][System:PageBreak ]I ain't gonna abandon hope until[XENO:n ]\nthe very very end.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All the evil flew out of a box,[XENO:n ]leaving just one thing at the bottom.[XENO:wait wait=key ][System:PageBreak ]What people cling to in the end.[XENO:n ]What they never lose, right to the end.[XENO:wait wait=key ][System:PageBreak ]What gets them through even the worst hardships.[XENO:n ]That is hope.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]I once read that story in some ruins,[XENO:n ]and it fits our situation perfectly.[XENO:wait wait=key ][System:PageBreak ]If you give up, you'll never move forward.[XENO:wait wait=key ][System:PageBreak ]I won't give up hope,[XENO:n ]not until the very last moment.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 161,
       "style": 126,
-      "name": "[XENO:trust trust= p:4:a:229:4 ]I hear Ein is safe.[XENO:n ]\nWhat a relief.[XENO:wait wait=key ][System:PageBreak ]Things are hard right now.[XENO:wait wait=key ][System:PageBreak ]Still, I'm looking forward to the day[XENO:wait wait=key ][System:PageBreak ]we can go adventuring[XENO:n ]\ntogether again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust= p:4:a:229:4 ]From what I've heard,[XENO:n ]Ein is safe.[XENO:wait wait=key ][System:PageBreak ]I'm so glad.[XENO:wait wait=key ][System:PageBreak ]There are a lot of painful things happening right now, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm looking forward to the day[XENO:n ]we can go adventuring together.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 162,
       "style": 126,
-      "name": "I hope everyone in Achamoth[XENO:n ]\nmanaged to get out OK.[XENO:wait wait=key ][System:PageBreak ]But things were in a really bad[XENO:n ]\nway. I don't think they did.[XENO:wait wait=key ][System:PageBreak ]Still, I ain't losing hope until[XENO:n ]\nthe very last moment.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hope everyone from Achamoth[XENO:n ]managed to escape safely.[XENO:wait wait=key ][System:PageBreak ]In those circumstances,[XENO:n ]it might have been difficult[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But I won't give up hope,[XENO:n ]not until the last moment.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 163,
       "style": 126,
-      "name": "[XENO:trust trust= p:4:a:235:3 ]I'm sure Milia-san is counting[XENO:n ]\nthe stars to calm herself.[XENO:wait wait=key ][System:PageBreak ]It's frustrating not being able to see[XENO:n ]\nhow the people I know are doing.[XENO:wait wait=key ][System:PageBreak ]I hope we meet again someday.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust= p:4:a:235:3 ]Milia-san's probably counting the stars[XENO:n ]to calm herself down[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It's frustrating not being able[XENO:n ]to see for myself that the people I know are well.[XENO:wait wait=key ][System:PageBreak ]I'd love to see them again someday.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 164,
       "style": 126,
-      "name": "I wonder how many of the people[XENO:n ]\nI know actually survived...[XENO:wait wait=key ][System:PageBreak ]I doubt any of my pure-blooded[XENO:n ]\nfriends made it, did they?[XENO:wait wait=key ][System:PageBreak ]I just hope at least one of them[XENO:n ]\nmanaged to make it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I wonder how many of the people I know[XENO:n ]are still alive[XENO:line ][XENO:wait wait=key ][System:PageBreak ]None of my pure-blooded friends will be left,[XENO:n ]though, will they?[XENO:wait wait=key ][System:PageBreak ]Still, I hope as many people as possible[XENO:n ]have survived.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 165,
       "style": 126,
-      "name": "I wonder if that boy is OK.[XENO:wait wait=key ][System:PageBreak ]He wants to be an adventurer like[XENO:n ]\nus when he grows up.[XENO:wait wait=key ][System:PageBreak ]He must still be alive.[XENO:n ]\nI just know it...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I wonder if that child is safe.[XENO:wait wait=key ][System:PageBreak ]They said they wanted to be an adventurer[XENO:n ]like us when they grew up[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm sure they're alive.[XENO:n ]They have to be[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 166,
       "style": 126,
-      "name": "So you managed to make it to[XENO:n ]\nthe ruins all right.[XENO:wait wait=key ][System:PageBreak ]That's good news.[XENO:wait wait=key ][System:PageBreak ]You can go and take a proper look[XENO:n ]\nwhen everything calms down.[XENO:wait wait=key ][System:PageBreak ]I can't wait to see what type of[XENO:n ]\nruins they are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So you managed to reach the ruins[XENO:n ]safely.[XENO:wait wait=key ][System:PageBreak ]That's good to hear.[XENO:wait wait=key ][System:PageBreak ]Once there's peace in the world,[XENO:n ]I'll go and take a good look at them myself.[XENO:wait wait=key ][System:PageBreak ]I wonder what kind of ruins they are.[XENO:n ]I'm already looking forward to it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 167,
       "style": 126,
-      "name": "Although there's something on[XENO:n ]\nmy mind.[XENO:wait wait=key ][System:PageBreak ]The last of the Giants' ruins[XENO:n ]\nis here.[XENO:wait wait=key ][System:PageBreak ]That means we'll have to find new[XENO:n ]\nplaces to go adventuring.[XENO:wait wait=key ][System:PageBreak ]But only after peace is restored.[XENO:n ]\nI'll just think about it for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But come to think of it,[XENO:wait wait=key ][System:PageBreak ]these are the last of the Giant ruins.[XENO:wait wait=key ][System:PageBreak ]That means we'll have to find somewhere new[XENO:n ]to explore.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Well, that'll be after peace returns,[XENO:n ]so I've got time to think about it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 168,
       "style": 126,
-      "name": "[XENO:qst_start ]That idiot![XENO:n ]\nWhy'd he go off by himself?![XENO:wait wait=key ][System:PageBreak ]He knows how dangerous that[XENO:n ]\nplace is...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:qst_start ][XENO:line ]Damn it![XENO:n ]Why did he go there alone!?[XENO:wait wait=key ][System:PageBreak ]Zain knows how dangerous[XENO:n ]that place is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 169,
       "style": 126,
-      "name": "Great! I'm so glad you'll listen.[XENO:wait wait=key ][System:PageBreak ]You lot look like you're doing[XENO:n ]\nall right in this harsh place.[XENO:wait wait=key ][System:PageBreak ]You've gotta hear me out![XENO:wait wait=key ][System:PageBreak ]You've gotta save my partner![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Will you hear me out?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Wait, you made it all the way here[XENO:n ]without any trouble.[XENO:wait wait=key ][System:PageBreak ]Please, hear me out![XENO:wait wait=key ][System:PageBreak ]And save my partner![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 170,
@@ -863,17 +863,17 @@
     {
       "$id": 171,
       "style": 126,
-      "name": "There's an immense power lying[XENO:n ]\ndormant behind its door.[XENO:wait wait=key ][System:PageBreak ]I just know Zain went up there[XENO:n ]\nby himself.[XENO:wait wait=key ][System:PageBreak ]But there're lots of dangerous[XENO:n ]\nmonsters around that place.[XENO:wait wait=key ][System:PageBreak ]You'd have to be crazy to go by[XENO:n ]\nyourself! Please bring him back![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a great power lying dormant[XENO:n ]beyond the door to the ruins.[XENO:wait wait=key ][System:PageBreak ]Zain must have left without me[XENO:n ]to investigate the place.[XENO:wait wait=key ][System:PageBreak ]But there are a lot of dangerous enemies[XENO:n ]at the 3 Great Sages' Summit![XENO:wait wait=key ][System:PageBreak ]Going there alone is madness.[XENO:n ]Please, could you bring him back!?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 172,
       "style": 126,
-      "name": "What a reckless thing to do.[XENO:wait wait=key ][System:PageBreak ]I suppose he just could not hold[XENO:n ]\nback his sense of adventure.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That was reckless of him.[XENO:wait wait=key ][System:PageBreak ]I wonder if his thirst for adventure got the better of him.[XENO:n ]He's certainly dedicated.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 173,
       "style": 126,
-      "name": "Right. He forgets about everything[XENO:n ]\nelse when he smells an adventure.[XENO:wait wait=key ][System:PageBreak ]He'd do anything no matter how[XENO:n ]\nreckless.[XENO:wait wait=key ][System:PageBreak ]Sorry to have to ask but could[XENO:n ]\nyou bring him back for me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, once it comes to adventuring,[XENO:n ]he loses sight of everything else.[XENO:wait wait=key ][System:PageBreak ]He'll take any risk.[XENO:wait wait=key ][System:PageBreak ]Sorry to ask, but can you bring him back?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 174,
@@ -883,47 +883,47 @@
     {
       "$id": 175,
       "style": 126,
-      "name": "I really appreciate it![XENO:wait wait=key ][System:PageBreak ]I just didn't have what it takes[XENO:n ]\nto get him back myself.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're a lifesaver![XENO:wait wait=key ][System:PageBreak ]There was nothing[XENO:n ]I could do on my own.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 176,
       "style": 126,
-      "name": "Please just do whatever it takes to[XENO:n ]\nbring Zain back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Please, I'm counting on you to bring Zain back![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 177,
       "style": 126,
-      "name": "If I went to save him by myself,[XENO:n ]\nI'd end up in trouble as well.[XENO:wait wait=key ][System:PageBreak ]That's how dangerous this[XENO:n ]\nplace is.[XENO:wait wait=key ][System:PageBreak ]But I suppose there's nothing[XENO:n ]\nI can say to convince you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If I went to rescue him,[XENO:n ]I'd risk getting stranded myself[XENO:line ][XENO:wait wait=key ][System:PageBreak ]That's how dangerous this mountain is.[XENO:wait wait=key ][System:PageBreak ]Though there's no point[XENO:n ]in saying all that, is there[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 178,
       "style": 126,
-      "name": "Zain's probably already near[XENO:n ]\n3 Great Sages' Summit.[XENO:wait wait=key ][System:PageBreak ]But the monsters up there are[XENO:n ]\nsome really tough customers.[XENO:wait wait=key ][System:PageBreak ]He might be badly hurt.[XENO:wait wait=key ][System:PageBreak ]I hope he can handle himself.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Zain might already be somewhere near[XENO:n ]the 3 Great Sages' Summit.[XENO:wait wait=key ][System:PageBreak ]But the monsters around there[XENO:n ]are supposed to be really tough.[XENO:wait wait=key ][System:PageBreak ]He might be badly hurt[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Oh, I hope he's all right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 179,
       "style": 126,
-      "name": "[XENO:trust trust=p:4:c:260:3 ]Thanks so much![XENO:n ]\nZain just came back safely.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=p:4:c:260:3 ]Thank you so much, all of you![XENO:n ]Zain just got back safe and sound.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 180,
       "style": 126,
-      "name": "But we ain't giving up just yet.[XENO:n ]\nThose ruins must have a secret.[XENO:wait wait=key ][System:PageBreak ]By the way, here's a little[XENO:n ]\nsomething to say thanks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But you know, I don't want to give up now.[XENO:n ]Those ruins must have[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Anyway, here's something to thank you for your help.[XENO:n ]Please take it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 181,
       "style": 126,
-      "name": "I really owe you guys![XENO:n ]\nZain came back safe and sound.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you so much, all of you![XENO:n ]Zain just got back safe and sound.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 182,
       "style": 126,
-      "name": "Argh...[XENO:wait wait=key ][System:PageBreak ]Wh...Where am I?[XENO:wait wait=key ][System:PageBreak ]Oh... So I got outta there?[XENO:wait wait=key ][System:PageBreak ]I knew it'd be dangerous but those[XENO:n ]\nmonsters were something else...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Urgh[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Wh-where am I[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I see, I managed to get away safely.[XENO:wait wait=key ][System:PageBreak ]I knew it was dangerous,[XENO:n ]but I didn't expect monsters like those[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 183,
       "style": 126,
-      "name": "What are you doing here?[XENO:wait wait=key ][System:PageBreak ]Krall sent you?[XENO:wait wait=key ][System:PageBreak ]Sorry about all this.[XENO:wait wait=key ][System:PageBreak ]I think I'll be OK to go back.[XENO:wait wait=key ][System:PageBreak ]Thanks for the help.[XENO:n ]\nI thought I was a goner there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why are you here?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Krall sent you, did he?[XENO:wait wait=key ][System:PageBreak ]Sorry to have caused all this trouble.[XENO:wait wait=key ][System:PageBreak ]I can move well enough to get back, at least.[XENO:wait wait=key ][System:PageBreak ]You've saved me.[XENO:n ]Thank you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 184,
@@ -933,37 +933,37 @@
     {
       "$id": 185,
       "style": 126,
-      "name": "I didn't think so.[XENO:wait wait=key ][System:PageBreak ]Although I'm pretty sure you must[XENO:n ]\nhave heard of the Giants, right?[XENO:wait wait=key ][System:PageBreak ]I heard that an immense power left[XENO:n ]\nby the Giants lies within the ruins.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't blame you.[XENO:wait wait=key ][System:PageBreak ]You've heard of[XENO:n ]the Giants, haven't you?[XENO:wait wait=key ][System:PageBreak ]Apparently a great power they left behind[XENO:n ]lies in the ruins at the 3 Great Sages' Summit.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 186,
       "style": 126,
-      "name": "But the entrance is[XENO:n ]\nclosed by a sealed door.[XENO:wait wait=key ][System:PageBreak ]We were attacked by monsters while[XENO:n ]\ninvestigating it the other day.[XENO:wait wait=key ][System:PageBreak ]But we did[XENO:n ]\nfind a clue:[XENO:wait wait=key ][System:PageBreak ]The door is sealed by[XENO:n ]\nthe Giants' mysterious power.[XENO:wait wait=key ][System:PageBreak ]I believe we can open it by[XENO:n ]\ncollecting their three treasures.[XENO:wait wait=key ][System:PageBreak ]Heart of the Giants, Giants'[XENO:n ]\nWisdom and Giants' Courage.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But the entrance to the ruins[XENO:n ]is sealed by a door that won't open.[XENO:wait wait=key ][System:PageBreak ]I was attacked by monsters[XENO:n ]while I was investigating it the other day.[XENO:wait wait=key ][System:PageBreak ]But I did find a clue.[XENO:wait wait=key ][System:PageBreak ]I found out the door is sealed[XENO:n ]by the Giants' mysterious power.[XENO:wait wait=key ][System:PageBreak ]To break the seal, we need the Giants' three treasures.[XENO:n ]Namely[XENO:line ][XENO:wait wait=key ][System:PageBreak ]The Heart of the Giants, Giants' Wisdom[XENO:n ]and Giants' Courage. If we gather all three[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I think the door will open.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 187,
       "style": 126,
-      "name": "Neither me or Krall are[XENO:n ]\ninterested in treasure.[XENO:wait wait=key ][System:PageBreak ]We just wanna explore the ruins.[XENO:wait wait=key ][System:PageBreak ]How about it? Think you can find[XENO:n ]\nthe treasures and open the door?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Neither my partner nor I are interested in treasure.[XENO:wait wait=key ][System:PageBreak ]We just want to explore the ruins.[XENO:wait wait=key ][System:PageBreak ]So, could you gather the Giants' three treasures[XENO:n ]and open the door to the ruins for us?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 188,
       "style": 126,
-      "name": "I think we should be able to[XENO:n ]\nhandle that.[XENO:wait wait=key ][System:PageBreak ]I'm interested in those ruins too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In that case, leave it to us![XENO:wait wait=key ][System:PageBreak ]I'm interested in those ruins[XENO:n ]too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 189,
       "style": 126,
-      "name": "So you'll really do it?[XENO:wait wait=key ][System:PageBreak ]Looks like we've an aspiring[XENO:n ]\nadventurer here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You'll really do it?[XENO:wait wait=key ][System:PageBreak ]So you want to be an adventurer too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 190,
       "style": 126,
-      "name": "Not really.[XENO:wait wait=key ][System:PageBreak ]I'm more interested in things like[XENO:n ]\nthe mechanism sealing the door.[XENO:wait wait=key ][System:PageBreak ]Knowing things like that comes in[XENO:n ]\nuseful for making things.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's not quite it, actually.[XENO:wait wait=key ][System:PageBreak ]For example, what sort of mechanism[XENO:n ]keeps the door sealed,[XENO:wait wait=key ][System:PageBreak ]or how the seal can be released.[XENO:wait wait=key ][System:PageBreak ]Knowing how things like that work[XENO:n ]helps me when I'm making things.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 191,
       "style": 126,
-      "name": "I get it. It is important to[XENO:n ]\nunderstand mechanisms.[XENO:wait wait=key ][System:PageBreak ]You need to know about that stuff[XENO:n ]\nto avoid traps in ancient ruins.[XENO:wait wait=key ][System:PageBreak ]So, you up for the job?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see.[XENO:n ]It is important to know how things work.[XENO:wait wait=key ][System:PageBreak ]You have to understand the mechanism[XENO:n ]to disarm a trap in a ruin, too.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]So, you'll take the job, won't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 192,
@@ -973,7 +973,7 @@
     {
       "$id": 193,
       "style": 126,
-      "name": "Then you'll do it?[XENO:wait wait=key ][System:PageBreak ]There are Giants' ruins all[XENO:n ]\nover Giant God.[XENO:wait wait=key ][System:PageBreak ]You might be able to find the three[XENO:n ]\ntreasures if you check them out.[XENO:wait wait=key ][System:PageBreak ]Good luck.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see, you'll go, then.[XENO:wait wait=key ][System:PageBreak ]There are Giant ruins[XENO:n ]all over the world.[XENO:wait wait=key ][System:PageBreak ]If you visit them, you might[XENO:n ]find the three treasures.[XENO:wait wait=key ][System:PageBreak ]Good luck.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 194,
@@ -983,12 +983,12 @@
     {
       "$id": 195,
       "style": 126,
-      "name": "Sadly I haven't got any of the[XENO:n ]\nGiants' treasures.[XENO:wait wait=key ][System:PageBreak ]Someone might have them but I[XENO:n ]\nhaven't got a clue where they are.[XENO:wait wait=key ][System:PageBreak ]Sorry I can't be of more help.[XENO:wait wait=key ][System:PageBreak ]But I'm pretty sure someone like[XENO:n ]\nyou will be able to find them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Unfortunately, I don't have[XENO:n ]any of the Giants' treasures here.[XENO:wait wait=key ][System:PageBreak ]Not a single one.[XENO:wait wait=key ][System:PageBreak ]I don't know who has them[XENO:n ]or where they are, either.[XENO:wait wait=key ][System:PageBreak ]I'm really sorry.[XENO:wait wait=key ][System:PageBreak ]But I'm sure you'll be able[XENO:n ]to find them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 196,
       "style": 126,
-      "name": "Go to 3 Great Sages' Summit once[XENO:n ]\nyou've collected all the treasures.[XENO:wait wait=key ][System:PageBreak ]That should break the door's seal.[XENO:wait wait=key ][System:PageBreak ]Good luck.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Once you've collected all three treasures,[XENO:n ]go to the ruins at the 3 Great Sages' Summit.[XENO:wait wait=key ][System:PageBreak ]That should break the seal on the door.[XENO:wait wait=key ][System:PageBreak ]I'm counting on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 197,
@@ -998,7 +998,7 @@
     {
       "$id": 198,
       "style": 126,
-      "name": "Are you heading down this mountain-mo?[XENO:wait wait=key ][System:PageBreak ]Then I want you to make the route[XENO:n ]\nto the survey team ahead safer-mo.[XENO:wait wait=key ][System:PageBreak ]It would be a big help to both us and[XENO:n ]\nthe survey team-mo.[XENO:wait wait=key ][System:PageBreak ]First, defeat the Monta[XENO:n ]\nMoramoras-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you heading down the mountain-mo?[XENO:wait wait=key ][System:PageBreak ]If so, I'd like you to clear a safe route[XENO:n ]to the survey team further down-mo.[XENO:wait wait=key ][System:PageBreak ]It'd help us and the survey team[XENO:n ]a great deal-mo.[XENO:wait wait=key ][System:PageBreak ]First I'd like you to defeat[XENO:n ]Monta Moramoras-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 199,
@@ -1013,12 +1013,12 @@
     {
       "$id": 201,
       "style": 126,
-      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]Couldn't you do it[XENO:n ]\nwhile you're there-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]Couldn't you do it[XENO:n ]while you're on your way-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 202,
       "style": 126,
-      "name": "Here's the rest of my request-mo.[XENO:wait wait=key ][System:PageBreak ]I want you to defeat the Sparas[XENO:n ]\nPaguurs-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here's the next part of my request-mo.[XENO:wait wait=key ][System:PageBreak ]I'd like you to defeat Sparas Paguurs-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 203,
@@ -1028,17 +1028,17 @@
     {
       "$id": 204,
       "style": 126,
-      "name": "Thank you-mo.[XENO:wait wait=key ][System:PageBreak ]We'd roll downhill if we[XENO:n ]\nfought on slopes.[XENO:wait wait=key ][System:PageBreak ]So I'll leave it to you-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you-mo.[XENO:wait wait=key ][System:PageBreak ]When we fight on slopes,[XENO:n ]we go tumbling down-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'll leave it to you-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 205,
       "style": 126,
-      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]Couldn't you do it[XENO:n ]\nwhile you're there-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]Can't you do it[XENO:n ]while you're on your way-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 206,
       "style": 126,
-      "name": "Here's the rest of my request-mo.[XENO:wait wait=key ][System:PageBreak ]I want you to defeat the Bow Chilkins-mo.[XENO:wait wait=key ][System:PageBreak ]They fight dirty from far[XENO:n ]\naway-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here's the next part of my request-mo.[XENO:wait wait=key ][System:PageBreak ]I'd like you to defeat Bow Chilkin-mo.[XENO:wait wait=key ][System:PageBreak ]It's not fair how they attack from so far away-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 207,
@@ -1048,12 +1048,12 @@
     {
       "$id": 208,
       "style": 126,
-      "name": "I'm delighted-mo![XENO:wait wait=key ][System:PageBreak ]There are various routes[XENO:n ]\ndown Valak Mountain-mo.[XENO:wait wait=key ][System:PageBreak ]Try exploring them-mo.[XENO:wait wait=key ][System:PageBreak ]There are about four just[XENO:n ]\nto reach the survey team-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm delighted-mo![XENO:wait wait=key ][System:PageBreak ]There are several ways[XENO:n ]down Valak Snow Mountain[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It's worth exploring them-mo.[XENO:wait wait=key ][System:PageBreak ]There are about four ways[XENO:n ]just to get to the survey team-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 209,
       "style": 126,
-      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]I wish you'd done it[XENO:n ]\nwhile you were there-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]I wish you'd done it[XENO:n ]on your way-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 210,
@@ -1068,22 +1068,22 @@
     {
       "$id": 212,
       "style": 126,
-      "name": "Thank you-mo.[XENO:wait wait=key ][System:PageBreak ]After all the work, rest[XENO:n ]\nin the hot spring-mo.[XENO:wait wait=key ][System:PageBreak ]I recommend it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you-mo.[XENO:wait wait=key ][System:PageBreak ]Once you've finished all your work,[XENO:n ]have a soak in a hot spring and rest up-mo.[XENO:wait wait=key ][System:PageBreak ]I recommend it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 213,
       "style": 126,
-      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]I wish you'd taken the job[XENO:n ]\nwhile you were there-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's disappointing-mo.[XENO:wait wait=key ][System:PageBreak ]I wish you'd taken it on[XENO:n ]while you were on your way-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 214,
       "style": 126,
-      "name": "I have had complete writer's block[XENO:n ]\never since what happened.[XENO:wait wait=key ][System:PageBreak ]It must have something to do with[XENO:n ]\nthis environment.[XENO:wait wait=key ][System:PageBreak ]You would not happen to know of[XENO:n ]\nany inspiring places, would you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ever since things turned out this way,[XENO:n ]I haven't been able to write any poetry at all.[XENO:wait wait=key ][System:PageBreak ]Could it be because[XENO:n ]of these surroundings?[XENO:wait wait=key ][System:PageBreak ]Is there a town somewhere[XENO:n ]with more pleasant surroundings?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 215,
       "style": 126,
-      "name": "I have had complete writer's block[XENO:n ]\never since what happened.[XENO:wait wait=key ][System:PageBreak ]It must have something to do with[XENO:n ]\nthis environment.[XENO:wait wait=key ][System:PageBreak ]I heard rumours about Colony 6[XENO:n ]\nwhen I was back in Achamoth.[XENO:wait wait=key ][System:PageBreak ]I wonder at the strange new[XENO:n ]\nexperiences one could have there.[XENO:wait wait=key ][System:PageBreak ]Do you think you could possibly[XENO:n ]\ntake me there?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ever since things turned out this way,[XENO:n ]I haven't been able to write any poetry at all.[XENO:wait wait=key ][System:PageBreak ]Could it be because[XENO:n ]of these surroundings?[XENO:wait wait=key ][System:PageBreak ]Come to think of it, back in the imperial capital,[XENO:n ]I heard rumours about Colony 6.[XENO:wait wait=key ][System:PageBreak ]It sounds like it might suit me.[XENO:wait wait=key ][System:PageBreak ]Would you be kind enough[XENO:n ]to take me there?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 216,
@@ -1093,12 +1093,12 @@
     {
       "$id": 217,
       "style": 126,
-      "name": "Thank you.[XENO:wait wait=key ][System:PageBreak ]A change of scenery is just what I[XENO:n ]\nneed to get my ideas flowing back.[XENO:wait wait=key ][System:PageBreak ]I want to write poems about all[XENO:n ]\ntypes of peoples and places.[XENO:wait wait=key ][System:PageBreak ]I cannot wait to see what it is like.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, thank you very much.[XENO:wait wait=key ][System:PageBreak ]A change of surroundings[XENO:n ]should help me get over this slump.[XENO:wait wait=key ][System:PageBreak ]I'd love to write poems about[XENO:n ]all sorts of people and places.[XENO:wait wait=key ][System:PageBreak ]I'm looking forward to it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 218,
       "style": 126,
-      "name": "I see...[XENO:wait wait=key ][System:PageBreak ]I do not know what[XENO:n ]\nI will write about today...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:wait wait=key ][System:PageBreak ]What poem should I write today?[XENO:n ]Nothing comes to mind at all[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 219,
@@ -1108,7 +1108,7 @@
     {
       "$id": 220,
       "style": 126,
-      "name": "Even when it's cold, we're open all year[XENO:n ]\nround-mo! Come anytime-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Open all year, no matter how cold it gets-mo![XENO:n ]Come by any time-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 221,
@@ -1118,42 +1118,42 @@
     {
       "$id": 222,
       "style": 126,
-      "name": "Even if you don't need[XENO:n ]\nanything, come again-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come and see me again, even if you don't need anything-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 223,
       "style": 126,
-      "name": "The Monado used to be sealed[XENO:n ]\naway on this pedestal.[XENO:wait wait=key ][System:PageBreak ]Maybe none of this would have[XENO:n ]\nhappened if the seal was stronger.[XENO:wait wait=key ][System:PageBreak ]No, that just means the Mechon[XENO:n ]\nwould have destroyed us instead.[XENO:wait wait=key ][System:PageBreak ]Besides, all this has already been[XENO:n ]\ndecided from the beginning.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So the Monado was sealed[XENO:n ]away on this pedestal.[XENO:wait wait=key ][System:PageBreak ]Perhaps a stronger seal[XENO:n ]would have prevented all this.[XENO:wait wait=key ][System:PageBreak ]No, in that case,[XENO:n ]the Machine God Realm would have destroyed us.[XENO:wait wait=key ][System:PageBreak ]So it was decided from the start[XENO:n ]that things would turn out this way[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 224,
       "style": 126,
-      "name": "How could it be fate that all of[XENO:n ]\nthese terrible things happened?[XENO:wait wait=key ][System:PageBreak ]I don't want to believe that.[XENO:wait wait=key ][System:PageBreak ]If it's true, then what is the point[XENO:n ]\nof our existence?[XENO:wait wait=key ][System:PageBreak ]That's why I'm going to resist this[XENO:n ]\ncruel fate until the very end.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "To think this tragedy[XENO:n ]was our fate all along[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I don't want[XENO:n ]to believe that.[XENO:wait wait=key ][System:PageBreak ]If that's really true,[XENO:n ]then what are we living for?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]That's why I'll keep fighting[XENO:n ]this cruel fate until the day I die.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 225,
       "style": 126,
-      "name": "It must've been difficult to find us.[XENO:n ]\nThis adventurer brought us here.[XENO:wait wait=key ][System:PageBreak ]I didn't know about this place.[XENO:wait wait=key ][System:PageBreak ]I would've got lost out there alone.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It wasn't easy finding us, was it?[XENO:wait wait=key ][System:PageBreak ]That adventurer over there[XENO:n ]brought us here, too.[XENO:wait wait=key ][System:PageBreak ]We don't know the area.[XENO:wait wait=key ][System:PageBreak ]We didn't have much choice.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 226,
       "style": 126,
-      "name": "I heard that some survivors from[XENO:n ]\nAchamoth are in the Nopon village.[XENO:wait wait=key ][System:PageBreak ]I suppose it is OK to tell you.[XENO:wait wait=key ][System:PageBreak ]I think they're there getting ready[XENO:n ]\nto rebuild the capital.[XENO:wait wait=key ][System:PageBreak ]Go and visit them if you get time.[XENO:wait wait=key ][System:PageBreak ]I'm sure they'd be glad to see you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, that's right.[XENO:wait wait=key ][System:PageBreak ]I think I can tell you this.[XENO:wait wait=key ][System:PageBreak ]Did you know some of our people from Achamoth[XENO:n ]are in the Nopon village?[XENO:wait wait=key ][System:PageBreak ]Apparently, they're preparing[XENO:n ]to rebuild there.[XENO:wait wait=key ][System:PageBreak ]If you don't mind, go[XENO:n ]and pay them a visit too.[XENO:wait wait=key ][System:PageBreak ]I'm sure they'd be happy to see you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 227,
       "style": 126,
-      "name": "You came all the way here to[XENO:n ]\nlook for us?[XENO:wait wait=key ][System:PageBreak ]Thanks, but I'm afraid all I can do[XENO:n ]\nis tell you where the others are.[XENO:wait wait=key ][System:PageBreak ]I only know of survivors at Giant God's[XENO:n ]\nLeg and Eryth Sea.[XENO:wait wait=key ][System:PageBreak ]Hopefully that comes in useful.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You came all the way out here[XENO:n ]to look for us?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Thank you.[XENO:wait wait=key ][System:PageBreak ]But the only thing I can do for you[XENO:n ]is tell you where the others are.[XENO:wait wait=key ][System:PageBreak ]All I know is that some are on the Giant God's Leg[XENO:n ]and some are at Eryth Sea.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Was that any help at all?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 228,
       "style": 126,
-      "name": "One of the people at Eryth Sea[XENO:n ]\nwas researching some ruins.[XENO:wait wait=key ][System:PageBreak ]Incidentally, I thought I saw a[XENO:n ]\nfamiliar sight on my way here.[XENO:wait wait=key ][System:PageBreak ]Must have been my imagination.[XENO:wait wait=key ][System:PageBreak ]I've never been here before,[XENO:n ]\nafter all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come to think of it, one of the people at Eryth Sea[XENO:n ]was researching some ruins.[XENO:wait wait=key ][System:PageBreak ]Before coming here, I think I saw something[XENO:n ]that looked familiar[XENO:line ][XENO:wait wait=key ][System:PageBreak ]No, that must just be my imagination.[XENO:wait wait=key ][System:PageBreak ]I've never been here before, after all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 229,
       "style": 126,
-      "name": "Dunban's 'Obstinance' Skill[XENO:n ]\nLine has been unlocked."
+      "name": "Dunban's 【Stubbornness】 Skill Line[XENO:n ]has been unlocked."
     },
     {
       "$id": 230,

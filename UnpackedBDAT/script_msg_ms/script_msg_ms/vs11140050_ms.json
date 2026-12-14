@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Where are we?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What is this place[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "So this is what supplies the[XENO:n ]\nMachine God Soldiers with ether energy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm.[XENO:n ]\nSo this is where the Machine God Soldiers[XENO:n ]\nget their ether energy[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,57 +38,57 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "That looks fun-mo! Riki wants to ride it-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks fun-mo![XENO:n ]\nRiki wants to ride it-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Old man, we're not here to mess around.[XENO:n ]\nCome on, let's get moving.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Old man,[XENO:n ]\nwe're not here for fun[XENO:line ][XENO:n ]\nCome on, let's get moving.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Hold on![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Wait[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "If we can stop that piston, we might be[XENO:n ]\nable to shut down the blast furnace.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If we stop that piston, we might be[XENO:n ]\nable to shut down the blast furnace.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Nice idea.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "So we'd cut off ether to the Machine God Soldiers?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That would cut off the Machine God Soldiers' ether supply?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "We just have to do it-mo~![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We've got to do it-moo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Yeah, but how are we supposed to stop[XENO:n ]\nsomething that massive?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, but how do we stop[XENO:n ]\nsomething that big?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "If we can stop the turbines driving[XENO:n ]\nthe piston, it should work.[XENO:wait wait=key ]"
+      "name": "If we can just stop the turbine[XENO:n ]\nthat powers the piston[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "And the turbines should be nearby.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It should be around here somewhere.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Right. Let's search for them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right. First let's find the turbine.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

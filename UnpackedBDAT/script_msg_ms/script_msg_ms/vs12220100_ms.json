@@ -18,47 +18,47 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]In one sense we are, and in another we are not.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]You could say we are,[XENO:n ]\nand you could say we aren't.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "It is a fact that the weapons you call the Machine God Soldiers[XENO:n ]\nwere created by our civilisation.[XENO:wait wait=key ]"
+      "name": "It's true that our civilisation created the weapons[XENO:n ]\nyou call Machine God Soldiers.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]However, we were born from the Machine God.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]But our bodies were born from the Machine God itself.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "By your understanding, it would be correct[XENO:n ]\nto say that we are the same as Mechon.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "By your standards,[XENO:n ]\nwe're machines too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]A form of mechanical life born of[XENO:n ]\nthe Machine God... Is that correct?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]So you're a kind of mechanical life form[XENO:line ][XENO:n ]\nborn from the Machine God?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "From our perspective, you are forms[XENO:n ]\nof organic life born of the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And to us, you're organic life forms[XENO:n ]\nborn from the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Life born of the Machine God...[XENO:n ]\nSo there is life here, just like on Giant God?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Life born from the Giant God, and from the Machine God[XENO:line ][XENO:n ]\nI never imagined there were people like us in the Machine God Realm[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Explain to us why you invaded our world.[XENO:n ]\nWhat did we ever do to you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Why are you ravaging the Giant God Realm?[XENO:n ]\nWhat have we ever done to you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I understand your feelings, but please...[XENO:n ]\nThere is much yet to tell you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I understand how you feel, but do hear me out,[XENO:n ]\nmy good Homs.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,77 +68,77 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "But...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "These Machina... They're good people.[XENO:act act=EVT_EXT19 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "These people[XENO:line ][XENO:n ]\naren't bad people[XENO:line ][XENO:act act=EVT_EXT19 ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Fiorung?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "You do not look fully functional.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]You don't look well.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Ever since she was given this body,[XENO:n ]\nshe hasn't been feeling too good.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yes[XENO:line ] She's been feeling rather unwell[XENO:n ]\nsince she got this body.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "But we honestly don't know what to do.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But honestly, I have no idea how to help her[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Do you mean to tell me you are not Machina?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]This body? You don't mean![XENO:wait wait=key ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Why didn't you tell me sooner?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You should have told me sooner![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "I'm OK, really.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm all right, I[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Nonsense! I am a doctor.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Quiet![XENO:n ]\nI'm a doctor here.[XENO:wait wait=key ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Do not worry. I specialise in[XENO:n ]\npeople in your situation.[XENO:wait wait=key ]"
+      "name": "Don't worry. When it comes to your body,[XENO:n ]\nI'm a specialist.[XENO:wait wait=key ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Just as I thought. You were[XENO:n ]\ntransformed into a Face unit.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT3 ]So you have been modified to serve[XENO:n ]\nas a Face unit, after all[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "You are experiencing a functional[XENO:n ]\nbreakdown in multiple locations.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh dear[XENO:line ][XENO:n ]\nYou've got systems failing all over.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "I will take her to my laboratory.[XENO:n ]\nThe chief will answer your questions.[XENO:wait wait=key ]"
+      "name": "I'll look after her in my lab.[XENO:n ]\nThe village chief can tell you the rest.[XENO:wait wait=key ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "He is waiting for you in Junks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He's waiting for you inside Junks.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -148,27 +148,27 @@
     {
       "$id": 28,
       "style": 125,
-      "name": "We will speak later.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "See you later[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "Shulk, I'm...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "Fiorung...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "Don't worry. I'll keep an eye on her.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll go with her.[XENO:n ]\nDon't worry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "Thanks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

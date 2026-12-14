@@ -13,37 +13,37 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "It was the Monado.[XENO:n ]\nIt was...controlling me...[XENO:wait wait=key ]"
+      "name": "I can't believe I let[XENO:n ]\nthe Monado's power get the better of me[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Even so... It saved us...saved our future...[XENO:wait wait=key ]"
+      "name": "Even so[XENO:line ][XENO:n ]\nI protected our future[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Next...it will be up to you...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The rest is up to you[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Dunban-san...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dunban-san[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Well, I'd better get the supplies[XENO:n ]\ndelivered to the Defence Force.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Right, I've got to deliver the goods I picked up[XENO:n ]\nto the Defence Force.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "I'll drop round the HQ and see how they're getting on.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll just drop by headquarters.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]OK then.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Oh, right.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
@@ -53,12 +53,12 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk. You're spending too much time in the lab.[XENO:n ]\nEither that or rummaging for junk in the scrap yard.[XENO:n ]\nIt ain't healthy for a kid your age.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Shulk, you're either holed up in the lab[XENO:n ]\nor rummaging for junk in the scrap heap.[XENO:n ]\nThat's about all you do all day, isn't it?[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "That's why you're always looking so pasty.[XENO:n ]\nYou should get out, get some fresh air once in a while.[XENO:wait wait=key ][XENO:del del=this ][XENO:act act=EVT_EXT3 ]"
+      "name": "No wonder you look so gloomy.[XENO:n ]\nGet a change of scenery and some fresh air for once.[XENO:wait wait=key ][XENO:del del=this ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 11,

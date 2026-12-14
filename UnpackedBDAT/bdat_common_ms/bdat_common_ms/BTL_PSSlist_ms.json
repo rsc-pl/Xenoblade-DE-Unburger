@@ -63,17 +63,17 @@
     {
       "$id": 11,
       "style": 12,
-      "name": "Light Equip. Boost"
+      "name": "Light Armour Boost"
     },
     {
       "$id": 12,
       "style": 12,
-      "name": "Medium Equip. Boost"
+      "name": "Medium Armour Boost"
     },
     {
       "$id": 13,
       "style": 12,
-      "name": "Heavy Equip. Boost"
+      "name": "Heavy Armour Boost"
     },
     {
       "$id": 14,
@@ -188,7 +188,7 @@
     {
       "$id": 36,
       "style": 12,
-      "name": "Heavy Equip. Boost"
+      "name": "Heavy Armour Boost"
     },
     {
       "$id": 37,
@@ -423,7 +423,7 @@
     {
       "$id": 83,
       "style": 12,
-      "name": "Effective on Telethia"
+      "name": "Bonus vs. Telethia"
     },
     {
       "$id": 84,
@@ -453,12 +453,12 @@
     {
       "$id": 89,
       "style": 12,
-      "name": "Definite Critical Hits"
+      "name": "Guaranteed Criticals"
     },
     {
       "$id": 90,
       "style": 12,
-      "name": "Definite Critical Hits"
+      "name": "Guaranteed Criticals"
     },
     {
       "$id": 91,
@@ -508,7 +508,7 @@
     {
       "$id": 100,
       "style": 12,
-      "name": "Aggro Down"
+      "name": "Hate Down"
     },
     {
       "$id": 101,
@@ -558,22 +558,22 @@
     {
       "$id": 110,
       "style": 12,
-      "name": "Aggro Down"
+      "name": "Hate Down"
     },
     {
       "$id": 111,
       "style": 12,
-      "name": "Aggro Bonus"
+      "name": "Hate Bonus"
     },
     {
       "$id": 112,
       "style": 12,
-      "name": "Aggro Bonus"
+      "name": "Hate Bonus"
     },
     {
       "$id": 113,
       "style": 12,
-      "name": "Aggro Down"
+      "name": "Hate Down"
     },
     {
       "$id": 114,
@@ -593,7 +593,7 @@
     {
       "$id": 117,
       "style": 12,
-      "name": "Increased Aura Time"
+      "name": "Aura Time Up"
     },
     {
       "$id": 118,
@@ -648,7 +648,7 @@
     {
       "$id": 128,
       "style": 12,
-      "name": "Blaze Duration Up"
+      "name": "Burning Heat Duration Up"
     },
     {
       "$id": 129,
@@ -668,12 +668,12 @@
     {
       "$id": 132,
       "style": 12,
-      "name": "Medium Equip. Allowed"
+      "name": "Medium Armour Enabled"
     },
     {
       "$id": 133,
       "style": 12,
-      "name": "Heavy Equip. Allowed"
+      "name": "Heavy Armour Enabled"
     },
     {
       "$id": 134,

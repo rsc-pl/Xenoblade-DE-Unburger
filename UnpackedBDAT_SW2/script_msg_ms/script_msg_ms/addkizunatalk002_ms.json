@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "It's almost time, Father, Brother.[XENO:n ]\nWe'll reclaim the homeland of the High[XENO:n ]\nEntia with our own hands. We will![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not much longer[XENO:line ]Father... Aniue[XENO:line ][XENO:n ]\nWe'll reclaim our High Entia homeland[XENO:line ][XENO:n ]\nwith our own hands[XENO:line ]—I swear it[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,12 +23,12 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "Do not worry, Shulk. I'm just a little heightened.[XENO:n ]\n'Trembling with excitement', as Dunban might say.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't worry, Shulk.[XENO:n ]\nI'm simply a little excited.[XENO:n ]\nDunban would call it the thrill before battle.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Hahaha, that's good to hear.[XENO:n ]\nI suppose it's no great wonder though.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Haha. That's reassuring.[XENO:n ]\nThat's the Melia I know.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -43,12 +43,12 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Well... I've been remembering our time[XENO:n ]\non the Giant God's Shoulder.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was[XENO:line ]\nthinking back on everything that's happened since we came to the Giant God's Shoulder.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "It hasn't been easy, but we found the refugees here,[XENO:n ]\ngot to know Tet and so on... I'm glad we came.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A lot's happened, but we found the evacuees,[XENO:n ]\nand we met Tet and the others. I'm glad we came.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,32 +58,32 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "If we can retake the capital, and then...get ourselves[XENO:n ]\nback to Colony 9, that'll be us sorted.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Now we just need to take back the capital[XENO:n ]\nand go home to Colony 9 with everyone. Then everything's settled![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "...Sorted, huh...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] Settled, you say.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "That's right! We're just about there now.[XENO:n ]\nWe've got this, you know?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah![XENO:n ]\nOne last push. We can do it, Melia![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Mm... I'm sure.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ] You're right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "...What's wrong?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Say, Shulk... Tell me, what are your[XENO:n ]\nthoughts on the rift?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk... What[XENO:line ]do you make of that crack?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -93,27 +93,27 @@
     {
       "$id": 17,
       "style": 125,
-      "name": "Considering everything we've seen so far,[XENO:n ]\nwe don't really know...all that much about it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Even looking back on all that's happened,[XENO:n ]\nthere's so much we still don't know about it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "I've never seen anything like it... The Fog King,[XENO:n ]\nI mean... It's alien to the Giant God and Machine God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And the Fog King, too... I've never[XENO:line ]seen anything like that in the Giant God Realm—[XENO:n ]\nno, not even in the Machine God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Indeed, the rift is a complete and utter enigma to us.[XENO:n ]\nAll we know for certain is that its existence poses danger.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Exactly. That crack is utterly unknown to us[XENO:line ][XENO:n ]\nAll we know for certain is that it's dangerous.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "A wholly new threat...for a wholly new world.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Perhaps a new world[XENO:line ]brings new threats with it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "...Sounds ominous.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] I see what you mean.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
@@ -123,7 +123,7 @@
     {
       "$id": 23,
       "style": 125,
-      "name": "To be fair, there's a lot about this world that's different...[XENO:n ]\nFrankly, it's anyone's guess, right now...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We don't know everything about this world,[XENO:n ]\nso honestly, it's hard to say[XENO:line ]for sure.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -133,12 +133,12 @@
     {
       "$id": 25,
       "style": 125,
-      "name": "Does it bother you? The rift, I mean.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you still thinking about that crack?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "...I have an ill premonition.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] I've got an uneasy feeling about it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -148,32 +148,32 @@
     {
       "$id": 28,
       "style": 125,
-      "name": "Disaster... Complete ruin, inescapably[XENO:n ]\nlooming over our future.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] As though it[XENO:n ]\nwill bring an unavoidable disaster upon our future[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "I know not why...but that is the vague dread[XENO:n ]\nthat I feel...when I consider the rift.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't know[XENO:line ]why... but that's[XENO:n ]\nthe vague, almost prophetic feeling I get from it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "Hey now...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "...I'm sorry. I know we have a big task ahead.[XENO:n ]\nI'll try to keep my chin up.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] Forgive me. With so[XENO:n ]\nmuch at stake, I shouldn't have brought this up.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "...It's OK. Your misgivings may just be a weird hunch,[XENO:n ]\nor for all we know they might come true tomorrow.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] Melia, what you're feeling may be unfounded, or[XENO:n ]\nit could really happen in the near future.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "But... There's plenty more we don't know.[XENO:n ]\nThe future... No one knows it for certain.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But we don't know anything beyond that.[XENO:n ]\nThe future—[XENO:line ] no one knows what it holds.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
@@ -183,12 +183,12 @@
     {
       "$id": 35,
       "style": 125,
-      "name": "Still, that doesn't mean we're entirely helpless.[XENO:n ]\nOur actions - they're what shapes the future.[XENO:n ]\nWe've proven that, countless times already.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But that doesn't mean we're helpless.[XENO:n ]\nWe can change the future with our own hands.[XENO:n ]\nWe proved that in our last battle.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "So I think, we'll get through this. If we stand together,[XENO:n ]\nno power in the world can stand against us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Whatever happens from here on,[XENO:n ]\nI'm sure we'll overcome it together.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
@@ -198,52 +198,52 @@
     {
       "$id": 38,
       "style": 125,
-      "name": "Hah. I swear, you never change.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh. You really are something else[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "Oh, sorry... I guess I might've gone a bit overboard.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "S-sorry! Was I being too optimistic?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "No, I don't think that's possible.[XENO:n ]\nI think your words have hit the mark exactly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not at all.[XENO:n ]\nWhat you said was exactly right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "The future is ours, and it is decided here.[XENO:n ]\nAll we can do, is give our all to build a better one.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We seized our future, and here we are.[XENO:n ]\nWe should be able to keep building a better one.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "...Indeed, whatever awaits ahead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ] No matter what happens.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "I seem to be in your debt again. You keep doing[XENO:n ]\nthis, always helping me when I'm down.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I owe you again.[XENO:n ]\nYou always seem to be the one helping me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "Haha, I didn't really do anything though.[XENO:n ]\nI'm just happy I could lift you up.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Haha, it's not like I did much.[XENO:n ]\nBut I'm glad I could help.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "My thanks. All right then, we have crucial work to do.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All the more reason to do what we came here to do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "Defeat the Fog King, and restore Achamoth... Right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Defeat the Fog King and retake the capital[XENO:line ] right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "Hah... Exactly right. Shall we?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh.[XENO:line ]Exactly, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

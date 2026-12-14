@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 126,
-      "name": "Mo-mo-mo... Captain, open the treasure[XENO:n ]\nchest already-mo. If you don't hurry,[XENO:n ]\nanother one might show up-mo![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Mo-mo-mo, Captain![XENO:n ]Hurry up and open the treasure chest-mo![XENO:n ]If we don't hurry, that thing might come back-mo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 126,
-      "name": "It's completely dried[XENO:n ]\nout-mo?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Has it dried up completely-mo?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -68,17 +68,17 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "And once they're this dried out, even giving[XENO:n ]\nthem water won't restore them-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "And once it's dried out this badly,[XENO:n ]even watering it won't bring it back-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "What...? No... This impossible...[XENO:n ]\nGolden Shrooms of Wanawana's dreams...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "No[XENO:line ][XENO:n ]The Golden Shroom I'd dreamed of finding[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "Captain, what did you want[XENO:n ]\nto do with the Golden Shroom-mo?[XENO:n ]\nYou look terribly upset-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Captain, what were you planning[XENO:n ]to do with the Golden Shroom-mo?[XENO:n ]You're taking this really hard-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -108,12 +108,12 @@
     {
       "$id": 20,
       "style": 126,
-      "name": "Well, here is thing...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "The truth is[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "The Ruins Research Headquarters is facing a[XENO:n ]\ncrisis that threatens its very survival-mo...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "The Ruins Research HQ[XENO:n ]is in danger of closing down-moo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
@@ -128,7 +128,7 @@
     {
       "$id": 24,
       "style": 126,
-      "name": "Wanawana even came up with a motto[XENO:n ]\nto raise the Noponjaa's spirits,[XENO:n ]\nif only a little-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I even came up with a motto[XENO:n ]\nto raise the Noponjaa's spirits,[XENO:n ]\nif only a little-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -138,7 +138,7 @@
     {
       "$id": 26,
       "style": 126,
-      "name": "And then Wanawana found that memo-mo.[XENO:n ]\nIt gave him hope that he could save the[XENO:n ]\nRuins Research Headquarters-mo...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "And then I found that memo-mo.[XENO:n ]\nIt gave me hope that I could save the[XENO:n ]\nRuins Research Headquarters-mo...[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -158,7 +158,7 @@
     {
       "$id": 30,
       "style": 126,
-      "name": "...Unini... *sniffle*[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Unini...[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
@@ -193,7 +193,7 @@
     {
       "$id": 37,
       "style": 126,
-      "name": "Underneath dusty layer of[XENO:n ]\ndry Golden Shrooms...[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Underneath the dried-up Golden Shroom[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
@@ -213,7 +213,7 @@
     {
       "$id": 41,
       "style": 126,
-      "name": "[XENO:type type=anger ]If SELL all this, will definitely make BANK![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]We could sell this stuff for a fortune-moooo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 42,

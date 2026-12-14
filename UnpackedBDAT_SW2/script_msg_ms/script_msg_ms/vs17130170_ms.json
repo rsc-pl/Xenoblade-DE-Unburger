@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Where are we? What is this place?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What is[XENO:line ] this room[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "It looks like a cathedral.[XENO:n ]\nThere's an altar over there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It appears to be a cathedral[XENO:line ][XENO:n ]\nThere's an altar at the far end.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "We better take a look.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm. Let's take a look, just in case.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,17 +38,17 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "This indentation... It looks like[XENO:n ]\nsomething should fit inside it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's this recess? Looks like[XENO:n ]\nsomething fits in here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]It's true-mo! Something must be here-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]You're right-mo! There must be something here-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]It's probably a way up to the top.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Maybe we'll find a way to get to the summit?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,7 +58,7 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]There's no use thinking about it.[XENO:n ]\nLet's search for whatever fits into the gap.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ][XENO:line ]We won't get anywhere by just thinking about it.[XENO:n ]\nLet's look around[XENO:n ]\nfor something that fits.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

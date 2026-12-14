@@ -128,12 +128,12 @@
     {
       "$id": 24,
       "style": 51,
-      "name": "\\[Active\\] $2 chance on auto-attack to[XENO:n ]\nlower enemy strength by $1."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\nlower the target's strength by $1."
     },
     {
       "$id": 25,
       "style": 9,
-      "name": "Blaze Boost"
+      "name": "Burning Heat Boost"
     },
     {
       "$id": 26,
@@ -143,12 +143,12 @@
     {
       "$id": 27,
       "style": 51,
-      "name": "\\[Passive\\] Increases Blaze damage[XENO:n ]\ndealt by $1."
+      "name": "\\[Passive\\] Increases Burning Heat damage[XENO:n ]\ndealt by $1."
     },
     {
       "$id": 28,
       "style": 9,
-      "name": "Blaze Attack"
+      "name": "Burning Heat Attack"
     },
     {
       "$id": 29,
@@ -158,7 +158,7 @@
     {
       "$id": 30,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of auto-attack[XENO:n ]\ndealing $1 extra Blaze damage."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\ndeal $1 extra Burning Heat damage."
     },
     {
       "$id": 31,
@@ -173,7 +173,7 @@
     {
       "$id": 33,
       "style": 51,
-      "name": "\\[Passive\\][XENO:n ]\n$1 damage back to the attacker."
+      "name": "\\[Passive\\][XENO:n ]\nDeals $1 damage back when hit."
     },
     {
       "$id": 34,
@@ -188,7 +188,7 @@
     {
       "$id": 36,
       "style": 51,
-      "name": "\\[Passive\\] Increases amount of HP[XENO:n ]\nrecovered when revived by $1."
+      "name": "\\[Passive\\] Increases HP recovered[XENO:n ]\nupon revival by $1."
     },
     {
       "$id": 37,
@@ -208,7 +208,7 @@
     {
       "$id": 40,
       "style": 9,
-      "name": "Aggro Up"
+      "name": "Hate Up"
     },
     {
       "$id": 41,
@@ -218,7 +218,7 @@
     {
       "$id": 42,
       "style": 51,
-      "name": "\\[Passive\\] Raises aggro from dealing[XENO:n ]\ndamage or healing allies by $1."
+      "name": "\\[Passive\\] Raises Hate from dealing[XENO:n ]\ndamage or healing allies by $1."
     },
     {
       "$id": 43,
@@ -338,7 +338,7 @@
     {
       "$id": 66,
       "style": 51,
-      "name": "\\[Passive\\] Increases HP restored[XENO:n ]\nwhen being healed by $1."
+      "name": "\\[Passive\\][XENO:n ]\nIncreases the amount of HP you receive from healing by $1."
     },
     {
       "$id": 67,
@@ -353,7 +353,7 @@
     {
       "$id": 69,
       "style": 51,
-      "name": "\\[Active\\] $1 HP recovered every[XENO:n ]\n2 seconds while an Aura is active."
+      "name": "\\[Active\\] Restores $1 HP every 2 seconds[XENO:n ]\nwhile an Aura is active."
     },
     {
       "$id": 70,
@@ -368,7 +368,7 @@
     {
       "$id": 72,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of recovering[XENO:n ]\n$1 HP when attacked."
+      "name": "\\[Active\\] When hit, has a $2 chance[XENO:n ]\nto recover $1 HP."
     },
     {
       "$id": 73,
@@ -398,12 +398,12 @@
     {
       "$id": 78,
       "style": 51,
-      "name": "\\[Active\\] $2 probability that an[XENO:n ]\nauto-attack will recover $1 HP."
+      "name": "\\[Active\\] $2 chance per auto-attack[XENO:n ]\nto recover $1 HP."
     },
     {
       "$id": 79,
       "style": 9,
-      "name": "Incap. Resist"
+      "name": "KO Resist"
     },
     {
       "$id": 80,
@@ -413,7 +413,7 @@
     {
       "$id": 81,
       "style": 51,
-      "name": "\\[Active\\] $1 probability of surviving[XENO:n ]\nwith 1 HP when Incapacitated."
+      "name": "\\[Active\\] $1 chance to survive with 1 HP[XENO:n ]\nwhen you would be incapacitated."
     },
     {
       "$id": 82,
@@ -563,7 +563,7 @@
     {
       "$id": 111,
       "style": 51,
-      "name": "\\[Passive\\] Extends the time an enemy[XENO:n ]\nwill suffer Daze by $1."
+      "name": "\\[Passive\\][XENO:n ]\nEnemies stay Dazed $1 longer."
     },
     {
       "$id": 112,
@@ -578,7 +578,7 @@
     {
       "$id": 114,
       "style": 51,
-      "name": "\\[Active\\] $2 chance on auto-attack to[XENO:n ]\nlower physical resistance by $1."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\nlower a foe's physical resistance by $1."
     },
     {
       "$id": 115,
@@ -593,7 +593,7 @@
     {
       "$id": 117,
       "style": 51,
-      "name": "\\[Active\\] Auto-attack has $2 chance[XENO:n ]\nof inflicting Paralysis."
+      "name": "\\[Active\\] $2 chance per auto-attack[XENO:n ]\nto inflict Paralysis on the target."
     },
     {
       "$id": 118,
@@ -608,7 +608,7 @@
     {
       "$id": 120,
       "style": 51,
-      "name": "\\[Active\\] Auto-attack deals additional[XENO:n ]\n$1 Electric damage."
+      "name": "\\[Active\\] Auto-attacks deal[XENO:n ]\n$1 extra Electric damage."
     },
     {
       "$id": 121,
@@ -638,7 +638,7 @@
     {
       "$id": 126,
       "style": 51,
-      "name": "\\[Passive\\] Increases back attack[XENO:n ]\ndamage dealt by $1."
+      "name": "\\[Passive\\] Attacks from behind deal[XENO:n ]\n$1 more damage."
     },
     {
       "$id": 127,
@@ -653,7 +653,7 @@
     {
       "$id": 129,
       "style": 51,
-      "name": "\\[Passive\\] Boosts damage of first attack[XENO:n ]\nafter battle starts by $1."
+      "name": "\\[Passive\\] Your first attack in battle[XENO:n ]\ndeals $1 more damage."
     },
     {
       "$id": 130,
@@ -683,7 +683,7 @@
     {
       "$id": 135,
       "style": 51,
-      "name": "\\[Passive\\][XENO:n ]\nReduces own cast time by $1."
+      "name": "\\[Passive\\] Reduces your cast time[XENO:n ]\nby $1."
     },
     {
       "$id": 136,
@@ -698,7 +698,7 @@
     {
       "$id": 138,
       "style": 51,
-      "name": "\\[Passive\\] Narrows tension range by $1,[XENO:n ]\nmaking it easier to rise and fall."
+      "name": "\\[Passive\\] Narrows tension range by $1,[XENO:n ]\nso tension rises and falls more easily."
     },
     {
       "$id": 139,
@@ -748,7 +748,7 @@
     {
       "$id": 148,
       "style": 9,
-      "name": "Blaze Defence"
+      "name": "Burning Heat Defence"
     },
     {
       "$id": 149,
@@ -758,7 +758,7 @@
     {
       "$id": 150,
       "style": 51,
-      "name": "\\[Passive\\] Reduces Blaze damage[XENO:n ]\ntaken by $1."
+      "name": "\\[Passive\\] Reduces Burning Heat damage[XENO:n ]\ntaken by $1."
     },
     {
       "$id": 151,
@@ -818,7 +818,7 @@
     {
       "$id": 162,
       "style": 51,
-      "name": "\\[Active\\] Activated at start of a battle.[XENO:n ]\nReduces ether damage by $1."
+      "name": "\\[Active\\] Activates when battle starts,[XENO:n ]\nreducing ether damage by $1."
     },
     {
       "$id": 163,
@@ -833,7 +833,7 @@
     {
       "$id": 165,
       "style": 51,
-      "name": "\\[Active\\] $2 probability of[XENO:n ]\nauto-attack inflicting Slow."
+      "name": "\\[Active\\] $2 chance per auto-attack[XENO:n ]\nto inflict Slow on the target."
     },
     {
       "$id": 166,
@@ -848,7 +848,7 @@
     {
       "$id": 168,
       "style": 51,
-      "name": "\\[Active\\] $2 probability of[XENO:n ]\nauto-attack inflicting Bind."
+      "name": "\\[Active\\] $2 chance per auto-attack[XENO:n ]\nto inflict Bind on the target."
     },
     {
       "$id": 169,
@@ -863,7 +863,7 @@
     {
       "$id": 171,
       "style": 51,
-      "name": "\\[Active\\] $2 chance on auto-attack to[XENO:n ]\nlower ether resistance by $1."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\nlower a foe's ether resistance by $1."
     },
     {
       "$id": 172,
@@ -893,12 +893,12 @@
     {
       "$id": 177,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of auto-attack[XENO:n ]\ninflicting $1 extra Chill damage."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\ndeal $1 extra Chill damage."
     },
     {
       "$id": 178,
       "style": 9,
-      "name": "Auto-Atk Aggro -"
+      "name": "Auto-Atk Hate -"
     },
     {
       "$id": 179,
@@ -908,12 +908,12 @@
     {
       "$id": 180,
       "style": 51,
-      "name": "\\[Passive\\] Aggro accumulated from[XENO:n ]\nauto-attack is reduced by $1."
+      "name": "\\[Passive\\] Reduces Hate generated[XENO:n ]\nby auto-attacks by $1."
     },
     {
       "$id": 181,
       "style": 9,
-      "name": "Art Aggro Down"
+      "name": "Art Hate Down"
     },
     {
       "$id": 182,
@@ -923,7 +923,7 @@
     {
       "$id": 183,
       "style": 51,
-      "name": "\\[Passive\\] Aggro accumulated from[XENO:n ]\nusing Arts is reduced by $1."
+      "name": "\\[Passive\\] Reduces Hate generated[XENO:n ]\nby using Arts by $1."
     },
     {
       "$id": 184,
@@ -953,7 +953,7 @@
     {
       "$id": 189,
       "style": 51,
-      "name": "\\[Passive\\][XENO:n ]\nReduces ether rifle heat gain by $1."
+      "name": "\\[Passive\\][XENO:n ]\nReduces ether rifle heat buildup by $1."
     },
     {
       "$id": 190,
@@ -1073,7 +1073,7 @@
     {
       "$id": 213,
       "style": 51,
-      "name": "\\[Passive\\] Extends the duration that[XENO:n ]\nan enemy will suffer Topple by $1."
+      "name": "\\[Passive\\][XENO:n ]\nEnemies stay toppled $1 longer."
     },
     {
       "$id": 214,
@@ -1088,7 +1088,7 @@
     {
       "$id": 216,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of auto-attack[XENO:n ]\ninflicting $1 extra Bleed damage."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\ndeal $1 extra Bleed damage."
     },
     {
       "$id": 217,
@@ -1118,7 +1118,7 @@
     {
       "$id": 222,
       "style": 51,
-      "name": "\\[Passive\\] Increases damage dealt to[XENO:n ]\nenemies suffering Topple by $1."
+      "name": "\\[Passive\\] Increases damage dealt to[XENO:n ]\ntoppled enemies by $1."
     },
     {
       "$id": 223,
@@ -1133,7 +1133,7 @@
     {
       "$id": 225,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of auto-attack[XENO:n ]\nreducing enemy agility by $1."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\nlower the target's agility by $1."
     },
     {
       "$id": 226,
@@ -1148,7 +1148,7 @@
     {
       "$id": 228,
       "style": 51,
-      "name": "\\[Active\\] $2 probability of[XENO:n ]\nauto-attack inflicting Break."
+      "name": "\\[Active\\] $2 chance per auto-attack[XENO:n ]\nto inflict Break on the target."
     },
     {
       "$id": 229,
@@ -1313,7 +1313,7 @@
     {
       "$id": 261,
       "style": 51,
-      "name": "\\[Active\\] Activated at start of a battle.[XENO:n ]\nReduces physical damage by $1."
+      "name": "\\[Active\\] Activates when battle starts,[XENO:n ]\nreducing physical damage by $1."
     },
     {
       "$id": 262,
@@ -1373,7 +1373,7 @@
     {
       "$id": 273,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of auto-attack[XENO:n ]\nreducing enemy ether by $1."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\nlower the target's ether by $1."
     },
     {
       "$id": 274,
@@ -1403,12 +1403,12 @@
     {
       "$id": 279,
       "style": 51,
-      "name": "\\[Active\\] $2 chance of auto-attack[XENO:n ]\ndealing $1 extra Poison damage."
+      "name": "\\[Active\\] $2 chance per auto-attack to[XENO:n ]\ndeal $1 extra Poison damage."
     },
     {
       "$id": 280,
       "style": 9,
-      "name": "Aggro Down"
+      "name": "Hate Down"
     },
     {
       "$id": 281,
@@ -1418,7 +1418,7 @@
     {
       "$id": 282,
       "style": 51,
-      "name": "\\[Passive\\] Lowers aggro from dealing[XENO:n ]\ndamage or healing allies by $1."
+      "name": "\\[Passive\\] Lowers Hate from dealing[XENO:n ]\ndamage or healing allies by $1."
     },
     {
       "$id": 283,
@@ -1453,7 +1453,7 @@
     {
       "$id": 289,
       "style": 9,
-      "name": "Incap. Resist"
+      "name": "KO Resist"
     },
     {
       "$id": 290,
@@ -1463,7 +1463,7 @@
     {
       "$id": 291,
       "style": 51,
-      "name": "\\[Active\\] $1 probability of surviving[XENO:n ]\nwith 1 HP when Incapacitated."
+      "name": "\\[Active\\] $1 chance to survive with 1 HP[XENO:n ]\nwhen you would be incapacitated."
     },
     {
       "$id": 292,

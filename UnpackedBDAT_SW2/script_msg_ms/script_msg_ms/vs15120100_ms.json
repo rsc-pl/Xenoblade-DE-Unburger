@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "This machine. Is this...?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "C-could this be the device[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,12 +23,12 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT5 ]Yeah! Let's trash the thing![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT5 ]All right! Let's smash it, quick![XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]We take this out and it's plain sailing for Shulk.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]If we smash this thing,[XENO:n ]\nit'll make things easier for Shulk too, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,12 +38,12 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It is a miracle that you have been[XENO:n ]\nable to use the Monado at all.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]In fact, it's almost a miracle[XENO:n ]\nhe can use the Monado this well in these circumstances.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]Hear that?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ][XENO:line ]You hear that?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -58,7 +58,7 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah. I'm fine.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Y-Yeah, I'm fine.[XENO:n ]\nI've still got plenty left in me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The control core is directly above. It is not far.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The control core is directly above us.[XENO:n ]\nWe're almost there.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     }
   ]
 }

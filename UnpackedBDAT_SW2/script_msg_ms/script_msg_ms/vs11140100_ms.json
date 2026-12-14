@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Shulk, is that?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Shulk,[XENO:n ]\ncould that be[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Spears-mo! So many Machine God Soldiers have them![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Those spears-mo![XENO:n ]\nLots of Machine God Soldiers with those spears-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT13 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT13 ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "It's Fiorung![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

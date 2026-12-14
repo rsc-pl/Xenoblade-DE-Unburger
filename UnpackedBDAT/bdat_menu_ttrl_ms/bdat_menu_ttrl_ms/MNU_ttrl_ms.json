@@ -63,7 +63,7 @@
     {
       "$id": 11,
       "style": 15,
-      "name": "Aggro and Positioning"
+      "name": "Hate and Positioning"
     },
     {
       "$id": 12,
@@ -93,7 +93,7 @@
     {
       "$id": 17,
       "style": 15,
-      "name": "Changing Targets and Orders"
+      "name": "Changing Targets and Giving Orders"
     },
     {
       "$id": 18,
@@ -223,7 +223,7 @@
     {
       "$id": 43,
       "style": 15,
-      "name": "Character Skills Tips"
+      "name": "Character Skill Tips"
     },
     {
       "$id": 44,
@@ -418,7 +418,7 @@
     {
       "$id": 82,
       "style": 15,
-      "name": "Hint: Interfering Monsters"
+      "name": "Hint: Monster Interference"
     },
     {
       "$id": 83,
@@ -528,7 +528,7 @@
     {
       "$id": 104,
       "style": 15,
-      "name": "Event Theatre"
+      "name": "Event Theater"
     },
     {
       "$id": 105,
@@ -633,7 +633,7 @@
     {
       "$id": 125,
       "style": 166,
-      "name": "The Noponjaa are surveyors from Frontier Village, split into red,\nblue and yellow teams. [System:Color name=arts_sp ]Recruit members of all three colours[/System:Color]\nto let Shulk's party use [System:Color name=arts_sp ]new special attacks[/System:Color] with the Noponjaa.\nMake sure to recruit them!"
+      "name": "The Noponjaa are surveyors based in Frontier Village, split into red,\nblue and yellow teams. [System:Color name=arts_sp ]Recruit members of all three colours[/System:Color]\nto let Shulk's party use [System:Color name=arts_sp ]new special attacks[/System:Color] with the Noponjaa.\nMake sure to recruit them!"
     },
     {
       "$id": 126,
@@ -763,7 +763,7 @@
     {
       "$id": 151,
       "style": 166,
-      "name": "An Extra Chance is likelier [System:Color name=arts_sp ]the more Noponjaa are at High Tension[/System:Color].\n\nAfter a Team Special, Shulk's party gains Tension,\nbut Noponjaa at High Tension return to normal."
+      "name": "An Extra Chance is more likely [System:Color name=arts_sp ]with more Noponjaa at High Tension[/System:Color].\n\nAfter a Team Special, Shulk's party gains Tension,\nbut Noponjaa at High Tension return to normal."
     },
     {
       "$id": 152,
@@ -868,12 +868,12 @@
     {
       "$id": 172,
       "style": 166,
-      "name": "[System:Color name=arts_sp ]Defeating Unique Monsters or Fogbeasts[/System:Color] may earn Arts Coins.\n(You always obtain one the first time you defeat a monster.)"
+      "name": "[System:Color name=arts_sp ]Defeating Unique Monsters or Fogbeasts[/System:Color] may earn Arts Coins.\n(You always receive Arts Coins the first time you defeat one.)"
     },
     {
       "$id": 173,
       "style": 166,
-      "name": "For Unique Monsters and Fogbeasts defeated before opening,\n[System:Color name=arts_sp ]their Arts Coins are already yours.[/System:Color]\n\nCheck your coin total at the Arts Manual Shop."
+      "name": "For Unique Monsters and Fogbeasts beaten before the shop opened,\n[System:Color name=arts_sp ]you already have their Arts Coins.[/System:Color]\n\nCheck your coin total at the Arts Manual Shop."
     },
     {
       "$id": 174,
@@ -983,22 +983,22 @@
     {
       "$id": 195,
       "style": 15,
-      "name": "Event Theatre"
+      "name": "Event Theater"
     },
     {
       "$id": 196,
       "style": 29,
-      "name": "About Event Theatre 1"
+      "name": "About Event Theater 1"
     },
     {
       "$id": 197,
       "style": 29,
-      "name": "About Event Theatre 2"
+      "name": "About Event Theater 2"
     },
     {
       "$id": 198,
       "style": 166,
-      "name": "[System:Color name=arts_sp ]Event Theatre[/System:Color] has been added to the title screen.\nYou can rewatch events you have already seen."
+      "name": "[System:Color name=arts_sp ]Event Theater[/System:Color] has been added to the title screen.\nYou can rewatch events you have already seen."
     },
     {
       "$id": 199,
@@ -1063,7 +1063,7 @@
     {
       "$id": 211,
       "style": 166,
-      "name": "People in this land also seem to have all sorts of troubles.\n\nCompleting quests earns money and rewards such as new equipment\ncolour variations suitable for Appearance."
+      "name": "People in this land also seem to have all sorts of troubles.\n\nCompleting quests earns money, new equipment colour variants\nfor Appearance, and other rewards."
     }
   ]
 }

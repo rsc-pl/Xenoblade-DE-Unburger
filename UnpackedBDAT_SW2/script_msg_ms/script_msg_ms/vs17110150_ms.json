@@ -13,37 +13,37 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Melia...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Sorry to worry you. I'm fine. Let's go.[XENO:n ]\nIt's the future my older brother and I want.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Forgive me for worrying you. I'm all right.[XENO:n ]\nLet us go. It's the future my older brother and I want[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We will. Together.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, I understand[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Such a brave princess.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ha ha ha. Such a brave princess.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:line ]!?[XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Dikson.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Dikson[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Don't look at me like that! I take time out of[XENO:n ]\nmy schedule to send you off to a nice spot,[XENO:n ]\nand that's how ya welcome me?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Now, don't look at me like that.[XENO:n ]\nI went out of my way[XENO:n ]\nto show you somewhere interesting.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "I'll be waiting at Prison Island. I've picked out a[XENO:n ]\nlovely place to return your flesh and blood[XENO:n ]\nto the Giant God. Don't keep me waiting![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:line ]I'll be waiting on Prison Island, the perfect stage.[XENO:n ]\nI'll turn you back into the Giant God's flesh and blood.[XENO:n ]\nHurry up and get up here.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,17 +63,17 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "I'm gonna...[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "That jerk[XENO:line ]![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Come on, everyone! We've got[XENO:n ]\nto get to Prison Island![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Let's go after him! On to Prison Island![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]OK![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

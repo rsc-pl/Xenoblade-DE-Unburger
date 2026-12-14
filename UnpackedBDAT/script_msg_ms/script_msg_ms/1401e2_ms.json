@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "Dunban? You look happy.[XENO:n ]\nI know! You're getting married![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's up, Dunban?[XENO:n ]\nYou look happy about something.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "And to whom exactly?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm? Do I?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "All right, that was just a wild[XENO:n ]\nguess. What's up?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Something good happen?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,17 +33,17 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "Oh, is that what's in[XENO:n ]\nyour hand?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-what's that?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "It is indeed. It's a rare insect,[XENO:n ]\nfound only around Colony 9.[XENO:wait wait=key ][System:PageBreak ]Take a closer look if you like.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A rare insect, isn't it?[XENO:n ]\nYou can find them in Colony 9.[XENO:wait wait=key ][System:PageBreak ]Want a closer look?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]Oooh. I hate creepy-crawlies![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]I'm not very good with bugs[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,42 +53,42 @@
     {
       "$id": 9,
       "style": 126,
-      "name": "Sorry, but I hate bugs. Eww...[XENO:n ]\nThey make my skin crawl...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sorry.[XENO:n ]\nI'm really not keen on insects[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "All right then. Not to worry.[XENO:n ]\nSorry I asked.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, I didn't realise.[XENO:n ]\nSorry about that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "So you're telling me Fiorung[XENO:n ]\ndoesn't mind them at all?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Doesn't Fiorung mind them?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 126,
-      "name": "Actually, she likes them just[XENO:n ]\nas much as you do.[XENO:wait wait=key ][System:PageBreak ]I once put one in her pocket, as[XENO:n ]\na present, and she went berserk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, she doesn't much like them either.[XENO:wait wait=key ][System:PageBreak ]When we were little, I put one in her pocket.[XENO:n ]\nShe was furious![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "Dunban? Newsflash here...[XENO:n ]\nNo one likes bugs in their clothes![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dunban, anyone[XENO:n ]\nwould be upset about that[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "I realised that the hard way.[XENO:wait wait=key ][System:PageBreak ]Things were...more innocent then.[XENO:n ]\nTakes me back, you know?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-yes. I know. I've learned my lesson[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Still, remembering things like that[XENO:n ]\nmakes me feel like a child again.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "[XENO:sel sel=・You're unusual/・I completely get what you mean. ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・You are an odd one/・I see what you mean ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 126,
-      "name": "Hey! Collecting bugs[XENO:n ]\nis a great hobby![XENO:wait wait=key ][System:PageBreak ]What about Juujuu? I bet he[XENO:n ]\ncollects bugs.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm? You think so?[XENO:wait wait=key ][System:PageBreak ]Didn't Juujuu collect insects[XENO:n ]\nwhen he was little?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
@@ -98,42 +98,42 @@
     {
       "$id": 18,
       "style": 126,
-      "name": "Ah, yes. Those critters might[XENO:n ]\nlook innocent...[XENO:wait wait=key ][System:PageBreak ]But look the other way and[XENO:n ]\nthey'll have your finger.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, they look cute,[XENO:n ]\nbut they're vicious when fully grown.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "The other big nuisance with Juujuu[XENO:n ]\nis vegetables.[XENO:wait wait=key ][System:PageBreak ]He can't stand them. I've never[XENO:n ]\ngot him to eat the things.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And he still won't eat his vegetables.[XENO:n ]\nI can't get him out of that habit.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "Same as Shulk. His diet's[XENO:n ]\nnot healthy at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sounds like Shulk.[XENO:n ]\nHe's a pretty picky eater too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "I've seen him eat vegetables.[XENO:wait wait=key ][System:PageBreak ]Fiorung usually cooks vegetables[XENO:n ]\nand I've seen him eat the lot.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But he always eats Fiorung's cooking.[XENO:wait wait=key ][System:PageBreak ]Even if it's full of vegetables,[XENO:n ]\nhe finishes every bite.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "He's too embarrassed to tell her[XENO:n ]\nhe doesn't like them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I just hope he's not[XENO:n ]\nforcing himself to eat it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "Haha. Those two... They must[XENO:n ]\nhave been a handful![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hee hee. You really do[XENO:n ]\nworry about those two.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "They were and they still are.[XENO:wait wait=key ][System:PageBreak ]I'm Fiorung's guardian AND[XENO:n ]\nI have to keep an eye on Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Of course I do.[XENO:wait wait=key ][System:PageBreak ]I'm practically a guardian[XENO:n ]\nto all of you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "You've got a lot on your plate...[XENO:n ]\nbut you take good care of them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, you are.[XENO:n ]\nI'm glad we can count on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
@@ -143,17 +143,17 @@
     {
       "$id": 27,
       "style": 126,
-      "name": "I think he likes most things.[XENO:n ]\nHe's a bit of an animal lover too.[XENO:wait wait=key ][System:PageBreak ]I think I heard Melia is[XENO:n ]\nas well, actually.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come to think of it, he likes animals[XENO:n ]\nmore than you'd expect.[XENO:wait wait=key ][System:PageBreak ]I imagine Melia does too[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "She is? How surprising![XENO:wait wait=key ][System:PageBreak ]I'd love to know more about her[XENO:n ]\ntastes. What about...erm...[XENO:wait wait=key ][System:PageBreak ]Fruit! Does she like fruit?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, really?[XENO:wait wait=key ][System:PageBreak ]I wonder if he likes fruit, then?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "Nope, she definitely doesn't like[XENO:n ]\nfruit. She told me so herself.[XENO:wait wait=key ][System:PageBreak ]She might be like me. I don't[XENO:n ]\nlike sweet things at all really.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, he told me he doesn't like fruit.[XENO:n ]\nI can't stand anything too sweet either.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -163,7 +163,7 @@
     {
       "$id": 31,
       "style": 126,
-      "name": "And it's good to learn things[XENO:n ]\nabout each other, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, Carna? Did that help?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
@@ -178,7 +178,7 @@
     {
       "$id": 34,
       "style": 126,
-      "name": "Well, er... It does look unusual.[XENO:n ]\nWe don't get those at Colony 6.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-it certainly looks rare.[XENO:n ]\nI've never seen one in Colony 6.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
@@ -198,12 +198,12 @@
     {
       "$id": 38,
       "style": 126,
-      "name": "Yes, getting presents always feels[XENO:n ]\nnice...if it's something I like![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Of course.[XENO:wait wait=key ][System:PageBreak ]But the opposite can be rather awkward[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "Yeah, it can be annoying to get[XENO:n ]\nsomething you have no use for.[XENO:wait wait=key ][System:PageBreak ]Like...fruit. I don't like fruit.[XENO:wait wait=key ][System:PageBreak ]If someone gave me fruit,[XENO:n ]\nI wouldn't know what to do with it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, that's true.[XENO:wait wait=key ][System:PageBreak ]I don't like fruit,[XENO:n ]\nso I wouldn't know what to do if someone gave me some.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -213,32 +213,32 @@
     {
       "$id": 41,
       "style": 126,
-      "name": "That's very true. But some people[XENO:n ]\nare particularly clueless...[XENO:wait wait=key ][System:PageBreak ]The other day Shulk gave Riki[XENO:n ]\nan old machine part, for instance.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, exactly.[XENO:wait wait=key ][System:PageBreak ]The other day, Shulk gave Riki[XENO:n ]\na part from an ancient machine, and[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "He did? What was he thinking?[XENO:wait wait=key ][System:PageBreak ]Everyone knows if it's not food,[XENO:n ]\nRiki's not going to be interested.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hee hee. I doubt Riki cared much for that.[XENO:wait wait=key ][System:PageBreak ]Unless it's food,[XENO:n ]\nhe's not likely to be pleased, is he?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "I was there. Poor Riki.[XENO:n ]\nHe was so confused.[XENO:wait wait=key ][System:PageBreak ]I just stood and laughed.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Exactly. Poor Riki[XENO:n ]\nlooked at me as if begging for help.[XENO:wait wait=key ][System:PageBreak ]I couldn't help laughing.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 126,
-      "name": "Shulk's a bit slow on the uptake.[XENO:wait wait=key ][System:PageBreak ]Maybe he'll get the hang of[XENO:n ]\nthese things someday.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk can be rather oblivious,[XENO:n ]\ncan't he?[XENO:wait wait=key ][System:PageBreak ]That's part of his charm, though.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 126,
-      "name": "He certainly needs...refining.[XENO:wait wait=key ][System:PageBreak ]He hasn't been giving Fiorung[XENO:n ]\nanything ridiculous, has he?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "True[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I hope he hasn't been giving Fiorung[XENO:n ]\ncompletely unsuitable presents too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 126,
-      "name": "I hope not. If he did, Fiorung[XENO:n ]\nwould give him an earful.[XENO:wait wait=key ][System:PageBreak ]You really worry about[XENO:n ]\nthose two, don't you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Who knows?[XENO:n ]\nShe probably scolds him every time.[XENO:wait wait=key ][System:PageBreak ]You really do worry about[XENO:n ]\nthose two, don't you?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
@@ -248,62 +248,62 @@
     {
       "$id": 48,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]Because Shulk's the one[XENO:n ]\nto marry Fiorung. I know it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]I've already decided that if Fiorung marries anyone,[XENO:n ]\nit'll be Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 126,
-      "name": "Hello? Giant God to Dunban?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 126,
-      "name": "Oh. Sorry, Carna.[XENO:wait wait=key ][System:PageBreak ]I was thinking about...a present[XENO:n ]\nto give Fiorung in return.[XENO:wait wait=key ][System:PageBreak ]Any ideas?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, nothing.[XENO:wait wait=key ][System:PageBreak ]Well, I suppose it's my turn[XENO:n ]\nto find something Fiorung would like.[XENO:wait wait=key ][System:PageBreak ]I'll have a look around.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 126,
-      "name": "Really? You don't like bugs?[XENO:wait wait=key ][System:PageBreak ]You should have said so earlier![XENO:n ]\nI wouldn't have showed it to you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, I see.[XENO:n ]\nSorry about that[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 126,
-      "name": "It's all right. I'll live![XENO:wait wait=key ][System:PageBreak ]But in case it helps, Melia's not[XENO:n ]\ntoo keen on them either.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's fine, really.[XENO:wait wait=key ][System:PageBreak ]But Melia doesn't like insects either,[XENO:n ]\nso remember that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 126,
-      "name": "Then I'll keep it out of sight[XENO:n ]\nwhen I'm around her.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right. I'll keep it in mind[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 126,
-      "name": "What are you going to give[XENO:n ]\nFiorung in return? Any ideas?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why not give Fiorung[XENO:n ]\nsomething in return?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,
       "style": 126,
-      "name": "Hmm... I was thinking...[XENO:wait wait=key ][System:PageBreak ]Flowers, maybe? I'm struggling[XENO:n ]\nfor ideas, to be honest.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm. Good idea.[XENO:wait wait=key ][System:PageBreak ]But what should I choose?[XENO:line ][XENO:n ]\nFlowers would be a safe bet, wouldn't they?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 56,
       "style": 126,
-      "name": "Well, how about an exotic food?[XENO:n ]\nFiorung loves to cook.[XENO:wait wait=key ][System:PageBreak ]She always looking to try[XENO:n ]\nnew recipes for Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well,[XENO:line ] Fiorung might be happy[XENO:n ]\nwith some unusual ingredients, too.[XENO:wait wait=key ][System:PageBreak ]She loves cooking,[XENO:n ]\nand she might make something special.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 57,
       "style": 126,
-      "name": "That might be a good idea.[XENO:n ]\nThank you, Carna.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see.[XENO:n ]\nGood thinking, Carna[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 58,
       "style": 126,
-      "name": "Then we'd better get looking![XENO:n ]\nHow about we start around here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then I'll help you look.[XENO:n ]\nShall we search around here?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 59,
       "style": 126,
-      "name": "Agreed. Lead on![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, let's.[XENO:n ]\nI'd appreciate it.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

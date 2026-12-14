@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Looks like it's just us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There they go.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT12 ]One year on. Now, at last,[XENO:n ]\nwe will seize our destiny.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT12 ](It's been a year since then[XENO:line ][XENO:n ]\nThis time, we'll seize our own future.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]Isn't that right, Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](Right, Shulk[XENO:line ])[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

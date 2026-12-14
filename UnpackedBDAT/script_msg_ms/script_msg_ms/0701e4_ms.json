@@ -13,217 +13,217 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "This flower is much like one that[XENO:n ]\nused to grow by Eryth Sea.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This looks like a flower[XENO:n ]\nthat once grew in Eryth Sea.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "Used to? You mean it[XENO:n ]\ndoesn't anymore?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Once?[XENO:wait wait=key ][System:PageBreak ]Isn't this flower native to this place?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Alas, the breed was wiped out.[XENO:n ]\nNone like this grow there anymore.[XENO:wait wait=key ][System:PageBreak ]But its seeds must have dispersed[XENO:n ]\nall the way here and taken root.[XENO:wait wait=key ][System:PageBreak ]Isn't nature beautiful?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, but it's now extinct[XENO:n ]\nin Eryth Sea.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Seeds must have fallen down from there[XENO:n ]\nlong ago and taken root here.[XENO:wait wait=key ][System:PageBreak ]I never expected to see it here.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "I can see you love flowers, Melia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You really like flowers, don't you, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "I do adore them.[XENO:wait wait=key ][System:PageBreak ]I like nothing more than finding[XENO:n ]\nnew species on our travels.[XENO:wait wait=key ][System:PageBreak ]How about you, Dunban?[XENO:n ]\nDo you like flowers?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Of course.[XENO:wait wait=key ][System:PageBreak ]I enjoy seeing all the different flowers[XENO:n ]\nthat grow wherever we go.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]What about you, Dunban?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "[XENO:sel sel=・I like them/・I don't like them ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・I do./・I don't. ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "You do? This is...surprising.[XENO:wait wait=key ][System:PageBreak ]I didn't get that impression[XENO:n ]\nfrom you at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Really?[XENO:wait wait=key ][System:PageBreak ]You don't look as though you do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "Haha. And you think it's wise[XENO:n ]\nto judge a book by its cover?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ha! You judge people's tastes[XENO:n ]\njust by looking at their eyes?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "That was not my intention.[XENO:wait wait=key ][System:PageBreak ]It's just that I pride myself on[XENO:n ]\nbeing a good judge of character.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I didn't come to that conclusion just now.[XENO:wait wait=key ][System:PageBreak ]If you watch what catches someone's eye,[XENO:n ]\nyou can tell what interests them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "Fair enough. Well, it just so[XENO:n ]\nhappens that you're right![XENO:wait wait=key ][System:PageBreak ]Flowers have never interested me.[XENO:n ]\nThe reason is...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see. That makes sense.[XENO:wait wait=key ][System:PageBreak ]You're right. I'm not all that fond of flowers.[XENO:wait wait=key ][System:PageBreak ]The reason is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "[XENO:sel sel=・Because flowers wither/・Because they have a scent ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・Because flowers lose their petals./・Because of the smell. ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 126,
-      "name": "I see. Flowers are transient, so it[XENO:n ]\nis hard to get attached to them.[XENO:wait wait=key ][System:PageBreak ]As with soldiers in battle,[XENO:n ]\ndeath is always knocking.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When flowers wither and fall, it means defeat in battle.[XENO:n ]\nFlowers are not there to be admired.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Is it that old saying among warriors[XENO:n ]\nthat bothers you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "You are very wise, Melia.[XENO:wait wait=key ][System:PageBreak ]To put it another way, I feel that[XENO:n ]\nloving a single flower is wrong.[XENO:wait wait=key ][System:PageBreak ]If we concentrate on one flower,[XENO:n ]\nthe rest of the garden may be lost.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]You know it well.[XENO:wait wait=key ][System:PageBreak ]So here's what I figured.[XENO:n ]\nThe trouble is admiring just the flowers.[XENO:wait wait=key ][System:PageBreak ]Maybe everything else that decides a battle[XENO:n ]\ngets jealous of them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "The water and the soil,[XENO:n ]\nthe land and the skies...[XENO:wait wait=key ][System:PageBreak ]Which is most important, I do not[XENO:n ]\nknow. So I give my attention to all.[XENO:wait wait=key ][System:PageBreak ]I started thinking about it like[XENO:n ]\nthat in my younger days.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The soil and water that help them grow,[XENO:n ]\nthe land and weather that make it all possible[XENO:line ][XENO:wait wait=key ][System:PageBreak ]You never know which might matter in a battle,[XENO:n ]\nso I thought I should learn to love them all.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]That's what I came up with when I was young.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "I'd never considered it from that[XENO:n ]\nperspective before.[XENO:wait wait=key ][System:PageBreak ]You see things very differently[XENO:n ]\nto me. It is most intriguing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I see.[XENO:n ]\nI'd never thought of it that way.[XENO:wait wait=key ][System:PageBreak ]How interesting.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 126,
-      "name": "I intrigue you now?[XENO:wait wait=key ][System:PageBreak ]I'll take that as a compliment.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nobody's ever called that interesting before.[XENO:wait wait=key ][System:PageBreak ]Should I take it as a compliment?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 126,
-      "name": "You are welcome.[XENO:wait wait=key ][System:PageBreak ]I think I know the perfect flower[XENO:n ]\nfor you. The renowned Stardrop![XENO:wait wait=key ][System:PageBreak ]None can deny its beauty.[XENO:wait wait=key ][System:PageBreak ]All other flowers bow down[XENO:n ]\nand wilt at its magnificence.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Indeed.[XENO:wait wait=key ][System:PageBreak ]Very well. Next time,[XENO:n ]\nI shall bring you the famous Stardrop flower.[XENO:wait wait=key ][System:PageBreak ]Everyone falls in love with its beauty.[XENO:wait wait=key ][System:PageBreak ]Surely nothing else in nature[XENO:n ]\nwould be jealous of it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 126,
-      "name": "Lovely as it sounds,[XENO:n ]\nI'll have to pass.[XENO:wait wait=key ][System:PageBreak ]If it's a present, I won't say no.[XENO:n ]\nBut only because it's you, Melia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're quite insistent, aren't you?[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Well, if it's a reward,[XENO:n ]\nI'll gladly accept it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "You do not like their smell?[XENO:wait wait=key ][System:PageBreak ]Certainly, some flowers have[XENO:n ]\npungent smells, but not all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You dislike the scent of flowers?[XENO:wait wait=key ][System:PageBreak ]Some do have a strong scent,[XENO:n ]\nbut I find most quite pleasant.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "I know what I like, and that[XENO:n ]\ndoesn't include flowers.[XENO:wait wait=key ][System:PageBreak ]A room's natural smell can be[XENO:n ]\noverwhelmed by a flower's odour.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I suppose it's just[XENO:n ]\na matter of taste.[XENO:wait wait=key ][System:PageBreak ]I don't like how a flower can[XENO:n ]\ncompletely change the way a place smells.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "The natural smell of the earth[XENO:n ]\nand trees is completely lost.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It ruins the lovely scent[XENO:n ]\nof the soil and trees.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "Is that not a contradiction?[XENO:n ]\nFlowers are a part of nature.[XENO:wait wait=key ][System:PageBreak ]I am surprised at you, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But the scent of flowers[XENO:n ]\nis part of nature too.[XENO:wait wait=key ][System:PageBreak ]How can you not see that?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "You're a sharp one, Melia.[XENO:n ]\nI guess you've got me there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ha, you don't go easy on me, do you?[XENO:line ][XENO:n ]\nAll right, I'll try.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "I don't get the impression that[XENO:n ]\nyou dislike them all that strongly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You cannot dislike them as much as you claim.[XENO:wait wait=key ][System:PageBreak ]I can tell.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "Haha. Maybe it's just that you[XENO:n ]\nlike them so strongly?[XENO:wait wait=key ][System:PageBreak ]You can't imagine that someone[XENO:n ]\nmight not like flowers at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Haha, you're pretty sure of yourself too.[XENO:wait wait=key ][System:PageBreak ]You think no one could dislike[XENO:n ]\nsomething you like?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "That's not what I meant. It's just...[XENO:wait wait=key ][System:PageBreak ]If you hated flowers, you wouldn't[XENO:n ]\ntread so carefully around them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's not what I meant.[XENO:wait wait=key ][System:PageBreak ]If you truly disliked flowers,[XENO:n ]\nyou wouldn't be so careful not to step on them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "I am beaten by your[XENO:n ]\npowers of observation.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You've been watching me closely![XENO:line ][XENO:n ]\nI give up![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "I can always see a person's true[XENO:n ]\nnature from how they act in public.[XENO:wait wait=key ][System:PageBreak ]I've studied you all[XENO:n ]\never since we met.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You can tell what someone is like[XENO:n ]\nfrom the things they do without thinking.[XENO:wait wait=key ][System:PageBreak ]I watched you all quite closely[XENO:n ]\nwhen we first met.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "[XENO:sel sel=・How did Shulk look to you?/・It's training for a ruler, right? ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・What did you make of Shulk?/・Training for a ruler, eh? ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 126,
-      "name": "Why Shulk? We were[XENO:n ]\ntalking about you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We were talking about you, Dunban.[XENO:line ][XENO:n ]\nWhy bring that up?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "Shulk is a strange one. He plays[XENO:n ]\nwith junk, you know?[XENO:wait wait=key ][System:PageBreak ]Yet you trust him implicitly.[XENO:n ]\nI just want to know why.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk's an odd fellow[XENO:n ]\nwho likes tinkering with junk.[XENO:wait wait=key ][System:PageBreak ]But you seem to trust him[XENO:n ]\nquite a bit, don't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "It is not just Shulk.[XENO:n ]\nI trust all of you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Not just Shulk.[XENO:n ]\nI trust every one of you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 126,
-      "name": "And I appreciate it, Melia.[XENO:wait wait=key ][System:PageBreak ]Even though I know I am[XENO:n ]\nsecond to another...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ha, thanks.[XENO:wait wait=key ][System:PageBreak ]I'm happy to be second, at least.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "How dare you![XENO:wait wait=key ][System:PageBreak ]I would never suggest that Shulk[XENO:n ]\nis first in my estimation![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I never said Shulk[XENO:n ]\ncame first![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "I believe you just did.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]That's funny, coming from you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 126,
-      "name": "[XENO:type type=anger ]Enough of this conversation![XENO:wait wait=key ][System:PageBreak ]You are not second, third[XENO:n ]\nor fourth. You are last![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ][XENO:line ]Ah! That's enough from you![XENO:n ]\nYou can have last place, Dunban![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 126,
-      "name": "Yes, indeed.[XENO:wait wait=key ][System:PageBreak ]From childhood, my father and older[XENO:n ]\nbrother taught me how to lead others.[XENO:wait wait=key ][System:PageBreak ]I never imagined I'd be[XENO:n ]\nin a position of leadership myself.[XENO:wait wait=key ][System:PageBreak ]I thought it was pointless.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, it is.[XENO:wait wait=key ][System:PageBreak ]From a young age, Father and my older brother[XENO:n ]\ntaught me what it means to lead others.[XENO:wait wait=key ][System:PageBreak ]I'd never imagined I'd end up[XENO:n ]\nleading anyone myself.[XENO:wait wait=key ][System:PageBreak ]I thought it was pointless.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 126,
-      "name": "However, their lessons reached far[XENO:n ]\nbeyond the particulars of ruling.[XENO:wait wait=key ][System:PageBreak ]I learnt how to handle myself and[XENO:n ]\ncommunicate well with people.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But those lessons weren't just[XENO:n ]\nabout being a ruler.[XENO:wait wait=key ][System:PageBreak ]They taught me the basics[XENO:n ]\nof getting along with others.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "Maybe you need a few more of[XENO:n ]\nthose lessons...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Looks as though there are still[XENO:n ]\na few lessons left to learn.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "Are you saying I lack[XENO:n ]\npeople skills?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you saying I lack people skills?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 126,
-      "name": "You only seem yourself around[XENO:n ]\nRiki and Shulk, if I might say.[XENO:wait wait=key ][System:PageBreak ]I wish you'd open up to the[XENO:n ]\nrest of us a bit more.[XENO:wait wait=key ][System:PageBreak ]We've all been through so much[XENO:n ]\ntogether on the battlefield.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Seems to me Riki and Shulk are the only ones[XENO:n ]\nyou've really managed that with.[XENO:wait wait=key ][System:PageBreak ]Open up a little and let us get to know you.[XENO:wait wait=key ][System:PageBreak ]We're comrades in battle, after all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "Deep down I know that[XENO:n ]\nyou are right.[XENO:wait wait=key ][System:PageBreak ]Thank you, Dunban, for your[XENO:n ]\nfrank comments.[XENO:wait wait=key ][System:PageBreak ]I will do my best to open up more.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I see.[XENO:wait wait=key ][System:PageBreak ]I shall make an effort[XENO:n ]\nto open up to everyone from now on.[XENO:wait wait=key ][System:PageBreak ]Thank you, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]I didn't mean for her to treat it[XENO:n ]\nquite so formally...but oh well![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]Still a bit stiff, aren't you?[XENO:line ][XENO:n ]\nAh, well.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

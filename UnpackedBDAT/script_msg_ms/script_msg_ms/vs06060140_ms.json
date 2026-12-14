@@ -13,62 +13,62 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "I owe it all to you.[XENO:wait wait=key ]"
+      "name": "I'm grateful to you.[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I'm here today only because[XENO:n ]\nDikson-san saved me back then.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you hadn't saved me that day,[XENO:n ]\nDikson-san,[XENO:n ]\nI wouldn't be here now[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Forgive me, Shulk.[XENO:n ]\nSorry I couldn't save your folks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I'm sorry[XENO:n ]\nI couldn't save your parents[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]Don't be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Oh, no[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Now I think about it, that was when[XENO:n ]\nI found the Monado as well.[XENO:wait wait=key ]"
+      "name": "Come to think of it,[XENO:n ]\nyou and the Monado go back that far too.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]This might be crazy talk, but maybe you[XENO:n ]\nand the Monado are part of some higher plan.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Maybe God meant for you[XENO:n ]\nto wield it all along.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I don't remember much at all.[XENO:n ]\nBut I know that my mum and dad left me it.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I barely remember any of it,[XENO:n ]\nbut to me it was something Mum and Dad had left behind.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "The Monado was their final gift to me.[XENO:n ]\nAt least, that's how I used to think of it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "For a while, I thought of it[XENO:n ]\nalmost as a keepsake.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]So I want to learn this sword's secret and help[XENO:n ]\nin the fight against Machine God Soldiers.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ]"
+      "name": "[XENO:act act=EVT_EXT4 ]So I wanted to unlock the sword's secrets[XENO:n ]\nand do my bit in the fight against Machine God Soldiers.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]But so far I've just been creating piles of Mechon scrap.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Though all I really did was[XENO:n ]\nbuild a pile of junk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "So you don't just wanna[XENO:n ]\nstudy it in a lab after all.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "That stuff in the research building?[XENO:n ]\nWell, true enough.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "This sword... There must be some way...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ][XENO:n ]\nThis sword really is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

@@ -13,102 +13,102 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Uh...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Um[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Shulk. How are you holding up?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Shulk?[XENO:n ]\nAre you feeling all right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I'm fine.[XENO:n ]\nBut...you...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ] I'm fine.[XENO:n ]\nBut, um[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "I will shed no tears.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm not[XENO:line ] going to cry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Huh?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Huh[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]A year ago, I felt the same sense[XENO:n ]\nof deep loss that I do now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]A year ago[XENO:line ][XENO:n ]\nI felt the same crushing sense of loss[XENO:n ]\nthat I feel today.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The Battle of Sword Valley.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The decisive battle in Sword Valley, right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "After that battle, many of my friends did not make it home.[XENO:wait wait=key ]"
+      "name": "After that battle[XENO:line ][XENO:n ]\nso many of our comrades never came home.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "While I was being brought here on that stretcher,[XENO:n ]\nthey were all I thought about.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "As I was carried back here, unable to move,[XENO:n ]\nall I could think about was them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT10 ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:act act=EVT_EXT10 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]But I decided I would not cry.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT12 ][XENO:line ]But I decided not to cry.[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Everyone who died in that war had[XENO:n ]\nsomething they wanted to protect.[XENO:wait wait=key ]"
+      "name": "The people who died in that battle[XENO:n ]\nhad something they wanted to protect.[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Family, friends, loved ones, their home...[XENO:n ]\nSo they fought to protect them.[XENO:wait wait=key ]"
+      "name": "Their families, their loved ones, their homes[XENO:line ][XENO:n ]\nThat's what they fought to protect[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "And we won.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]And they won.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]No matter how painful, no matter how hard,[XENO:n ]\nit's nothing to be sad about...[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]However much it hurt, however bitter the loss,[XENO:n ]\nthere was no need to grieve[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "I decided that there and then.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's what I chose to believe.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Dunban-san![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Dunban-san[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk, Fiorung would tell you the same thing.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Shulk[XENO:line ][XENO:n ]\nI'm sure Fiorung has no regrets.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "She wanted to protect us. Or rather, she wanted[XENO:n ]\nto protect you. And you're alive now.[XENO:wait wait=key ]"
+      "name": "She wanted to protect us[XENO:line ][XENO:n ]\nNo, she wanted to protect you.[XENO:n ]\nAnd you're alive.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
@@ -118,22 +118,22 @@
     {
       "$id": 22,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]OK.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "Remember the gift of life that Fiorung[XENO:n ]\ngave you, and treasure it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung gave you that life.[XENO:n ]\nPlease[XENO:line ] cherish it. Live it well.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I...I can't say that I understand.[XENO:n ]\nBut...I hope to, some day.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ][XENO:line ]I can't say I understand yet.[XENO:n ]\nBut[XENO:line ] I want to.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]That is all I ask. Believe me, I am[XENO:n ]\nalways just trying to understand.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]That's all right[XENO:line ][XENO:n ]\nI'm still trying to understand it myself.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

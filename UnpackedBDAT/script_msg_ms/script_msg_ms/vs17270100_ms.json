@@ -13,27 +13,27 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Me? Envious?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Me[XENO:line ][XENO:n ]\nEnvy her?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I only think of my people.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I[XENO:line ][XENO:n ]\nI wanted to build a future for the High Entia[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:line ]?![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "What is that?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "*whimper*[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A-ah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "A hero, huh? I'm not entirely[XENO:n ]\nreassured, but very well.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
+      "name": "A hero[XENO:line ] huh?[XENO:n ]\nNot exactly reassuring, but he'll do.[XENO:wait wait=key ][XENO:act act=EVT_EXT18 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shulk, are these Telethia as strong as they sound?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]So, Shulk, is this Telethia powerful?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,27 +28,27 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]They're quick as lightning and can read your mind.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It's quick and can read our thoughts.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]A mind-reading giant bird. No problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Oh, it reads minds?[XENO:n ]\nThat's going to be tricky.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I can see their movement through the Monado, but even[XENO:n ]\nthat's not enough to get the better of them.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I managed to stop them reading my mind with the Monado,[XENO:n ]\nbut even then it gave me a lot of trouble.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]And we're going up against the daddy version.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]From what you've told us, the one we're about to fight[XENO:n ]\nis like the big boss of them all, right?[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]No one blink for a second.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Don't let your guard down for a second, any of you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,37 +58,37 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]Eyes wide open![XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Wasn't planning to.[XENO:wait wait=key ][XENO:act act=EVT_EXT21 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]And don't forget that Melia is our only chance of making it to[XENO:n ]\nEryth Sea. If anything happens to our guide, it's on our heads.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]And remember, we're counting on Melia to guide us to Eryth Sea.[XENO:n ]\nI couldn't live with myself if anything happened to her.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]The Telethia is our target, but don't forget[XENO:n ]\nabout the person standing next to you.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Reaching our goal isn't all that matters.[XENO:n ]\nDon't forget that, either.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Dunban's right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]I am in your debt.[XENO:n ]\nMy weaknesses are all too apparent.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]You all[XENO:line ][XENO:n ]\nForgive me. I have let you down.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]No worries, Melia![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]None of that, now.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I've told Riki all the details about[XENO:n ]\nthe Dinobeast Telethia-ja-mo.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]As for the Dinobeast[XENO:line ] the Telethia,[XENO:n ]\nI've told Riki all the details-ja-mo.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
@@ -98,12 +98,12 @@
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Listen carefully, companions-mo. The Dinobeast[XENO:n ]\nis incredibly strong-mo![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Listen carefully, companions-mo.[XENO:n ]\nThe Dinobeast is really, really strong-mo![XENO:wait wait=key ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Good preparation and good equipment for Riki are important-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "We need to be ready, and Riki needs good equipment-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,12 +113,12 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Exactly-mo. You're[XENO:n ]\nsmart-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT15 ]"
+      "name": "[XENO:act act=EVT_EXT13 ]That's right-mo.[XENO:n ]\nYou're smart-mo.[XENO:wait wait=key ][XENO:act act=EVT_EXT15 ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]When you're ready, come to[XENO:n ]\nRiki-mo. We'll leave after that-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Come and see Riki when you're ready-mo.[XENO:n ]\nThat's when we'll set off-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
@@ -128,12 +128,12 @@
     {
       "$id": 24,
       "style": 125,
-      "name": "And all he told us about Telethia was,[XENO:n ]\n'It's incredibly strong-mo!'[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All he told us about the Telethia was[XENO:n ]\n“It’s really strong-mo!”[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Is it just me or did we suddenly[XENO:n ]\nbecome Nopon mercenaries?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Is it just me,[XENO:n ]\nor did they dump him on us[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

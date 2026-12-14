@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 14,
-      "name": "Control Panel"
+      "name": "Activation Panel"
     },
     {
       "$id": 3,
       "style": 117,
-      "name": "It does not look like it will activate."
+      "name": "It doesn't look like it'll start."
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 14,
-      "name": "Hangar Access Panel"
+      "name": "Hangar Control Panel"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 15,
-      "name": "Explosive Production Panel"
+      "name": "Bomb Creation Panel"
     },
     {
       "$id": 8,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 117,
-      "name": "Looks like it can be destroyed by an explosive."
+      "name": "A bomb might blow it open."
     },
     {
       "$id": 10,
@@ -73,7 +73,7 @@
     {
       "$id": 13,
       "style": 117,
-      "name": "Not enough materials to make an explosive."
+      "name": "Not enough materials to make a bomb."
     },
     {
       "$id": 14,
@@ -83,7 +83,7 @@
     {
       "$id": 15,
       "style": 117,
-      "name": "Explosive complete."
+      "name": "Bomb complete."
     },
     {
       "$id": 16,
@@ -113,7 +113,7 @@
     {
       "$id": 21,
       "style": 117,
-      "name": "It looks like a device for producing weapons."
+      "name": "It looks like a machine for making weapons."
     }
   ]
 }

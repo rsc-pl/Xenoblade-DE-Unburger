@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Shulk![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sh-Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Everyone! Watch out for the green claws![XENO:n ]\nAnd the other ones' spears![XENO:wait wait=key ]"
+      "name": "Everyone! Watch out for those green claws![XENO:n ]\nAnd the other Machine God Soldiers' spears![XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "There's something different about them![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's something special about those weapons![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "They were made especially to decompose[XENO:n ]\nyou Homs. No, wait, any being from Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They were made to rot you Homs[XENO:line ] no,[XENO:n ]\nevery creature in the Giant God Realm![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,47 +43,47 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "I dunno about all this technical stuff.[XENO:n ]\nBut it's something to do with that ether.[XENO:wait wait=key ]"
+      "name": "I don't know all the technical details,[XENO:n ]\nbut see that stream of ether?[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "Ether is like the Giant God's blood.[XENO:n ]\nThe fortress sucks its blood out for us.[XENO:wait wait=key ]"
+      "name": "The ether flow is like the Giant God's blood.[XENO:n ]\nThis fortress squeezes that blood out of him.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Then we use it to make this green liquid.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "We use the blood we've squeezed out[XENO:n ]\nto make this green liquid.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "You monsters![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You've been doing that?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "Pretty clever, don't you think?[XENO:wait wait=key ]"
+      "name": "Heh heh heh. Pretty slick, huh?[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "This world suits me just fine, Dunban![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Life on this side suits me perfectly,[XENO:n ]\nDunban![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Mumca! You're gonna pay![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mumca, you bastard![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "I'm tired of your yapping, Mr Hero.[XENO:wait wait=key ]"
+      "name": "Enough chit-chat, Mr Hero.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "I'm gonna squish you like a slug! Right here,[XENO:n ]\nwhere we shared such lovely memories.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rot away and die![XENO:n ]\nRight here where we made all those memories![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

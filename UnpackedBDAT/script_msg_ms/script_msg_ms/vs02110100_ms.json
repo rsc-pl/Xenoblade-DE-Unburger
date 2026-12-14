@@ -13,37 +13,37 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]They're eating people![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]They're eating people?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]It's horrible...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]That's horrible[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "What about Dunban-san?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What about Dunban-san[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Fiorung! Go and check on him![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fiorung![XENO:n ]\nGo check on him![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]OK![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Y-yeah![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Heads up, Rein![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here they come, Rein![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT5 ]If this thing wants a fight,[XENO:n ]\nlet's give it one![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT5 ]Bring it on![XENO:n ]\nI'll smash you to pieces![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

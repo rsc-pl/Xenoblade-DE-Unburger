@@ -208,7 +208,7 @@
     {
       "$id": 40,
       "style": 27,
-      "name": "Load save game data."
+      "name": "Resume from saved data."
     },
     {
       "$id": 41,
@@ -333,7 +333,7 @@
     {
       "$id": 65,
       "style": 144,
-      "name": "Set the display of HUD button instructions."
+      "name": "Set whether button prompts appear on the HUD."
     },
     {
       "$id": 66,
@@ -483,7 +483,7 @@
     {
       "$id": 95,
       "style": 144,
-      "name": "Set the height of the camera's point of view."
+      "name": "Set the height of the camera's viewpoint."
     },
     {
       "$id": 96,
@@ -738,7 +738,7 @@
     {
       "$id": 146,
       "style": 144,
-      "name": "Set the brightness of the picture."
+      "name": "Adjust screen brightness."
     },
     {
       "$id": 147,
@@ -808,7 +808,7 @@
     {
       "$id": 160,
       "style": 23,
-      "name": "Check all sorts of information."
+      "name": "View a range of information."
     },
     {
       "$id": 161,
@@ -833,7 +833,7 @@
     {
       "$id": 165,
       "style": 23,
-      "name": "Set camera speed and movement."
+      "name": "Adjust camera controls and speed."
     },
     {
       "$id": 166,
@@ -843,7 +843,7 @@
     {
       "$id": 167,
       "style": 23,
-      "name": "Adjust the volume and change language."
+      "name": "Adjust sound volume and language."
     },
     {
       "$id": 168,
@@ -893,7 +893,7 @@
     {
       "$id": 177,
       "style": 144,
-      "name": "Show the time of day and mini-map."
+      "name": "Show the HUD clock and mini-map."
     },
     {
       "$id": 178,
@@ -953,7 +953,7 @@
     {
       "$id": 189,
       "style": 57,
-      "name": "Set the screen brightness."
+      "name": "Adjust screen brightness."
     },
     {
       "$id": 190,
@@ -963,7 +963,7 @@
     {
       "$id": 191,
       "style": 144,
-      "name": "Display icons next to updated items in menus."
+      "name": "Show attention marks in menus."
     },
     {
       "$id": 192,
@@ -983,7 +983,7 @@
     {
       "$id": 195,
       "style": 144,
-      "name": "Show effect names above characters when buffs, debuffs[XENO:n ]\nor skills activate."
+      "name": "Show effect names above characters when buffs[XENO:n ]\nor debuffs are applied or skills activate."
     },
     {
       "$id": 196,
@@ -1143,7 +1143,7 @@
     {
       "$id": 227,
       "style": 144,
-      "name": "Choose between Japanese or English voices."
+      "name": "Switch between Japanese and English voices."
     },
     {
       "$id": 228,
@@ -1233,7 +1233,7 @@
     {
       "$id": 245,
       "style": 27,
-      "name": "Quit playing and return to the title screen."
+      "name": "Quit the game and return to the title screen."
     },
     {
       "$id": 246,

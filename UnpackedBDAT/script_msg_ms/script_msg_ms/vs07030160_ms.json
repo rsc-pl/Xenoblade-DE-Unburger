@@ -13,37 +13,37 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]A silver-faced Mechon...[XENO:n ]\nAnd who was that girl?[XENO:wait wait=key ]"
+      "name": "[XENO:jaw jaw=off ](A white Face[XENO:line ][XENO:n ]\nAnd who is that girl[XENO:line ]?)[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]These visions show me people[XENO:n ]\nand places I've never seen.[XENO:wait wait=key ]"
+      "name": "[XENO:jaw jaw=off ](Can my visions show me things I've never seen[XENO:n ]\nand people I've never met?)[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]If only I could find out what they mean.[XENO:n ]\nWe could use them to our advantage.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](If only I knew what they'd lead to[XENO:line ][XENO:n ]\nI could handle things better.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Look over there! A rope bridge![XENO:n ]\nIt looks Homs-made.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, look! A suspension bridge![XENO:n ]\nWho'd build one out here[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Not Homs, Nopon. Though a lot of them have settled in our[XENO:n ]\ncolonies, the Nopon are originally native to Makna Forest.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]The Nopon, I'd say.[XENO:n ]\nMany have settled in our colonies, but[XENO:n ]\nI believe they're originally from here, Makna Forest.[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Do you think they'd know the way to the Giant God's head?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Maybe they know how to get[XENO:n ]\nto the Giant God's head, too?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I can't say. But walking around in circles isn't[XENO:n ]\ngoing to achieve anything.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I don't know[XENO:line ][XENO:n ]\nBut wandering around without a lead is dangerous.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,

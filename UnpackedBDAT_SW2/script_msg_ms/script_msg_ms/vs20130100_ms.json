@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "So. We'll be heading for the capital to find[XENO:n ]\nparts for the Junks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, let's head to the capital[XENO:n ]\nto find parts to repair Junks.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Yes, about that...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, about that[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,22 +28,22 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "It's a bit of a hike, but...could we[XENO:n ]\ncheck out that cape?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's a bit of a detour,[XENO:n ]\nbut how about we visit that cape over there?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "Explain.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "I'm a bit concerned. What you said[XENO:n ]\nabout 'defensive measures'...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've been thinking about that defence system[XENO:n ]\nyou mentioned, Melia.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "You fear we may come under fire again...[XENO:n ]\nIs that it?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You mean we may be attacked again[XENO:line ][XENO:n ]\nIs that it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,12 +53,12 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "...It is true. Caution frequently[XENO:n ]\npays off in the long run.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]True, the fewer things[XENO:n ]\nwe have to worry about later, the better.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "The cape it is.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's do that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -73,12 +73,12 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "Mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo-o![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[ML:undisp ]Mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[ML:undisp ]Mo-o![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

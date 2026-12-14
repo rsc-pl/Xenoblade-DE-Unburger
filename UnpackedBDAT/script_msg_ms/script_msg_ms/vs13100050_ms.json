@@ -23,17 +23,17 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]A path leads into the Machine God Realm from the base[XENO:n ]\nof the fallen Machine God's index finger to its foot.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The path to the Machine God Realm runs[XENO:n ]\nfrom the base of the fallen Machine God's index finger[XENO:n ]\nto the Machine God's feet.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "This is the security key to the door that seals the path.[XENO:wait wait=key ]"
+      "name": "This security key opens the door blocking that path.[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "We who live in the village don't have any[XENO:n ]\nneed for it, but it will be invaluable to you.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "We don't need it here in the village,[XENO:n ]\nbut you'll need it, won't you?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,

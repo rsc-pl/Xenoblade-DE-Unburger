@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "...This place looks promising.[XENO:n ]\nWe can take a break here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]We have a good view from here,[XENO:n ]\nso we should be able to take a break.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "So tell us...\nWhat were you two doing out there?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You two[XENO:line ][XENO:n ]\nWhat were you doing back there?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Rather... How did you even get here at all?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, wait.[XENO:n ]\nHow did you get here in the first place?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Mo-mo...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "A-about that...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "W-well[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Melia, I think these two must have\ncome on the Junks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia, I'm sure these two[XENO:n ]\nwere aboard Junks.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,

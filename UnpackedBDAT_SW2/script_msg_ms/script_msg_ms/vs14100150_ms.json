@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Vanea-san said she'd try to persuade[XENO:n ]\nEgil. Will she be all right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Vanea-san said she'd try to persuade Egil.[XENO:n ]\nDo you think she'll be all right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]We have to go after her.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]We need to follow her.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -33,37 +33,37 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "But it's inactive. We need to trigger[XENO:n ]\nthe Verification Devices to activate it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "To get it working, we need to visit[XENO:n ]\nthose four towers in front of it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "We'll find one at the top of each of the four pillars.[XENO:n ]\nIf we trigger them all, we can use the transporter.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We have to use the Verification Devices at their bases[XENO:n ]\nto unlock the transporter.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Fiorung, how do you know that-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Fiorung, how do you know all that-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Maynus's memories...[XENO:n ]\nShe tells me these things.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Maynus's memories[XENO:line ][XENO:n ]\nI think she's telling me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Do you know how to trigger them?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Do you know how to unlock them?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Maybe my body itself is the key.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Probably[XENO:line ][XENO:n ]\nMy body should work as the key.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]OK. Then let's get searching.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I see.[XENO:n ]\nAnyway, let's hurry.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

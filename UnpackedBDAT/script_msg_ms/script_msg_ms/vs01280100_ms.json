@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I'm fine.[XENO:n ]\nHow about you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yeah, I'm fine[XENO:line ][XENO:n ]\nWhat about you, Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,47 +28,47 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]What on Giant God were those?![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT4 ]What is this thing?[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "I've never seen anything like them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've never seen anything like it here before[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Could they have been Machine God Soldiers?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Could it be a Machine God Soldier?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "No.[XENO:wait wait=key ]"
+      "name": "No[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "I think they were something left by[XENO:n ]\nthe civilisation that built this vehicle.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I think it's from the civilisation[XENO:n ]\nthat built this vehicle.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]They didn't seem like Machine God Soldiers to me.[XENO:n ]\nBut why did they only show up now?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ]It did seem different from a Machine God Soldier,[XENO:n ]\nbut why would it show up now[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I don't know.[XENO:wait wait=key ]"
+      "name": "I don't know[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT36 ]But they were probably built to protect this place.[XENO:n ]\nThey might have been activated in response to something...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT36 ]It was probably made to protect this place,[XENO:n ]\nbut could something have woken it up[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "But I don't think that something[XENO:n ]\ncould have been us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If so[XENO:line ][XENO:n ]\nI don't think it was us[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,12 +78,12 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "I don't wanna be here anymore.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "I don't want to spend another minute[XENO:n ]\nin a place like this[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Me neither. And we've already[XENO:n ]\ngot the Ether Cylinders.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah.[XENO:n ]\nWe've got the ether cylinders anyway[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

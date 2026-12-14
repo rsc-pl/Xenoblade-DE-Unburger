@@ -23,17 +23,17 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "Have you come here across Navvir\nHighland? Then, you must have met those\nether-based organisms along the way?[XENO:wait wait=key ][System:PageBreak ]I speak of the common monsters\ncomposed entirely of ether...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You came through Navvir Highland?[XENO:line ]\nDid you see any ether lifeforms along the way?[XENO:wait wait=key ][System:PageBreak ]As the name suggests, they're ordinary monsters\nmade of ether, but[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "These ether organisms have appeared\nall across Navvir Highland recently...\nAnd in large numbers, too.[XENO:wait wait=key ][System:PageBreak ]There must be at least two points they're\nspawning from, as their exact properties\ndiffer based on location.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A few days ago, an unusual outbreak of ether\nlifeforms was reported in Navvir Highland.\n[XENO:line ]Quite a large number of them.[XENO:wait wait=key ][System:PageBreak ]There are at least two outbreak sites.\nTheir elements seem to vary by location.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "Anyway, I'm concerned. When these\norganisms gather, they create a strong\nether field that attracts other monsters...[XENO:wait wait=key ][System:PageBreak ]If you haven't seen them spawn yourself,\nit's possible there is some prerequisite to\nit happening that we're not aware of...[XENO:wait wait=key ][System:PageBreak ]If you notice a flock of these organisms\nin your travels, I'd like to ask you to\neliminate them with all haste.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What concerns me is that when they gather,\nthey create a field of highly concentrated ether.\nApparently, that attracts other monsters.[XENO:wait wait=key ][System:PageBreak ]If you haven't seen an outbreak yourselves,\nthere may be some conditions that trigger it[XENO:line ][XENO:wait wait=key ][System:PageBreak ]If you find a swarm of ether lifeforms,\nplease eliminate them as soon as possible.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -48,22 +48,22 @@
     {
       "$id": 8,
       "style": 126,
-      "name": "I had hoped someone could act before it's\ntoo late... Well, I hope you'll let me ask you\nagain when you're less busy...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'd like to act before it's too late[XENO:line ]\nLet's talk about it another time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "At least two spawning locations have been\nconfirmed for the ether organisms, and\nthe two flocks' properties seem to differ.[XENO:wait wait=key ][System:PageBreak ]We aren't sure, but we suspect there may\nbe some prerequisite to the spawning...[XENO:wait wait=key ][System:PageBreak ]If you encounter any of the organisms,\nit may be best to take advantage of the\nopportunity to dispatch them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Unusually large swarms of ether lifeforms have\nbeen spotted in at least two places.\nTheir elements seem to vary by location.[XENO:wait wait=key ][System:PageBreak ]I can't say for certain, but there may be\nsome conditions that trigger the outbreaks[XENO:line ][XENO:wait wait=key ][System:PageBreak ]If you encounter them,\nit would be best to deal with them on the spot.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "I heard from my younger brother that he's\nconfirmed the ether organisms have calmed\ndown. It's thanks to you. I'm grateful.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My younger brother told me[XENO:line ]\nHe's confirmed that the ether lifeform outbreak has subsided.\n[XENO:line ]It's all thanks to you. You have my gratitude.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "This irregular spawning incident is only\none of the many unexplained phenomena\nwe've encountered here on the Shoulder.[XENO:wait wait=key ][System:PageBreak ]All of us living here have to keep our\nwits about us if we want to preserve\nour peace...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "As this outbreak has shown,\nthere's still much we don't know about the Giant God's Shoulder.[XENO:wait wait=key ][System:PageBreak ]If everyone is to live here in peace,\nwe'll have to stay vigilant[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,37 +73,37 @@
     {
       "$id": 13,
       "style": 126,
-      "name": "Heavens spare me...\nI really don't want to die\nin a place like this...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah[XENO:line ]\nI-I don't want to die[XENO:line ]\nin a place like this[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "Ahh...\nI'm...saved...[XENO:wait wait=key ][System:PageBreak ]Were you the ones that defeated\nthe Antols? Please accept my gratitude.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh[XENO:line ]\nI'm alive[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Were you the ones who defeated\nthose Antols?[XENO:line ]\nThank you very much.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "My name is Leafa.\nI'm an Armu herder from Gran Dell,\na town to the south-east of here.[XENO:wait wait=key ][System:PageBreak ]The Armus have recently started\nrunning out of fodder just within the\ntown walls, you see...[XENO:wait wait=key ][System:PageBreak ]So I was walking around, trying to find\nsome more grassland, then suddenly...\nangry Antols![XENO:wait wait=key ][System:PageBreak ]People tell me I get far too focused\nwhen it comes to the welfare of my herd...\nI should probably pay more attention.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My name is Leafa. I raise Armu\nin a town called Gran Dell,\nsoutheast of here.[XENO:wait wait=key ][System:PageBreak ]Lately, Gran Dell has been running short\nof the grass we feed to the Armu...\n[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I wandered off looking for grass\nand somehow ended up here[XENO:line ]\nThen a swarm of vicious Antols attacked me.[XENO:wait wait=key ][System:PageBreak ]When it comes to my Armu,\nI tend to lose sight of everything else[XENO:line ]\nI really must be more careful.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 126,
-      "name": "Ah, right, Gran Dell. Like I said, to the\nsouth-east of here. Head that way\nand you'll see a big gate before long.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, if you head southeast from here,\nyou'll come to a large gate[XENO:line ]\nGran Dell is just beyond it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 126,
-      "name": "Also, if you find yourselves in Gran Dell,\ndo come to see my Armus, all right?\nThey're almost unspeakably adorable![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, if you ever visit Gran Dell,\nplease come and see my Armu.\nThey're absolutely adorable![XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 126,
-      "name": "There's a lot of nice, juicy grass here,\nso I'll pick enough to get my Armus fed\nand then I'll mosey back into town...[XENO:wait wait=key ][System:PageBreak ]Thank you for helping me out of a\nsticky situation... Things would have been\nreally grim if you hadn't shown up![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's plenty of grass growing here,\nso I'll head back to town\nonce I've cut some for my Armu[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Thank you so much\nfor rescuing me from that awful predicament[XENO:line ]\nI'm truly grateful.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "Huh? H-hey, could I get a look at\nthat ID tag you've got there...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm? Could you let me see\nthat ID tag you're holding?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -123,7 +123,7 @@
     {
       "$id": 23,
       "style": 126,
-      "name": "If this came from Somnivore Lexos,\nmy older brother must have gone to settle\nthings with his sworn enemy and... lost.[XENO:wait wait=key ][System:PageBreak ]When we fled the Imperial Capital,\nmy older brother acted as a decoy\nalone and drew the monsters away.[XENO:wait wait=key ][System:PageBreak ]That allowed us to escape\nto Gran Dell. We owe\nour lives to my older brother.[XENO:wait wait=key ][System:PageBreak ]He must have somehow learned\nafterwards that Somnivore Lexos\nwas on Soltnar Seal Island.[XENO:wait wait=key ][System:PageBreak ]He must have gone to defeat\nit for the sake of those still\nfleeing the Imperial Capital.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If this came from Somnivore Lexos,\nmy older brother must have gone to settle the score with his sworn enemy, and[XENO:line ]\nHe lost.[XENO:wait wait=key ][System:PageBreak ]When we fled the Imperial Capital,\nmy older brother acted as a decoy\nand drew the monsters away all on his own.[XENO:wait wait=key ][System:PageBreak ]Thanks to him,\nwe managed to escape to Gran Dell.\nMy older brother saved our lives.[XENO:wait wait=key ][System:PageBreak ]He must have somehow learned afterwards\nthat Somnivore Lexos was on Soltnar Seal Island.[XENO:wait wait=key ][System:PageBreak ]He must have gone to defeat it for the sake of\nthe others still fleeing the Imperial Capital.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -148,12 +148,12 @@
     {
       "$id": 28,
       "style": 126,
-      "name": "It's a decorated bangle...\nI hope you'll have more luck than I did.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's an ornate bangle.\nI'm counting on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "What, really?! Well...\nI suppose it changes nothing... Please\nlet me know if your decision changes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What?\nI doubt it's of any use to you, but[XENO:line ]\nWell, let me know if you change your mind.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -163,7 +163,7 @@
     {
       "$id": 31,
       "style": 126,
-      "name": "Oh! So you've found the bangle?![XENO:wait wait=key ][System:PageBreak ]Yes! That's it! That's exactly it!\nIt's all misshapen, though...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh! You found the bangle![XENO:wait wait=key ][System:PageBreak ]Yes, this is it!\nIt's so badly bent[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
@@ -173,7 +173,7 @@
     {
       "$id": 33,
       "style": 126,
-      "name": "Thank you so much\nfor finding it. I'll carry\nit on as my inheritance.[XENO:wait wait=key ][System:PageBreak ]And I'll become someone\nwho can protect others,\nlike my older brother![XENO:wait wait=key ][System:PageBreak ]This is for you. Please\nkeep it! Thank you, truly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you so much for finding it.\nIt's my turn to carry it now.[XENO:wait wait=key ][System:PageBreak ]And I'll become someone who can protect others,\njust like my older brother![XENO:wait wait=key ][System:PageBreak ]Here's a little something for your trouble.\nPlease take it!\n[XENO:line ]Thank you so much.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
@@ -203,7 +203,7 @@
     {
       "$id": 39,
       "style": 126,
-      "name": "Nene has a younger brother your age too, so I can tell-mo.[XENO:wait wait=key ][System:PageBreak ]So what happened-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nene has a younger brother about your age,\nso I can see right through you-mo.[XENO:wait wait=key ][System:PageBreak ]Now, what happened-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -238,12 +238,12 @@
     {
       "$id": 46,
       "style": 126,
-      "name": "Mo? Nene will get me Peppity Herbs-mo? They should be growing above Cragmaw Caverns-mo...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo? You'll get the Peppity Herb for me, Nene-mo?\nIt should grow above Cragmaw Caverns-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 126,
-      "name": "Understood-mo. Leave it to Nene and there will be no problem-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I understand-mo. Just leave it to Nene,\nand everything will be fine-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
@@ -268,7 +268,7 @@
     {
       "$id": 52,
       "style": 126,
-      "name": "Thank you-mo. Now I'll be able to move again soon-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you-mo.\nI'll be able to move again in no time-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
@@ -283,7 +283,7 @@
     {
       "$id": 55,
       "style": 126,
-      "name": "Why did you shout so loudly-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why are you shouting like that-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 56,
@@ -293,12 +293,12 @@
     {
       "$id": 57,
       "style": 126,
-      "name": "Leave it to Nene and the others-mo! Do not worry-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Leave it to Nene and the others-mo!\nYou'll be all right-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 58,
       "style": 126,
-      "name": "It's come back because it hasn't given up on Shuushuu-mo! I'll be eaten-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It hasn't given up on Shuushuu,\nand now it's come back-mo!\nIt's going to eat me-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 59,
@@ -333,7 +333,7 @@
     {
       "$id": 65,
       "style": 126,
-      "name": "That's best-mo. The most important thing is that climbing trees is fun-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's a good idea-mo.\nThe important thing is to have fun climbing trees-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 66,
@@ -343,7 +343,7 @@
     {
       "$id": 67,
       "style": 126,
-      "name": "Huh? You want something from me?\nYour faces kinda have that look.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh?\nSomething going on with you lot? Looks like it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 68,
@@ -353,7 +353,7 @@
     {
       "$id": 69,
       "style": 126,
-      "name": "Right, I see. That sounds rough...\nAnd you came from Companions' Cape?\nThen, ah, I've got a question for you...[XENO:wait wait=key ][System:PageBreak ]On your way to Gran Dell, did you come\nacross any hard-looking rock, or rare\nmaterials, or anything like that...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see. That's rough.\nSo you came from Companions' Cape.\nIn that case, there's something I'd like to ask you[XENO:line ][XENO:wait wait=key ][System:PageBreak ]On your way to Gran Dell,\ndid you see any particularly hard-looking stone or unusual materials?\nAnything at all[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 70,
@@ -373,7 +373,7 @@
     {
       "$id": 73,
       "style": 126,
-      "name": "Agh, too bad!\nSorry, but none of that is news to me...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah, so close!\nUnfortunately, I already knew about that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 74,
@@ -383,17 +383,17 @@
     {
       "$id": 75,
       "style": 126,
-      "name": "Ah, well, still. Thanks for telling me\nabout that. I've got something to talk\nto you about as well, if that's OK...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, thanks for telling me anyway.\nNow there's something I'd like to run by you[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 76,
       "style": 126,
-      "name": "Right, so. I'm currently making tools for\nthose fixing and expanding the ramparts...\nand I'd like to make 'em stronger.[XENO:wait wait=key ][System:PageBreak ]That's why I've been asking after better\nmaterials. Well, actually, I've got an idea,\nbut I'll need a catalyst to make it work...[XENO:wait wait=key ][System:PageBreak ]I'm not tough enough to track it down by\nmyself, but since you knew all kinds of\nother materials, I figured, you know...[XENO:wait wait=key ][System:PageBreak ]...Say, now I think about it, couldn't I just\nask you lot to get it and bring it to me?\nThat'd be way easier, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right now, I'm making tools\nfor repairing and extending the town walls[XENO:line ]\nI'd like to make them a little more durable, though.[XENO:wait wait=key ][System:PageBreak ]So I'm looking for some good materials[XENO:line ]\nI've got a lead on one of them,\nbut I need a catalyst to work it.[XENO:wait wait=key ][System:PageBreak ]I'm not strong enough to travel very far,\nso I thought you might know of some other materials.\nThat's why I asked, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Come to think of it,\ncouldn't I just ask you to bring me the catalyst\nand be done with it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 77,
       "style": 126,
-      "name": "The catalyst I want to use is found near\nthe Barouh Ruins Cave. It's a stone\npeople call the Cerulean Shard...[XENO:wait wait=key ][System:PageBreak ]As for your reward... Hmm.\nMaybe I could upgrade any tools you're\ncarrying while I'm working on ours?[XENO:wait wait=key ][System:PageBreak ]I can work with anything. Like, for\nexample, that Ether Pick you've got.\nHow about it?[XENO:wait wait=key ][System:PageBreak ]I bet I could strengthen it to improve the\noutput, so you could mine better stuff!\nNot too shabby, eh?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The catalyst I need is called a Blue-Silver Shard.\nYou can find it\nnear Barouh Ruins Cave[XENO:line ][XENO:wait wait=key ][System:PageBreak ]As for your reward, let's see[XENO:line ]\nHow about I upgrade one of your tools\nwhile I'm at it?[XENO:wait wait=key ][System:PageBreak ]Anything would do, but for instance[XENO:line ]\nOh, how about that Ether Pick of yours?[XENO:wait wait=key ][System:PageBreak ]If I boost its power,\nyou might be able to get your hands on even better stuff[XENO:line ]\nNot a bad deal, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 78,
@@ -403,7 +403,7 @@
     {
       "$id": 79,
       "style": 126,
-      "name": "I was hoping you'd say that![XENO:wait wait=key ][System:PageBreak ]Phew, I'm really glad you just happened\nto be walking right by! Well, don't let me\nstop you. I'll be waiting![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's what I like to hear![XENO:wait wait=key ][System:PageBreak ]Wow,\nI'm really glad you happened to come by.\nI'll be waiting. Thanks![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 80,
@@ -413,52 +413,52 @@
     {
       "$id": 81,
       "style": 126,
-      "name": "The catalyst I want to use is found near\nthe Barouh Ruins Cave. It's a stone\npeople call the Cerulean Shard.[XENO:wait wait=key ][System:PageBreak ]In return, I'll upgrade the Ether Pick you're\ncarrying while I'm working on ours!\nI'll be waiting![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The catalyst I need\nis called a Blue-Silver Shard.\nYou can find it near Barouh Ruins Cave.[XENO:wait wait=key ][System:PageBreak ]I'll upgrade your\nEther Pick while I'm at it.\nI'm counting on you![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 82,
       "style": 126,
-      "name": "You lot look dusty from the road!\nAny chance you have my catalyst?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Good work!\nDid you happen to bring that catalyst?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 83,
       "style": 126,
-      "name": "Yes, that's it! Thanks bunches!\nI knew I was onto something when\nI asked you lot for help![XENO:wait wait=key ][System:PageBreak ]Right, let's get to the good part.\nLend me your Ether Pick, won't you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, that's the one! Thanks.\nI'm glad I asked you to help.[XENO:wait wait=key ][System:PageBreak ]I'll get this done in a jiffy.\nCan I borrow your Ether Pick for a moment?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 84,
       "style": 126,
-      "name": "Sorry to keep you waiting! What do you\nthink, huh? Sleek form factor, right?\nYou can feel the power at a distance![XENO:wait wait=key ][System:PageBreak ]There are ether deposits in Gran Dell too,\nso feel free to test the improvements out\nfor yourselves.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sorry to keep you waiting! How's that for a cutting-edge design?\nIt should have a lot more power now, don't you think?[XENO:wait wait=key ][System:PageBreak ]There are ether deposits right here in Gran Dell,\nso go see the difference for yourselves.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 85,
       "style": 126,
-      "name": "[XENO:type type=think ]What was I thinking...? It's all well and good\nto want to photograph monsters, but how\ncould I forget about my cowardice...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]What am I going to do...?[XENO:line ]\nI came all this way to take photographs of monsters,\nbut I hadn't counted on my own cowardice[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 86,
       "style": 126,
-      "name": "[XENO:type type=think ]But what are my options? Ask someone\nto do it for me...? It'd have to be someone\nwho could operate this machine...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]Should I ask someone for help?\nBut it would have to be someone who can operate this device[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 87,
       "style": 126,
-      "name": "You are...\nA Homs, a High Entia, and Nopon...?\nThe perfect specimens...[XENO:wait wait=key ][System:PageBreak ]Ah, no no no, don't mind me.\nPlease pretend you didn't hear that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're[XENO:line ]\nHoms, High Entia and Nopon[XENO:line ]\nThe very people I most want to study[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Ah, no, no.\nIt's nothing.\nPlease don't mind me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 88,
       "style": 126,
-      "name": "Ah, we're sorry to disturb you...\nWhat are you doing out here anyway?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Excuse me[XENO:line ]\nWhat are you doing in a place like this?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 89,
       "style": 126,
-      "name": "Ah, er, ahahah...\nNothing suspicious, you have my word.\nPlease, don't start suspecting me...[XENO:wait wait=key ][System:PageBreak ]As you can see, I'm a Machina. After\narriving on the Giant God's Shoulder, I was\nstunned by the level of biodiversity here.[XENO:wait wait=key ][System:PageBreak ]From there, I decided to study the local\nmonsters, and came here to take photos\nof some of the species.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh[XENO:line ]\nI'm not doing anything shady.\nPlease don't be alarmed.[XENO:wait wait=key ][System:PageBreak ]As you can see, I'm a Machina.\nSince coming to the Giant God's Shoulder, I've been\nabsolutely astonished by the diversity of life here.[XENO:wait wait=key ][System:PageBreak ]So\nI decided I'd like to study its monsters.\nI've come here to photograph them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 90,
       "style": 126,
-      "name": "[XENO:type type=think ]A photo, huh? I haven't seen one since\nI saw one at Dunban-san's house...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]A photograph, huh?\nI haven't seen one since I visited Dunban-san's house[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 91,
@@ -468,32 +468,32 @@
     {
       "$id": 92,
       "style": 126,
-      "name": "Deinoses and Elucas.[XENO:wait wait=key ][System:PageBreak ]But, there's a problem. Whenever I face\none of the beasts, my legs start shaking...[XENO:wait wait=key ][System:PageBreak ]You guys look pretty strong, so I bet\nyou wouldn't know how that feels...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Deinos and Eluca.[XENO:wait wait=key ][System:PageBreak ]But when I actually come face to face with them,\nmy legs turn to jelly[XENO:line ][XENO:wait wait=key ][System:PageBreak ]You all look quite strong,\nso you probably don't have that problem[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 93,
       "style": 126,
-      "name": "Oh, hey...\nDo you know how to use a camera?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah, that's it[XENO:line ]\nHave you ever used a camera?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 94,
       "style": 126,
-      "name": "A camera? Well...\nI've never actually used one properly,\nbut I have tinkered with them a bit...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A camera?\nI've never actually used one[XENO:line ]\nBut I've handled them when doing repairs and such.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 95,
       "style": 126,
-      "name": "Right, right... Well, if that's the case, it's\nprobably safe to say you could learn?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see. In that case,\nyou ought to be able to use one.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 96,
       "style": 126,
-      "name": "Sure. I understand how it works,\ntheoretically, so I should be able to\nfigure out the handling.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes.\nI understand how they work,\nso I think I can.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 97,
       "style": 126,
-      "name": "Great!\nThen I hope you won't think it\ntoo forward, but...[XENO:wait wait=key ][System:PageBreak ]Would you mind taking the monsters'\nphotos in my place?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ]!\nIn that case, there's a favour I'd very much like to ask you.[XENO:wait wait=key ][System:PageBreak ]Would you mind\nphotographing some monsters\non my behalf?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 98,
@@ -503,7 +503,7 @@
     {
       "$id": 99,
       "style": 126,
-      "name": "That's all right!\nThe camera will respond to your desires\nand do the lion's share of the work.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't worry!\nI'm sure this camera\nwill rise to the occasion if you put your heart into it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 100,
@@ -513,47 +513,47 @@
     {
       "$id": 101,
       "style": 126,
-      "name": "OK! In that case, you'll be needing this...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's settled, then.\nFirst, let me give you the camera[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 102,
       "style": 126,
-      "name": "What I'm after is photos of two species\nof monster: the Glow Deinos and the\nDozy Eluca.[XENO:wait wait=key ][System:PageBreak ]For the Deinos, I'd really like you to get\na night shot. The critter itself should live\nsomewhere nearby.[XENO:wait wait=key ][System:PageBreak ]As for the Eluca, a daytime snap would be\nbest. They live up the slope towards the\nPurifying Falls from Shoulderstone Scree.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The two monsters I want you to photograph are\nGlow Deinos and Dozy Eluca.\nPlease take pictures of both.[XENO:wait wait=key ][System:PageBreak ]Please photograph Glow Deinos at night.\nYou should find them somewhere nearby.[XENO:wait wait=key ][System:PageBreak ]I'd like a daytime photograph of Dozy Eluca.\nThey should be at the top of the slope leading\nfrom Shoulderstone Scree towards Purifying Falls.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 103,
       "style": 126,
-      "name": "I figured it'd be a bit sudden...\nWell, I doubt I'll find anyone else to do it.\nSo give me a shout at a later time, OK?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm getting ahead of myself[XENO:line ]\nIt's not easy to find someone I can ask to do this[XENO:line ]\nI'd be delighted if you'd come talk to me again.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 104,
       "style": 126,
-      "name": "How is the hunt going? All well, I hope?\nIf you need the details again, I don't mind\ngiving you a quick reminder.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well? How's it going?\nIf you've forgotten, listen carefully and I'll tell you again.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 105,
       "style": 126,
-      "name": "What I'm after is photos of two species\nof monster: the Glow Deinos and the\nDozy Eluca.[XENO:wait wait=key ][System:PageBreak ]For the Deinos, I'd really like you to get\na night shot. The critter itself should live\nsomewhere nearby.[XENO:wait wait=key ][System:PageBreak ]As for the Eluca, a daytime snap would be\nbest. They live up the slope towards the\nPurifying Falls from Shoulderstone Scree.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The two monsters I want you to photograph are\nGlow Deinos and Dozy Eluca.\nPlease take pictures of both.[XENO:wait wait=key ][System:PageBreak ]Please photograph Glow Deinos at night.\nYou should find them somewhere nearby.[XENO:wait wait=key ][System:PageBreak ]I'd like a daytime photograph of Dozy Eluca.\nThey should be at the top of the slope leading\nfrom Shoulderstone Scree towards Purifying Falls.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 106,
       "style": 126,
-      "name": "Fingers crossed you get them in\na good light![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I look forward to seeing your photographs.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 107,
       "style": 126,
-      "name": "Thank you so much!\nThey're wonderful photos,\nI'm impressed![XENO:wait wait=key ][System:PageBreak ]It'll be a great asset to our ongoing\nsurvey of the Giant God's Shoulder.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you!\nThese are wonderful photographs.[XENO:wait wait=key ][System:PageBreak ]This should move my research on the Giant God's Shoulder forward.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 108,
       "style": 126,
-      "name": "Uhm... I've been unsure whether to say\nthis next part, but I think if I didn't, I'd\nnever forgive myself... So here goes...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've been wondering whether I should say this or not[XENO:line ]\nBut it would be rude not to ask.\nYes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 109,
       "style": 126,
-      "name": "[XENO:type type=anger ]Please let me study yourselves too some\nday![XENO:wait wait=key ][System:PageBreak ]Donate your bodies to science!\nIt would be for a good cause![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]I'd like to study you all someday too![XENO:wait wait=key ][System:PageBreak ]When that time comes, please feel free to\nshow me everything, without concealing a thing![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 110,
@@ -568,12 +568,12 @@
     {
       "$id": 112,
       "style": 126,
-      "name": "[XENO:type type=anger ]What? No! I don't have an ulterior motive,\nnor is it a 'crush'! Perish the thought![XENO:wait wait=key ][System:PageBreak ]If... If I had to call it anything, I'd call it...\n...That's it! I'd call it compassion![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Hm? No, no!\nI certainly have no ulterior motives or romantic feelings![System:PageBreak ]I-if I had to put a name to it[XENO:line ]\n[XENO:line ]Yes, it's sympathy![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 113,
       "style": 126,
-      "name": "[XENO:type type=anger ]And therefore! I thought I ought to\npresent her with a new ring! But I know\nnot how to make one![XENO:wait wait=key ][System:PageBreak ]And also, I cannot move from here!\nOn account of my duty to guard the\ntownsfolk![XENO:wait wait=key ][System:PageBreak ]And thusly, I must enlist your services to\nseek out someone who could make a ring\nfor me! I trust you will assist me?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]And so!\nI'd like to give her a ring as a present,\nbut I can't make a ring myself![XENO:wait wait=key ][System:PageBreak ]What's more, I can't leave this spot!\nIt's my duty to protect the people of this town![XENO:wait wait=key ][System:PageBreak ]So, you lot! I'd like you to find someone\nwho can make the ring for me!\nWell? Will you do it?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 114,
@@ -583,22 +583,22 @@
     {
       "$id": 115,
       "style": 126,
-      "name": "[XENO:type type=anger ]Yes! I knew you would understand!\nReturn with a ring and I might just sing![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Oh! You understand, then?\nFind someone who can make a ring\nand bring it back to me! I'm counting on you![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 116,
       "style": 126,
-      "name": "[XENO:type type=anger ]What do you mean, 'no'?!\nWell, do come back when you\nfeel like saying 'yes' instead![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]What a calamity!\nTo think you'd turn down my request!\nCome back if you change your mind![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 117,
       "style": 126,
-      "name": "[XENO:type type=anger ]Find someone who can make a ring,\nthen make a ring and bring it to me![XENO:wait wait=key ][System:PageBreak ]I'll be standing guard right here!\nI'm begging you, this is important![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Find someone who can make a ring\nand have them make one![XENO:wait wait=key ][System:PageBreak ]I'll be standing guard here!\nI'm counting on you, so don't forget![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 118,
       "style": 126,
-      "name": "[XENO:type type=anger ]Oh! The ring is ready?!\nWhat superb make it is![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Oh! The ring is finished!\nWhat splendid craftsmanship![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 119,
@@ -618,12 +618,12 @@
     {
       "$id": 122,
       "style": 126,
-      "name": "Hmph. You're after a ring, are you?\nI imagine I have it in me to make a ring,\nno worries. But...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm, you want a ring?\nI can certainly do that sort of metalwork,\nbut[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 123,
       "style": 126,
-      "name": "Can it really be true? That oaf Amleto\nwants to give it to Lady Winia?[XENO:wait wait=key ][System:PageBreak ]I'm really not a big fan of his\nhotheadedness... Mind telling me\nthe whole story?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What! That Amleto is going to give it\nto Winia-shi?![XENO:wait wait=key ][System:PageBreak ]I'm not especially fond of him.\nHe's such an overbearing fellow[XENO:line ]\nMight I ask what this is all about?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 124,
@@ -633,12 +633,12 @@
     {
       "$id": 125,
       "style": 126,
-      "name": "Ah, I see... He saw Lady Winia feeling\ndown, and decided to cheer her up...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see.\nTo cheer up Winia-shi, who's been feeling down[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 126,
       "style": 126,
-      "name": "Mgh... I'm really not sure about this,\nbut if it's for Lady Winia's sake...\nSo be it. I'll craft him the ring.[XENO:wait wait=key ][System:PageBreak ]Rumour has it that Lady Winia lost her\nhusband coming to this settlement...\nShe really does seem lonely sometimes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmmm, I'm rather torn,\nbut if it's for Winia-shi, I suppose I have little choice.\nI'll make the ring.[XENO:wait wait=key ][System:PageBreak ]I hear Winia-shi lost her husband\non the way to this town[XENO:line ]\nShe still looks lonely from time to time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 127,
@@ -658,17 +658,17 @@
     {
       "$id": 130,
       "style": 126,
-      "name": "There you are. Here's the ring\nyou asked for.[XENO:wait wait=key ][System:PageBreak ]I still think the whole thing is a bit strange,\nbut do go ahead and give it to Amleto.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here you are.\nThe ring you requested.[XENO:wait wait=key ][System:PageBreak ]I still have some misgivings about this,\nbut please give it to Amleto.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 131,
       "style": 126,
-      "name": "I still think the whole thing is a bit strange,\nbut if it'll make Lady Winia happy...[XENO:wait wait=key ][System:PageBreak ]Well, no matter. Go ahead and deliver\nthat ring to Amleto.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm still not entirely happy about this,\nbut it's for Winia-shi[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Please\ngive the ring to Amleto.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 132,
       "style": 126,
-      "name": "Um... Forgive my rudeness.\nDo you know Amleto-kun and Kurt-san?[XENO:wait wait=key ][System:PageBreak ]Actually, I heard\nthe two of them went\nto Zekr Marga Quarry.[XENO:wait wait=key ][System:PageBreak ]Quite some time has passed since then,\nbut they don't seem to have returned...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Excuse me[XENO:line ]I'm sorry to bother you.\nDo you happen to know\nAmleto-kun and Kurt-san?[XENO:wait wait=key ][System:PageBreak ]Actually[XENO:line ]\nI heard that the two of them\nwent to Zekr Marga Quarry[XENO:line ][XENO:wait wait=key ][System:PageBreak ]It's been quite some time since then,\nand they still don't seem to have returned[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 133,
@@ -688,7 +688,7 @@
     {
       "$id": 136,
       "style": 126,
-      "name": "I hope it's just baseless worry on my part...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I do hope I'm worrying over nothing[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 137,
@@ -698,7 +698,7 @@
     {
       "$id": 138,
       "style": 126,
-      "name": "I don't know why the two of them would\nneed to go to Zekr Marga Quarry...[XENO:wait wait=key ][System:PageBreak ]Whatever it was, though, I don't want you\nto blindly follow them into danger either...[XENO:wait wait=key ][System:PageBreak ]Am I... Am I being selfish here...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't know why the two of them\nwent to Zekr Marga Quarry[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Even so[XENO:line ]\nI wish they wouldn't go\nthrowing themselves into danger so recklessly[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Is it selfish of me[XENO:line ]\nto feel that way?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 139,
@@ -708,7 +708,7 @@
     {
       "$id": 140,
       "style": 126,
-      "name": "Both of them have been dear friends\nto me, and I don't think I could bear\nlosing them as well.[XENO:wait wait=key ][System:PageBreak ]My husband liked to tell me...\n'Winia,' he'd say, 'High Entia or Homs,\nnone of us can live by our lonesome...'[XENO:wait wait=key ][System:PageBreak ]...I hope never to have to say goodbye\nto anyone else ever again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ]\nPerhaps I've been the one\ncausing them to worry[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]My husband often used to say that,\nwhether Homs or High Entia[XENO:line ]\nno one can live all alone[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Just once more,\nI'd like to try living for someone else[XENO:line ]\nthe way they do[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 141,
@@ -718,12 +718,12 @@
     {
       "$id": 142,
       "style": 126,
-      "name": "[XENO:type type=anger ]Oh! You folk!\nNever expected to meet you here![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Oh! It's you!\nI never expected to run into you here![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 143,
       "style": 126,
-      "name": "[XENO:type type=anger ]Me? Of course! I came\nto collect High Ether Crystals![XENO:wait wait=key ][System:PageBreak ]I heard they could help us\nfight the Fogbeasts! I intend\nto have my weapon modified too![XENO:wait wait=key ][System:PageBreak ]That Kurt seems to have the same idea,\nbut a would-be intellectual like him\nwill just end up their food if he fights![XENO:wait wait=key ][System:PageBreak ]To protect Winia-san from those\nmonsters... I will become her sword![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Me?\nI've come to gather High Ether Crystals, of course![XENO:wait wait=key ][System:PageBreak ]I heard they could help us fight the Fogbeasts!\nI intend to have my weapon modified too![XENO:wait wait=key ][System:PageBreak ]Kurt seems to have the same idea, but[XENO:line ]\nif that would-be intellectual tried fighting them,\nhe'd just be their next meal![XENO:wait wait=key ][System:PageBreak ]To protect Winia-san\nfrom those monsters[XENO:line ]!\nI shall! Become her sword[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 144,
@@ -733,27 +733,27 @@
     {
       "$id": 145,
       "style": 126,
-      "name": "[XENO:type type=anger ]I return presently!\nThere's no need to fear, Ms Winia!\nI shall be with you forthwith!!![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]I'll return at once!\nI'm coming, Winia-saaaan!![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 146,
       "style": 126,
-      "name": "Huh. It's you. Some coincidence,\nrunning into you out here...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm, it's you.\nWhat a coincidence meeting you here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 147,
       "style": 126,
-      "name": "Myself? Well, it's as you can see.\nI'm harvesting High Ether Crystals.[XENO:wait wait=key ][System:PageBreak ]I know you've incorporated the crystals\ninto your weapon, but I think they can also\nmake for powerful armour.[XENO:wait wait=key ][System:PageBreak ]Amleto's got it into his head that he'll\nmake himself a weapon, but the oaf can't\nsee the bigger picture.[XENO:wait wait=key ][System:PageBreak ]To keep Lady Winia safe, surely the key\nis to prioritise defensive measures. And\nthat's exactly why I...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Me? As you can see,\nI'm mining High Ether Crystals.[XENO:wait wait=key ][System:PageBreak ]You incorporated them into your weapons,\nbut with the right craftsmanship, they could make effective armour too.[XENO:wait wait=key ][System:PageBreak ]Amleto was all fired up about making a weapon,\nbut he fails to see the bigger picture.[XENO:wait wait=key ][System:PageBreak ]If we have Winia-shi's safety in mind,\nour priority should be making something to protect her.\nWhich is why I[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 148,
       "style": 126,
-      "name": "...Huh? Lady Winia asked you to search\nfor me? Really...?[XENO:wait wait=key ][System:PageBreak ]Seems my rash behaviour has caused\nher no small amount of anguish...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Pardon? Winia-shi\nhas asked you to look for me[XENO:line ]?[XENO:wait wait=key ][System:PageBreak ]Good heavens[XENO:line ]To think my rash actions\nhave caused Winia-shi such distress[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 149,
       "style": 126,
-      "name": "I'll be returning presently.\nMust waste no time in putting\nher mind at ease...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll hurry back.\nI must set Winia-shi's mind at ease as soon as possible[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 150,
@@ -763,7 +763,7 @@
     {
       "$id": 151,
       "style": 126,
-      "name": "Monsters and animals alike have\ntraits peculiar to their habitat.[XENO:wait wait=key ][System:PageBreak ]I used to research monster ecosystems\nback in Eryth Sea, so I thought I knew a\nlot...[XENO:wait wait=key ][System:PageBreak ]But the organisms on the Giant God's Shoulder\nare so different. I'm basically having to\nstart with a blank slate...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Like all creatures,\nmonsters have particular traits depending on where they live.[XENO:wait wait=key ][System:PageBreak ]I used to study the ecology of monsters\nin Eryth Sea, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]The Giant God's Shoulder has quite a different ecosystem.\nIt seems I'll have to study it bit by bit.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 152,
@@ -773,12 +773,12 @@
     {
       "$id": 153,
       "style": 126,
-      "name": "After I left home,\nI got so busy with work\nthat I rarely saw my family.[XENO:wait wait=key ][System:PageBreak ]I just happened to be back\nin the Imperial Capital then, so I\nwasn't separated from my younger brother.[XENO:wait wait=key ][System:PageBreak ]Thinking of it like that, perhaps our current\nsituation is a blessing in disguise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "After I left home, I was so busy with my work\nthat I rarely saw my family.[XENO:wait wait=key ][System:PageBreak ]By chance, I'd returned to the imperial capital that day,\nso my younger brother and I weren't separated.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]When I think of it that way,\nI suppose our current situation is a small mercy amidst all the misfortune.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 154,
       "style": 126,
-      "name": "I've heard the news. If the rift continues\nto expand, its reach could very well\nextend beyond the Giant God's Shoulder.[XENO:wait wait=key ][System:PageBreak ]The Fog King must be dealt with.\nYou will be the ones to end this all,\nI'm sure of it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've heard. If the rift keeps spreading,\nit's likely to affect areas beyond the Giant God's Shoulder.[XENO:wait wait=key ][System:PageBreak ]Please, defeat the Fog King[XENO:line ]\nI believe you can do it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 155,
@@ -788,7 +788,7 @@
     {
       "$id": 156,
       "style": 126,
-      "name": "[XENO:type type=anger ]You lot! Do you know Winia-san? She's\nthe Homs woman who looks after the Armu![XENO:wait wait=key ][System:PageBreak ]I'd noticed her back in the Imperial\nCapital, but she's clearly been\ngloomy since coming to Gran Dell![XENO:wait wait=key ][System:PageBreak ]It pains my heart to see her like that,\nso I want to do something for her![XENO:wait wait=key ][System:PageBreak ]Hmm? No, no! This is\nabsolutely nothing romantic![XENO:wait wait=key ][System:PageBreak ]If I had to put it into words... Yes, empathy![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]You lot! Do you know Winia-san?\nShe's the Homs woman who looks after the Armu![XENO:wait wait=key ][System:PageBreak ]I've been concerned about her since our days in the Imperial Capital,\nbut she's been visibly down since coming to Gran Dell![XENO:wait wait=key ][System:PageBreak ]It breaks my heart to see her like this!\nI want to do something for her![XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hm? No, no!\nThis is absolutely nothing romantic![XENO:wait wait=key ][System:PageBreak ]If I had to put it into words[XENO:line ]\n[XENO:line ]Yes, empathy![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 157,
@@ -798,7 +798,7 @@
     {
       "$id": 158,
       "style": 126,
-      "name": "[XENO:type type=anger ]To think the Armu would turn\ninto Fogbeasts! Even I, Amleto,\ncouldn't have foreseen it![XENO:wait wait=key ][System:PageBreak ]But I'm glad above all that\nWinia-san is safe! It was worth\nguarding her day after day![XENO:wait wait=key ][System:PageBreak ]Hmm? No, no!\nIt's not ulterior\nmotives or love![XENO:wait wait=key ][System:PageBreak ]If I had to put it into words...\nYes, part of my duties as a guard![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]To think the Armu would turn into Fogbeasts!\nEven I, Amleto, couldn't have foreseen it![XENO:wait wait=key ][System:PageBreak ]Still, thank goodness Winia-san is safe!\nAll those days guarding her were worth it![XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hm? No, no!\nI've no ulterior motives or romantic feelings![XENO:wait wait=key ][System:PageBreak ]If I had to put it into words[XENO:line ]\n[XENO:line ]Yes, part of my duties as a guard![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 159,
@@ -808,17 +808,17 @@
     {
       "$id": 160,
       "style": 126,
-      "name": "[XENO:type type=anger ]I gave Winia-san the ring,\nbut I've never seen\nher wearing it![XENO:wait wait=key ][System:PageBreak ]Perhaps she's afraid of losing a ring again![XENO:wait wait=key ][System:PageBreak ]When wearing a ring,\nit could fall off\nand get lost at any time![XENO:wait wait=key ][System:PageBreak ]It's proof that she treasures\nthe ring I gave her![XENO:wait wait=key ][System:PageBreak ]Honestly...\nWhat a touching\nwoman Winia-san is![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]I gave Winia-san the ring, but\nI haven't seen her wearing it yet![XENO:wait wait=key ][System:PageBreak ][XENO:line ]Perhaps she's afraid\nof losing a ring again![XENO:wait wait=key ][System:PageBreak ]If she's wearing it, it might slip off somehow\nand get lost, after all![XENO:wait wait=key ][System:PageBreak ]It's proof that she treasures\nthe ring I gave her![XENO:wait wait=key ][System:PageBreak ]Honestly[XENO:line ]\nIsn't Winia-san just the sweetest woman![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 161,
       "style": 126,
-      "name": "[XENO:type type=anger ]Well! Fancy meeting you here![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Oh! It's you!\nI never expected to run into you here![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 162,
       "style": 126,
-      "name": "[XENO:type type=anger ]Me? Of course! I came\nto collect High Ether Crystals![XENO:wait wait=key ][System:PageBreak ]I heard they could help us\nfight the Fogbeasts! I intend\nto have my weapon modified too![XENO:wait wait=key ][System:PageBreak ]That Kurt seems to have the same idea,\nbut a would-be intellectual like him\nwill just end up their food if he fights![XENO:wait wait=key ][System:PageBreak ]But there's no need to worry!\nI'll protect Winia-san![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Me?\nI've come to gather High Ether Crystals, of course![XENO:wait wait=key ][System:PageBreak ]I heard they could help us fight the Fogbeasts!\nI intend to have my weapon modified too![XENO:wait wait=key ][System:PageBreak ]Kurt seems to have the same idea, but[XENO:line ]\nif that would-be intellectual tried fighting them,\nhe'd just be their next meal![XENO:wait wait=key ][System:PageBreak ]But there's no need to worry!\nI'll protect Winia-san![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 163,
@@ -828,12 +828,12 @@
     {
       "$id": 164,
       "style": 126,
-      "name": "[XENO:type type=anger ]Winia-san has regained some\nof her cheer lately, but she\nneeds time to recover fully![XENO:wait wait=key ][System:PageBreak ]I intend to do all I can\nto ease her heart even a little![XENO:wait wait=key ][System:PageBreak ]Hmm? No, no! This is\nabsolutely not ulterior\nmotives or love![XENO:wait wait=key ][System:PageBreak ]If I had to put it into\nwords... Yes, concern![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Winia-san's been looking happier lately,\nbut she'll need time to recover completely![XENO:wait wait=key ][System:PageBreak ]I intend to do whatever I can\nto ease her burden, even a little![XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hm? No, no!\nI've certainly no ulterior motives or romantic feelings![XENO:wait wait=key ][System:PageBreak ]If I had to put a name to it[XENO:line ]\nYes, it's concern![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 165,
       "style": 126,
-      "name": "[XENO:type type=anger ]You never know when disaster's going\nto strike! And we've seen it happen once\nbefore - yes, indeed![XENO:wait wait=key ][System:PageBreak ]I need to be stationed here so that I can\nrun to her aid when the need arises![XENO:wait wait=key ][System:PageBreak ]Hmm? No, no no! There is nothing\ncreepy about this in the slightest![XENO:wait wait=key ][System:PageBreak ]I am her knight in shining armour,\nnothing more than that![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Another emergency like the other day's\ncould happen at any moment, after all![XENO:wait wait=key ][System:PageBreak ]I'm standing by here\nso I can rush to her aid whenever I need to![XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hm? No, no!\nI've certainly no ulterior motives or romantic feelings![XENO:wait wait=key ][System:PageBreak ]If I had to put a name to it[XENO:line ]\nYes, it's guard duty![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 166,
@@ -853,12 +853,12 @@
     {
       "$id": 169,
       "style": 126,
-      "name": "It so happened I was in the capital\nbefore I came to Gran Dell.[XENO:wait wait=key ][System:PageBreak ]Since the day the Fog King attacked,\nit's been one tragedy after another...[XENO:wait wait=key ][System:PageBreak ]It's got me feeling fragile, like I might fall\nto pieces at the slightest provocation...[XENO:wait wait=key ][System:PageBreak ]Thankfully, being around the Armus\ngives me a little solace.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Before coming to Gran Dell,\nI was living in the imperial capital for personal reasons.[XENO:wait wait=key ][System:PageBreak ]Ever since the day the Fog King appeared there,\nit's been one sad thing after another[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Even the smallest thing\ncan almost break my spirit these days[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But when I watch the Armu[XENO:line ]\nI feel a little better, deep down.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 170,
       "style": 126,
-      "name": "I'd never looked after an Armu in my life\nbefore I came here. It's been an uphill\nbattle, to say the least...[XENO:wait wait=key ][System:PageBreak ]But I'm starting to get to know the ropes\nnow, I think. And it's unimaginably cute\nwhen they nuzzle up to you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'd never looked after Armu before coming here,\nso it was difficult at first, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm slowly getting used to it now[XENO:line ]\nThey're so cute when they grow fond of you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 171,
@@ -873,17 +873,17 @@
     {
       "$id": 173,
       "style": 126,
-      "name": "One moment the Armus were docile,\nand the next they started tearing up\nthe place...[XENO:wait wait=key ][System:PageBreak ]There was nothing we could do. Nothing...[XENO:wait wait=key ][System:PageBreak ]I...\nI can't take this any more...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Armu[XENO:line ]\nThey suddenly went wild[XENO:line ][XENO:wait wait=key ][System:PageBreak ]There was nothing we could do[XENO:line ]\nHow could something like this...?[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Ah[XENO:line ]\nIt's just too cruel[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 174,
       "style": 126,
-      "name": "I don't remember clearly\nbecause of the confusion,\nbut someone saved me.[XENO:wait wait=key ][System:PageBreak ]But the Armu that\nturned into Fogbeasts\nwon't ever come back...[XENO:wait wait=key ][System:PageBreak ]When I think of Leafa-chan grieving\nand the Armu that died, my heart\nfeels like it's being crushed...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everything was in such confusion that I can't remember clearly,\nbut someone came to my rescue[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But the Armu that turned into Fogbeasts\nwill never[XENO:line ]Come back[XENO:line ][XENO:wait wait=key ][System:PageBreak ]When I think of Leafa-chan grieving\nand the Armu that died[XENO:line ]\nmy heart aches[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 175,
       "style": 126,
-      "name": "Losing the Armu she\nloved must be so\npainful for Leafa-chan.[XENO:wait wait=key ][System:PageBreak ]Yet Leafa-chan forces herself\nto act cheerful in front of us.[XENO:wait wait=key ][System:PageBreak ]Seeing her like that\nmakes me think this is\nno time for me to grieve.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Leafa-chan must be hurting terribly\nafter losing her beloved Armu, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Leafa-chan\nforces herself to act cheerful in front of us.[XENO:wait wait=key ][System:PageBreak ]When I see her do that[XENO:line ]\nI feel I can't just sit here grieving.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 176,
@@ -893,27 +893,27 @@
     {
       "$id": 177,
       "style": 126,
-      "name": "Sometimes I wonder... Why me?\nWhy was I the one allowed to survive?[XENO:wait wait=key ][System:PageBreak ]...But here I am, alive. And being a survivor,\nI must live on, for the sake of the fallen.[XENO:wait wait=key ][System:PageBreak ]'You can't give up here,' I keep telling\nmyself. 'You have to keep on fighting...'[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sometimes I find myself wondering\nwhy I was the one who survived[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]But since I've survived,\nI must live out my life for everyone who didn't[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I can always give up later,\n[XENO:line ]or so I keep telling myself.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 178,
       "style": 126,
-      "name": "Pardon? The ring?\nYes, I usually don't have it on.[XENO:wait wait=key ][System:PageBreak ]Don't get me wrong, I think it's very\npretty, but I've always been very bad\nwith rings.[XENO:wait wait=key ][System:PageBreak ]If I wore it, it would just remind me of\nthe ring I lost on my journey here...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Oh? The ring?\nYes, I don't normally wear it.[XENO:wait wait=key ][System:PageBreak ]I do think it's a beautiful ring,\nbut I've never been comfortable wearing rings[XENO:line ][XENO:wait wait=key ][System:PageBreak ]And it brings back memories of my old ring,\nwhich I lost on the way here[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 179,
       "style": 126,
-      "name": "\"High Entia or Homs, none of us can live\nby our lonesome...\"[XENO:wait wait=key ][System:PageBreak ]The words of my late husband have\nnever rung so true...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Whether Homs or High Entia[XENO:line ]\nNo one can live all alone[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Lately, I feel like I've finally understood\nwhat my husband meant[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 180,
       "style": 126,
-      "name": "I wonder if Amleto-kun\nand Kurt-san get along very well?[XENO:wait wait=key ][System:PageBreak ]I never see them together,\nbut they always seem to be\ntaking on the same things.[XENO:wait wait=key ][System:PageBreak ]Perhaps they're\ngood rivals.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I wonder if Amleto-kun and Kurt-san\nget along very well[XENO:line ]?[XENO:wait wait=key ][System:PageBreak ]I don't actually see the two of them together,\nbut they always seem to be taking on the same challenges[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Perhaps[XENO:line ]\nThey're friendly rivals[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 181,
       "style": 126,
-      "name": "Oh yeah, what did you think of my little\nmasterpiece, the Reinforced Ether Pick?\nHave you given her a swing yet?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come to think of it, my masterpiece[XENO:line ]\nHow's the Reinforced Ether Pick? Have you tried it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 182,
@@ -923,27 +923,27 @@
     {
       "$id": 183,
       "style": 126,
-      "name": "Wait, really? Wow. So, you like it?\nFeels like you've got a little piece of\nhistory in your hands, right?[XENO:wait wait=key ][System:PageBreak ]Don't be shy with her.\nSwing it like you mean it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Really? How was it?\nGot your hands on some great stuff, right?[XENO:wait wait=key ][System:PageBreak ]A tool's only worth something if it does its job,\nso keep putting it to work, all right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 184,
       "style": 126,
-      "name": "Wait, really?\nThen what was even the point?\nAll that treasure going to waste...[XENO:wait wait=key ][System:PageBreak ]Even Gran Dell has its share of ether\ndeposits. Try chipping away at some of\nthose at least, if you can spare a mo'.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Really? What a waste.\nIt's no good if you're just going to let it sit there.[XENO:wait wait=key ][System:PageBreak ]There are ether deposits here in Gran Dell,\nso give it a go sometime.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 185,
       "style": 126,
-      "name": "Heya. How goes it?\nThanks again for finding me that catalyst.[XENO:wait wait=key ][System:PageBreak ]...Me? Everything's hunky dory here.\nEspecially after all the trouble you went\nto for my sake.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh? How's it going?\nThanks for bringing me the catalyst.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Me?\nThings are going smoothly thanks to you. You really helped me out.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 186,
       "style": 126,
-      "name": "You know, at the end of the day, I think\nit's a tool's hardness that's what sets it\napart from the rest.[XENO:wait wait=key ][System:PageBreak ]After all the positive feedback I got,\nI feel like it was all worthwhile making\nthe thing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well, when all's said and done,\ndurable tools really are important![XENO:wait wait=key ][System:PageBreak ]Hearing what people think after using them\nmakes me feel it was worth making them.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 187,
       "style": 126,
-      "name": "Oh yeah, how are you doing with my little\nmasterpiece, the Reinforced Ether Pick?\nHave you got much use out of her yet?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come to think of it, my masterpiece[XENO:line ]\nHow's the Reinforced Ether Pick? Is it coming in handy?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 188,
@@ -953,67 +953,67 @@
     {
       "$id": 189,
       "style": 126,
-      "name": "Wait, really? Wow. So, you like it?\nFeels like you've got a little piece of\nhistory in your hands, right?[XENO:wait wait=key ][System:PageBreak ]If it's helping you even a little with taking\ndown the Fog King, that's good enough\nfor me![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Really? How was it?\nGot your hands on some great stuff, right?[XENO:wait wait=key ][System:PageBreak ]If it helps you defeat the Fog King at all,\nI'll have something to brag about too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 190,
       "style": 126,
-      "name": "Wait, really?\nThen what was even the point?\nAll that treasure going to waste...[XENO:wait wait=key ][System:PageBreak ]You really should try it out before you\ngo off fighting the Fog King...[XENO:wait wait=key ][System:PageBreak ]Even Gran Dell has its share of ether\ndeposits. Try chipping away at some of\nthose at least, if you can spare a mo'.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Really? What a waste.\nIt's no good if you're just going to let it sit there.[XENO:wait wait=key ][System:PageBreak ]If you're off to defeat the Fog King,\nwouldn't it be worth giving it a try at least once?[XENO:wait wait=key ][System:PageBreak ]There are ether deposits here in Gran Dell,\nso give it a go sometime.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 191,
       "style": 126,
-      "name": "Have you been acquainted with\nLady Winia? She's a Homs who fled\nhere from Achamoth.[XENO:wait wait=key ][System:PageBreak ]I was very worried for her when we\nfirst arrived in Gran Dell. She was\nbroken, physically and spiritually.[XENO:wait wait=key ][System:PageBreak ]She devotes herself to looking after the\nArmus these days, and she tries to put on\na brave face, but I can tell...[XENO:wait wait=key ][System:PageBreak ]Sometimes there's this most vulnerable\nlook in her eyes. And I find it really rather\ncompelling...[XENO:wait wait=key ][System:PageBreak ]...Pardon? Ah, err, sorry, perhaps that\nwas a bad turn of phrase.[XENO:wait wait=key ][System:PageBreak ]I just want to look after her, all right?\nMake sure she's safe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Do you know Winia-shi?\nShe's a Homs woman who fled Achamoth.[XENO:wait wait=key ][System:PageBreak ]Just after she arrived in Gran Dell,\nshe was in poor shape, both physically and mentally, which worried me[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Now she devotes herself to caring for the Armu.\nAt first glance, everything seems fine, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm greatly intrigued by the melancholy expression\nthat sometimes comes over Winia-shi's face.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Pardon? No, no.\nThere's no deeper meaning to it.\nPlease don't misunderstand.[XENO:wait wait=key ][System:PageBreak ]I'm merely\nkeeping an eye on Winia-shi.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 192,
       "style": 126,
-      "name": "Looks like that Amleto fool's taken\na liking to Lady Winia.[XENO:wait wait=key ][System:PageBreak ]I confronted him about it and he insisted\nthat it wasn't the case, but I can read him\nlike a book.[XENO:wait wait=key ][System:PageBreak ]It's plain as day from his behaviour.\nWhy is he trying to hide it? It's just\nbizarre...[XENO:wait wait=key ][System:PageBreak ]You see that platform? I often see Lady\nWinia out by the lake from there.[XENO:wait wait=key ][System:PageBreak ]And every time she's out there,\nAmleto shows up on the opposite\nshore. Without fail.[XENO:wait wait=key ][System:PageBreak ]Now is that not a man stricken\nby the disease of love?[XENO:wait wait=key ][System:PageBreak ]...Pardon? Is he my rival?\nPfft! Surely you jest![XENO:wait wait=key ][System:PageBreak ]I have only the noblest of intentions, and\nthat's to ensure Lady Winia's welfare.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That fellow Amleto appears to have feelings\nfor Winia-shi.[XENO:wait wait=key ][System:PageBreak ]When I pointed it out to Amleto himself,\nhe adamantly denied it[XENO:line ][XENO:wait wait=key ][System:PageBreak ]His behaviour makes the truth perfectly clear.\nI find it difficult to understand why he won't admit it.[XENO:wait wait=key ][System:PageBreak ]I often see Winia-shi at the pond\nvisible from the landing over there[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Whenever Winia-shi visits the pond,\nthat fellow Amleto appears on the opposite bank.[XENO:wait wait=key ][System:PageBreak ]If that isn't romantic affection,\nwhat on earth could it be...?[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Pardon? No, no.\nRomantic rivals? Perish the thought.[XENO:wait wait=key ][System:PageBreak ]I'm purely\nconcerned for Winia-shi's welfare[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 193,
       "style": 126,
-      "name": "What a tragedy, to lose so many\nArmus in that commotion...[XENO:wait wait=key ][System:PageBreak ]Looks like even the beasts Lady Winia\nhad been keeping are gone.[XENO:wait wait=key ][System:PageBreak ]It gnaws at me, thinking of the despair\nshe must be feeling right now. Isn't there\nanything I can do to help...?[XENO:wait wait=key ][System:PageBreak ]...Pardon? Are you insinuating that my\nactions are not motivated by the purest\nof intent?[XENO:wait wait=key ][System:PageBreak ]Well, I'm sorry to disappoint you, but it's\nsimply in my nature to attend to those in\nneed. Namely, Lady Winia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In the recent commotion,\nwe lost nearly all the Armu we'd been raising.[XENO:wait wait=key ][System:PageBreak ]It seems the Armu Winia-shi doted on\nwere no exception[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm terribly concerned about how dejected she's become.\nIf only there were something I could do[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Pardon? No, no.\nI have no other intentions. Please don't misunderstand.[XENO:wait wait=key ][System:PageBreak ]I'm merely\nconcerned for Winia-shi.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 194,
       "style": 126,
-      "name": "I hear Amleto gave Lady Winia that ring.[XENO:wait wait=key ][System:PageBreak ]Which would be fine, but...I happened\nto notice that she hasn't worn it yet.\nNot even once. Which is worrying.[XENO:wait wait=key ][System:PageBreak ]My craftsmanship was flawless,\nI'm sure of it, so... Wait. Don't tell me...\nWas it the size...?![XENO:wait wait=key ][System:PageBreak ]...No, no, no. Come on, Kurt, you're\noverthinking it now. Amleto probably\nbungled up the way he presented it.[XENO:wait wait=key ][System:PageBreak ]All I want is for Lady Winia to be happy.\nIs that too much to ask...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hear Amleto gave the ring\nto Winia-shi.[XENO:wait wait=key ][System:PageBreak ]However[XENO:line ]\nIt concerns me that I haven't yet seen\nWinia-shi wearing it.[XENO:wait wait=key ][System:PageBreak ]I believe my workmanship was impeccable.\nSurely the size couldn't be wrong...?[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]No, I suspect the problem\nwas the way Amleto presented it to her.[XENO:wait wait=key ][System:PageBreak ]I'd be satisfied if Winia-shi's sorrow could be eased,\nif only for a little while, or even a moment.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 195,
       "style": 126,
-      "name": "I strongly suspect that Amleto's got\nthe wrong end of the stick about me\nand Lady Winia.[XENO:wait wait=key ][System:PageBreak ]He's got some nerve accusing me of\nhaving a romantic interest when he\ncan't even own up to it himself![XENO:wait wait=key ][System:PageBreak ]What? Ugh, don't lump me together\nwith the likes of him![XENO:wait wait=key ][System:PageBreak ]Unlike that oaf, I'm only thinking about\nwhat's best for Lady Winia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't shake the feeling that Amleto has\nthe wrong idea about me and Winia-shi.[XENO:wait wait=key ][System:PageBreak ]He accuses me of having feelings for Winia-shi,\nconveniently overlooking his own behaviour[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Pardon?\nPlease don't lump me together with that fellow.[XENO:wait wait=key ][System:PageBreak ]Whatever he may feel, I'm merely\nconcerned for Winia-shi's well-being.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 196,
       "style": 126,
-      "name": "Hello again! Fancy meeting you here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm, it's you.\nWhat a coincidence meeting you here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 197,
       "style": 126,
-      "name": "Me? Well, why else would I be here?\nI'm here to excavate some High Ether\nCrystals, that's what.[XENO:wait wait=key ][System:PageBreak ]You've used ether crystals to enhance\nyour weapon, but with a bit of handiwork\nthey could make an effective shield.[XENO:wait wait=key ][System:PageBreak ]Amleto's been banging on about making\narms too, but he isn't seeing the bigger\npicture at all.[XENO:wait wait=key ][System:PageBreak ]But fear not!\nLady Winia will be safe under my aegis,\nI guarantee you that![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Me? As you can see,\nI'm mining High Ether Crystals.[XENO:wait wait=key ][System:PageBreak ]You incorporated them into your weapons,\nbut with the right craftsmanship, they could make effective armour too.[XENO:wait wait=key ][System:PageBreak ]Amleto was all fired up about making a weapon,\nbut he fails to see the bigger picture.[XENO:wait wait=key ][System:PageBreak ]But rest assured[XENO:line ]\nI'll see to it that Winia-shi is safe.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 198,
       "style": 126,
-      "name": "Thank you for delivering that\nmessage from Lady Winia.[XENO:wait wait=key ][System:PageBreak ]I hurried back to Gran Dell after that\nand apologised to her deeply for my\nthoughtless behaviour.[XENO:wait wait=key ][System:PageBreak ]I'll try not to trouble her from now on,\nand try to think more carefully about\nmy actions...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you very much\nfor bringing me Winia-shi's message the other day.[XENO:wait wait=key ][System:PageBreak ]I hurried back to Gran Dell afterwards\nand apologised to her for my rash actions.[XENO:wait wait=key ][System:PageBreak ]From now on, I intend to watch my words and deeds\nso I don't cause Winia-shi any unnecessary distress.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 199,
       "style": 126,
-      "name": "Lady Winia seems to be on her way to\nrecovery, but it'll be some time before\nshe's back to her old self.[XENO:wait wait=key ][System:PageBreak ]I know I haven't been much help lately, but\nI'd like to do something to help her out...[XENO:wait wait=key ][System:PageBreak ]That is, just as long as it doesn't\ninvolve you-know-who.[XENO:wait wait=key ][System:PageBreak ]...Sorry? Jealous? What have I got to be\njealous about Amleto for?[XENO:wait wait=key ][System:PageBreak ]I just want to make sure that Lady Winia\nhas everything she needs to recuperate![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Winia-shi has been showing signs of recovery lately,\nbut she'll probably need a little more time to be herself again.[XENO:wait wait=key ][System:PageBreak ]Modest though my abilities may be,\nI intend to do whatever I can to help.[XENO:wait wait=key ][System:PageBreak ]I can't leave it all\nto that fellow Amleto, after all[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Pardon? No, no.\nJealous? Perish the thought.[XENO:wait wait=key ][System:PageBreak ]I'm purely\nconcerned for Winia-shi's welfare[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 200,
       "style": 126,
-      "name": "What with the Fogbeast incident the\nother day, it's clear that we can't fully\nensure Lady Winia's safety right now.[XENO:wait wait=key ][System:PageBreak ]I have to be prepared to rush to her side\nat the slightest notice...[XENO:wait wait=key ][System:PageBreak ]Excuse me? How does what I just\nsaid and unrequited love have literally\nanything do with each other?[XENO:wait wait=key ][System:PageBreak ]Is it so wrong to worry about someone's\nwelfare and being their shoulder to\nlean on in a time of need?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Just as with the Fogbeasts the other day,\nWinia-shi could find herself in danger at any time.[XENO:wait wait=key ][System:PageBreak ]I must be ready\nto rush to her aid at a moment's notice[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Pardon? No, no.\nHow does that suggest romantic affection?\nPlease don't misunderstand.[XENO:wait wait=key ][System:PageBreak ]I'm purely concerned for her welfare[XENO:line ]\nI was merely outlining my plans for emergencies.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 201,
       "style": 126,
-      "name": "Er... Come again? Lady Winia thought\nthat Amleto and I look like good pals?\nHaha, very funny.[XENO:wait wait=key ][System:PageBreak ]What on Giant God's Shoulder led her\nto believe such nonsense?[XENO:wait wait=key ][System:PageBreak ]The very idea that it should bring\na smile to her face... It just...doesn't\nmake any sense![XENO:wait wait=key ][System:PageBreak ]Urgh... This doesn't sit well with me,\nbut I suppose I'll let it slide if it keeps\nher in high spirits...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Pardon?\nYou think that fellow Amleto and I get along well?[XENO:wait wait=key ][System:PageBreak ]A fine joke indeed[XENO:line ]\nOn what grounds could you possibly...?[XENO:line ][XENO:wait wait=key ][System:PageBreak ]And to think that misconception\nbrings a smile to Winia-shi's face[XENO:line ]\nI cannot understand it at all.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hmmm. It doesn't sit well with me, but\nfor the sake of her smile,\nperhaps I should deliberately leave the misunderstanding as it is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 202,
@@ -1023,52 +1023,52 @@
     {
       "$id": 203,
       "style": 126,
-      "name": "It's just that there are lot of monsters\naround here, and some are pretty vicious.\nOne even tried attacking me once.[XENO:wait wait=key ][System:PageBreak ]I guess I'm probably worrying for nothing,\nhuh? Still, take care of yourselves, OK?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There are many vicious monsters around here.\nI've been attacked by them myself before.[XENO:wait wait=key ][System:PageBreak ]Perhaps I'm worrying needlessly, but[XENO:line ]\nPlease be very careful.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 204,
       "style": 126,
-      "name": "Hm? Any idea\nwhere my brother\nmight be? Well...[XENO:wait wait=key ][System:PageBreak ]He had a monster you could\nalmost call his sworn\nenemy: Somnivore Lexos.[XENO:wait wait=key ][System:PageBreak ]It used to make its lair in Eryth Sea,\nbut with the world in ruins,\nI doubt they'll ever meet again.[XENO:wait wait=key ][System:PageBreak ]It's not much of a lead,\nbut if that monster appeared,\nmy brother might go after it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm? Any idea where my older brother might be?\nLet's see[XENO:line ][XENO:wait wait=key ][System:PageBreak ]There was a monster that was practically\nmy older brother's sworn enemy.\nIts name was Somnivore Lexos.[XENO:wait wait=key ][System:PageBreak ]It used to make its lair in Eryth Sea,\nbut now that the world has collapsed,\nI doubt they'd ever meet again.[XENO:wait wait=key ][System:PageBreak ]It's not much of a lead, but\nif that monster did appear,\nmy older brother might go after it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 205,
       "style": 126,
-      "name": "My brother was quiet and kind,\nwith a strong sense of justice.\nI was proud of him.[XENO:wait wait=key ][System:PageBreak ]He stayed behind so we could escape...\nIt is thanks to him that I am here today.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My older brother was quiet, kind and had a strong sense of justice[XENO:line ]\nI was proud of him.[XENO:wait wait=key ][System:PageBreak ]Back then, he made sure we could escape[XENO:line ]\nHe's the reason I'm here today[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 206,
       "style": 126,
-      "name": "Thanks to the identification tag you found,\nI was finally able to mourn my brother properly.[XENO:wait wait=key ][System:PageBreak ]Ideally, I'd like to bring\nhim back to the Imperial\nCapital as soon as possible.[XENO:wait wait=key ][System:PageBreak ]But there's no\ntelling when that\nwill be possible.[XENO:wait wait=key ][System:PageBreak ]Someday, when the time comes,\nI want to bring the graves of the other\nvictims back to the capital too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks to you finding that ID tag,\nI was finally able to lay my older brother to rest.[XENO:wait wait=key ][System:PageBreak ]Ideally, I'd like to bring him back\nto the imperial capital as soon as possible, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]There's no telling\nwhen that'll be possible.[XENO:wait wait=key ][System:PageBreak ]But when that day comes,\nI'd like to move the other victims' graves\nback to the imperial capital as well.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 207,
       "style": 126,
-      "name": "I've heard people can find strength\nbeyond anything they imagined\nwhen fighting to protect someone.[XENO:wait wait=key ][System:PageBreak ]Maybe that's what happened\nto my brother. I wonder if I'll\nunderstand that feeling someday.[XENO:wait wait=key ][System:PageBreak ]By the way, is there someone you want\nto protect? No, I'm sure there is.\nYour eyes remind me a little of his.[XENO:wait wait=key ][System:PageBreak ]That's why I thought so.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've heard that people can find strength they never knew they had\nfor the sake of those they must protect.[XENO:wait wait=key ][System:PageBreak ]Perhaps that's how it was for my older brother.\nI wonder if I'll understand one day[XENO:line ][XENO:wait wait=key ][System:PageBreak ]By the way, is there someone you must protect?\n[XENO:line ]No, I'm sure there is.[XENO:wait wait=key ][System:PageBreak ]Your eyes remind me a little of my older brother's.\n[XENO:line ]That's what made me think so.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 208,
       "style": 126,
-      "name": "My brother was such a great man that I can't\nclaim to be his equal, at least not yet.[XENO:wait wait=key ][System:PageBreak ]But it's all right. His blood\nruns through my veins too.[XENO:wait wait=key ][System:PageBreak ]I'll become someone\nworthy of wearing this\nbangle. I promise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My older brother was such a great man\nthat I can't imagine surpassing him yet, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]It's all right.\nThe same blood that ran in his veins runs in mine.[XENO:wait wait=key ][System:PageBreak ]I'll become someone worthy\nof wearing this bangle, I promise.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 209,
       "style": 126,
-      "name": "I hear you're going to defeat the Fog\nKing. Please come back safely.[XENO:wait wait=key ][System:PageBreak ]I don't want anyone else to suffer\nthe same fate as my brother.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hear you're off to defeat the Fog King[XENO:line ]\nPlease come back safely.[XENO:wait wait=key ][System:PageBreak ]I don't want anyone else\nto end up like my older brother[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 210,
       "style": 126,
-      "name": "If you do manage to defeat the Fog King,\nwe might actually be able to return to the\ncapital one day...[XENO:wait wait=key ][System:PageBreak ]You've been helping us more than we\ncould ever hope to repay you. Good luck.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If you defeat the Fog King,\nwe might actually be able to return to the Imperial Capital one day[XENO:line ][XENO:wait wait=key ][System:PageBreak ]You've already done so much for us, but[XENO:line ]\nPlease, I'm counting on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 211,
       "style": 126,
-      "name": "I've heard that people who fight to\nprotect the ones they love become\nstronger than you could ever imagine.[XENO:wait wait=key ][System:PageBreak ]I don't know who it is you're trying\nto protect, but...[XENO:wait wait=key ][System:PageBreak ]I know in my heart that they're giving\nyou the strength to fight on.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've heard that people can find strength they never knew they had\nfor the sake of those they must protect.[XENO:wait wait=key ][System:PageBreak ]I don't know who or what it is\nthat you must protect, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I sincerely hope that whatever it is\nwill give you strength.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 212,
       "style": 126,
-      "name": "My brother was such a great man that I can't\nclaim to be his equal, at least not yet.[XENO:wait wait=key ][System:PageBreak ]At the very least, I want to live in a way\nthat won't disgrace me as his younger brother.[XENO:wait wait=key ][System:PageBreak ]But it's all right. His blood\nruns through my veins too.[XENO:wait wait=key ][System:PageBreak ]I'll become someone\nworthy of wearing this\nbangle. I promise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My older brother was such a great man\nthat I can't imagine surpassing him yet, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]At least, as his younger brother,\nI want to live in a way that would make him proud.[XENO:wait wait=key ][System:PageBreak ][XENO:line ]It's all right.\nThe same blood that ran in his veins runs in mine.[XENO:wait wait=key ][System:PageBreak ]I'll become someone worthy\nof wearing this bangle, I promise.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 213,
@@ -1083,7 +1083,7 @@
     {
       "$id": 215,
       "style": 126,
-      "name": "When Shuushuu thinks it's scary, it gets scarier and scarier-mo.[XENO:wait wait=key ][System:PageBreak ]If Shuushuu keeps thinking it isn't scary, maybe Shuushuu can fight like Nene[XENO:wait wait=key ][System:PageBreak ]and the others-mo! ...That's what I thought, but scary things are still scary-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If I keep thinking \"I'm scared-mo~\",\nI just get more and more frightened-mo.[XENO:wait wait=key ][System:PageBreak ]If I keep thinking \"I'm not scared-mo~\",\ncould Shuushuu fight like Nene and the others-mo[XENO:line ]?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]Or so I thought,\nbut scary things are still scary-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 216,
@@ -1103,7 +1103,7 @@
     {
       "$id": 219,
       "style": 126,
-      "name": "When Shuushuu thinks 'scary-mo,' it gets scarier and scarier-mo.[XENO:wait wait=key ][System:PageBreak ]If Shuushuu thinks 'not scary-mo,' can Shuushuu fight the Fog King like Nene and the others-mo?[XENO:wait wait=key ][System:PageBreak ]...No way-mo! Scary things are still scary-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If I keep thinking \"I'm scared-mo~\",\nI just get more and more frightened-mo.[XENO:wait wait=key ][System:PageBreak ]If I keep thinking \"I'm not scared-mo~\",\nmaybe Shuushuu could take on the Fog King like Nene and the others[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]No way I could-mo!\nScary things are still scary-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 220,
@@ -1113,72 +1113,72 @@
     {
       "$id": 221,
       "style": 126,
-      "name": "Melekanze, you can't just stare at people...\nBecause it's rude...[XENO:wait wait=key ][System:PageBreak ]Melekanze, be sure to get a person's\npermission before photographing them...\nOtherwise, it's rude...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I mustn't stare at people[XENO:line ]\nIt's rude[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I must get permission before photographing someone[XENO:line ]\nOtherwise it's rude[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 222,
       "style": 126,
-      "name": "...Ah, sorry if you were discomfited by\nmy muttering. I was just reviewing some\nphotography tips Radam gave me.[XENO:wait wait=key ][System:PageBreak ]I have to repeat them to myself from time\nto time, otherwise I have a tendency to\nforget...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Ah, I'm sorry if I startled you.\nThose are Radam's tips on photography.[XENO:wait wait=key ][System:PageBreak ]I repeat them to myself from time to time,\nto keep them in mind and remind myself how to behave.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 223,
       "style": 126,
-      "name": "A Homs, a High Entia, and Nopon...\nThe perfect combination of silhouettes\nto help realise my dream project...[XENO:wait wait=key ][System:PageBreak ]Are you free right now? Would you like to\nfurther the cause of art and science?[XENO:wait wait=key ][System:PageBreak ]...Ah.\n...I see. That is most regrettable. Please\nlet me know if you change your mind.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Homs, High Entia and Nopon[XENO:line ]\nThe perfect combination to fulfil my wishes[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Do you have a little time to spare?\nIf you'd be so kind as to reveal everything to me[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hm.\n[XENO:line ]I see. What a terrible shame.\nWell, do come and see me if you change your mind.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 224,
       "style": 126,
-      "name": "...Oh? Have you reconsidered putting\nyourselves at my disposal for the sake\nof cutting-edge art and science?[XENO:wait wait=key ][System:PageBreak ]...Oh.\n...You haven't. I do apologise.\nI keep jumping to conclusions, don't I.[XENO:wait wait=key ][System:PageBreak ]But that's OK! I'll wait as long as it takes!\nWhen you feel ready to put yourselves\nin my able hands, I'll be ready![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Oh? Could it be\nyou've come to volunteer as research subjects?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]I see.\n[XENO:line ]You haven't? I'm sorry[XENO:line ]\nI've gotten carried away again[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But I'll always be waiting!\nFeel free to come and reveal everything to me![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 225,
       "style": 126,
-      "name": "I really like the Deinos and Eluca photos\nyou took for me before.[XENO:wait wait=key ][System:PageBreak ]I tried to snap a few myself afterwards,\nbut, as I feared, my knees were shaking\nso badly, the pictures came out blurry...[XENO:wait wait=key ][System:PageBreak ]Without getting close to the monsters,\nI could never evoke the same sense of\ndanger as you did.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The photographs of Deinos and Eluca\nyou took for me before\nare my favourites.[XENO:wait wait=key ][System:PageBreak ]I've taken a few photographs of my own since then,\nbut my legs still turn to jelly[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I can't get close to the monsters,\nso I couldn't make them feel as alive as yours.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 226,
       "style": 126,
-      "name": "If the world wasn't in such a state,\nI'd love nothing more than to have you\ntake more pictures for me.[XENO:wait wait=key ][System:PageBreak ]But things being what they are, it'd feel\nlike a bit of an imposition, even for me...\nOh well. There's always later![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If these were different times, I'd be delighted\nto ask you to take some more photographs, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'd feel awkward asking you now.\nI'll save it for another occasion.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 227,
       "style": 126,
-      "name": "A Homs, a High Entia, and Nopon...\nI just can't get over how perfect\na combination you are...[XENO:wait wait=key ][System:PageBreak ]...Don't suppose you have a minute?\nIt wouldn't take long, I'd just need you to\nstand very, very still for an hour or so.[XENO:wait wait=key ][System:PageBreak ]...Right.\n...Right, yes, of course. I'm sorry you feel\nthat way... Some other time, then.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Homs, High Entia and Nopon[XENO:line ]\nA perfect combination every time I see it[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Do you happen to have some free time?\nIf you'd be so kind as to reveal everything to me[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Hm.\n[XENO:line ]I see. Of course.\nA terrible shame, but I'll save it for another occasion.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 228,
       "style": 126,
-      "name": "...Oh? I don't want to assume, but could it\nbe? Are you finally here to put yourselves\nat my disposal?[XENO:wait wait=key ][System:PageBreak ]...OK.\n...Yes, I kind of suspected as much.\nSorry for getting ahead of myself again.[XENO:wait wait=key ][System:PageBreak ]But I'm still ready to wait longer! As soon\nas you feel comfortable enough to give\nyourselves to art and science, I'll be there![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Oh? Surely not, but[XENO:line ]\nHave you come to volunteer as research subjects?[XENO:wait wait=key ][System:PageBreak ][XENO:line ]I see.\n[XENO:line ]So you haven't after all. I'm sorry[XENO:line ]\nI can't help getting carried away[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But I'll wait as long as it takes!\nGo and defeat the Fog King without worrying about me![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 229,
       "style": 126,
-      "name": "Thank you all ever so much for saving me\nfrom meeting an untimely end before![XENO:wait wait=key ][System:PageBreak ]My Armus have their bellies full with all the\nfodder I brought back for them, thanks to\nyour timely assistance.[XENO:wait wait=key ][System:PageBreak ]Trust me, you've never seen gratitude\nuntil you've fed a hungry Armu![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you so very much[XENO:line ]\nfor coming to my rescue the other day.[XENO:wait wait=key ][System:PageBreak ]Thanks to you, I was able to bring back\nplenty of food for the Armu[XENO:line ][XENO:wait wait=key ][System:PageBreak ]They've all had their fill,\nand they look very happy[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 230,
       "style": 126,
-      "name": "Are you here to see my darling Armus,\nby any chance?[XENO:wait wait=key ][System:PageBreak ]Please, take your time!\nThey're all cuteness incarnate![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could it be you've come\nto see my Armu[XENO:line ]?[XENO:wait wait=key ][System:PageBreak ]Take your time looking at them.\nThey're all so adorable[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 231,
       "style": 126,
-      "name": "Oh, heavens above...\nWhy did the Armus have to turn into\nsomething so hideous as Fogbeasts...?[XENO:wait wait=key ][System:PageBreak ]We worked so hard on getting them\nbig and strong...[XENO:wait wait=key ][System:PageBreak ]If all the Armus turned into monsters, I...\nI don't know what I'd have left to live for...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah[XENO:line ]\nWhy did the Armu have to become Fogbeasts?[XENO:line ][XENO:wait wait=key ][System:PageBreak ]They'd all grown so big[XENO:line ]\nIt's just like[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Thank goodness some of them survived[XENO:line ]\nIf all the Armu had become Fogbeasts[XENO:line ]\nI don't know what I'd[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 232,
       "style": 126,
-      "name": "All of Gran Dell has been working their\nfingers right down to the quick, raising\nthese Armus...[XENO:wait wait=key ][System:PageBreak ]They're almost like family to me, now...\nOh, it was like losing younger siblings...[XENO:wait wait=key ][System:PageBreak ]I'm absolutely devastated...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone in Gran Dell\nhas raised the Armu here with such loving care[XENO:line ][XENO:wait wait=key ][System:PageBreak ]They're like family to me[XENO:line ]\nThat's why it hurts so much[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 233,
       "style": 126,
-      "name": "I hear you are headed to subjugate\nthe Fog King, is that right? The Armus\nand I will be cheering you on![XENO:wait wait=key ][System:PageBreak ]Please, if not for us, then do it for them.\nYou're their only hope...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hear you're going to defeat the Fog King.\nAll I can do is cheer you on, but[XENO:line ][XENO:wait wait=key ][System:PageBreak ]For the sake of the Armu as well[XENO:line ]\nI'm counting on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 234,
       "style": 126,
-      "name": "The Armus are like family to me.\nI can't bear the thought of more of them\nhaving to sacrifice their lives...[XENO:wait wait=key ][System:PageBreak ]Please take care of yourselves...\nBut also get that Fog King out of the\npicture, once and for all![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Armu are like family to me[XENO:line ]\nI don't want to lose anyone else.[XENO:wait wait=key ][System:PageBreak ]Please be careful[XENO:line ]\nAnd please, make sure you defeat the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

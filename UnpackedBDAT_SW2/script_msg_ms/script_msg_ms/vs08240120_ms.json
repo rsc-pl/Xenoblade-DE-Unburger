@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Riki is really glad we made it in time to[XENO:n ]\nsave Melia-chan-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm so glad we made it[XENO:n ]\nto Melia-chan[XENO:n ]\njust in time-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "We're all relieved.[XENO:n ]\nBut something's still bothering me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:n ]\nBut something still bothers me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Why was Melia chosen as the crown princess?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Yes. Why was Melia chosen[XENO:n ]\nas heir to the throne?[XENO:wait wait=key ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shouldn't they choose her older brother Kallian?[XENO:n ]\nThose we fought in the Tomb seemed to oppose her.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]By rights, they'd choose her older brother Kallian, wouldn't they?[XENO:n ]\nThose we fought in the Tomb seemed to oppose her.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,22 +43,22 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Kallian is more than a worthy candidate.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Kallian's more than qualified to be crown prince.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]What reason could they have for choosing Melia?[XENO:n ]\nAnd why would Kallian go along with this?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Why pass him over in favor of Melia[XENO:line ]?[XENO:n ]\nEven Kallian himself seems to want it that way.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "It's a mystery.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "Our apologies.[XENO:wait wait=key ]"
+      "name": "Excuse me.[XENO:wait wait=key ]"
     },
     {
       "$id": 11,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Finally! He's gonna let us into Prison Island.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Oh, here we go![XENO:n ]\nI'll bet he's granting us imperial sanction for Prison Island![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "His Majesty awaits you in the Audience Chamber.[XENO:n ]\nHe asks that you join him shortly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "His Majesty awaits you in the Audience Chamber.[XENO:n ]\nPlease come when you are ready.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

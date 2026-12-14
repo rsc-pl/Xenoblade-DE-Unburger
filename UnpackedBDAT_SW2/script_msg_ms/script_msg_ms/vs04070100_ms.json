@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Kid![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, kid[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Rein-san...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rein-san[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "You oughta know how Carna feels.[XENO:wait wait=key ]"
+      "name": "You know how Carna feels,[XENO:n ]\ndon't you?[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Watch your mouth and have some respect![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There are some things you just don't say![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "I'll go and make dinner.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll go get dinner ready[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,22 +48,22 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Rein earlier reminded me a little[XENO:n ]\nof Gado when he was angry.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Rein, just now you reminded me a little[XENO:n ]\nof Gado when he got angry[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]I do?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ]Did I?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,37 +73,37 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "I always saw him as an older brother really,[XENO:n ]\nbut he was more of a father to Juujuu...[XENO:wait wait=key ]"
+      "name": "He was like an older brother to me,[XENO:n ]\nbut like a father to Juujuu[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "He'd call him 'kid' whenever he[XENO:n ]\ntold him off, just like you did.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Whenever he told him off,[XENO:n ]\nGado would yell, \"Kid!\" too.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]I don't think I'm ready to be[XENO:n ]\nsomeone's old man just yet...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]I don't think I've got the kind of authority[XENO:n ]\nyou'd expect from a dad,[XENO:n ]\nthough[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Shulk? Did it happen again?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Hey, Shulk?[XENO:n ]\nDon't tell me...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]Yeah.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT12 ]Yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]You had another vision?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]You saw it again?[XENO:n ]\nFuture Sight?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,7 +113,7 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]No! Juujuu![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Don't tell me... Juujuu![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     }
   ]
 }

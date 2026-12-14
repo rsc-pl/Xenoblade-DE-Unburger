@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Seal the gates![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Close the gate![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "We beat them this time, but the numbers[XENO:n ]\nare against us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We got through this time,[XENO:n ]\nbut with so few of us, there's only so much we can do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I hate to say it, but if you'd already left when[XENO:n ]\nthe attack happened, we'd be smoke.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Especially if you're leaving[XENO:n ]\nto defeat the Fog King[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "We have to defeat the Fog King-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We have to beat the Fog King-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "I agree.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,87 +48,87 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "I'll do it. I will bring the Companions[XENO:n ]\nback to lend you aid.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll bring the people at the cape back here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "They won't agree! You know they despise us![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's impossible! They[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "They must see the danger.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sure they know[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "They will understand what needs to be done.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "what they have to do in this crisis[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "Yea, as soldiers of the High Entia,[XENO:n ]\nthey know it's their solemn duty.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, as soldiers of the High Entia,[XENO:n ]\nthey must know what their duty is.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "Hrm...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Heh...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "I swear it. I will bring them back with me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I will persuade them and bring them back, without fail.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Please... Trust me, Radam.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Radam, trust me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "I'll be right here, trusting and waiting.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I trust you. I'll be here waiting.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Talco...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Yeah yeah. Hurry up and go.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All right, just hurry up and go.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "But I haven't even...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I haven't even said anything[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "'Defend this place until I return.'[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "\"Defend this place until I return\"[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "Those are your orders, right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's what you were going to ask, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "Though we're short-handed as it is...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And we just said we're short-handed[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Will you be OK?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you sure?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -138,47 +138,47 @@
     {
       "$id": 26,
       "style": 125,
-      "name": "Thank you. We'll be quick.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sorry. I'm counting on you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Movement! Multiple big'uns confirmed![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "More incoming! Several large ones too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "Impossible! More already?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What?! Already?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "...If the rift grows any wider than it is now,[XENO:n ]\nGran Dell is lost. We must hurry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Damn, if it's this bad already, we won't last long[XENO:n ]\nif the crack widens. We must hurry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "Come, follow me![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come on, everyone![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "You head straight for the Cape![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You lot, go to the cape![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "What are you saying?![XENO:n ]\nThis will take all of us![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What are you saying?[XENO:n ]\nWe need every one of us to fight[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "I know exactly what my orders are here. I hope[XENO:n ]\nI don't have to remind you what yours are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've got a duty to fulfil,[XENO:n ]\nand you must have one of your own.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "But that's...![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
@@ -188,32 +188,32 @@
     {
       "$id": 36,
       "style": 125,
-      "name": "If the rift grows any wider, there's no way we'll[XENO:n ]\nbe able to hold this place alone anyway.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If the crack gets any wider, we won't be able[XENO:n ]\nto hold them off with this lot anyway.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "This is our last chance to enlist[XENO:n ]\nthe Companions' aid.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This is our only chance[XENO:n ]\nto bring the people at the cape back.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "Talco...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "Radam is trusting you with this.[XENO:n ]\nNow you put your trust in me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Radam put his faith in you.[XENO:n ]\nNow put yours in me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "Come on. We make for the Companions' Cape![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Everyone, hurry to Companions' Cape![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

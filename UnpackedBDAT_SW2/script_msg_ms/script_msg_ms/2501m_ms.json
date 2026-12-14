@@ -28,7 +28,7 @@
     {
       "$id": 4,
       "style": 126,
-      "name": "I sense an ordeal in our immediate future...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's something almost frightening about this intensity[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -48,7 +48,7 @@
     {
       "$id": 8,
       "style": 126,
-      "name": "If we can help, we would like to do so.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If there's anything we can do, we'd be glad to help.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,12 +58,12 @@
     {
       "$id": 10,
       "style": 126,
-      "name": "...Although we've pretty much only just\narrived here, so if it's directions you need,\nwe might not be the ones to ask...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]But we've only just arrived ourselves,\nso we won't be much use as guides[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "I'm not going anywhere-mo. I'm looking for my teammates.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's not directions I'm after-mo. I'm looking for my companions[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "What point of that...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Survey?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -128,12 +128,12 @@
     {
       "$id": 24,
       "style": 126,
-      "name": "How could this be-mo? We've practically been on hiatus so long[XENO:wait wait=key ][System:PageBreak ]that our reputation is... Mo! Let's pull ourselves together-mo![XENO:wait wait=key ][System:PageBreak ]Unini and the Noponjaa came to survey Giant God's Shoulder-mo.[XENO:wait wait=key ][System:PageBreak ]But our captain, Wanawana, forgot to tell us where to meet.[XENO:wait wait=key ][System:PageBreak ]So we don't know where to go once we're done surveying-mo. Everyone else must[XENO:wait wait=key ][System:PageBreak ]be in trouble too-mo. That's why Unini was going to look for everyone-mo.[XENO:wait wait=key ][System:PageBreak ]But there are monsters around, and finding everyone would be tough even for Unini-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How could this be-mo? We've practically been on hiatus so long[XENO:wait wait=key ][System:PageBreak ]that no one's heard of us... Mo! Let's pull ourselves together-mo![XENO:wait wait=key ][System:PageBreak ]Unini and the Noponjaa came to survey Giant God's Shoulder-mo.[XENO:wait wait=key ][System:PageBreak ]But our captain, Wanawana, forgot to tell us where to meet.[XENO:wait wait=key ][System:PageBreak ]So we don't know where to go after surveying-mo. The others must[XENO:wait wait=key ][System:PageBreak ]be in trouble too-mo. So Unini planned to look for everyone-mo.[XENO:wait wait=key ][System:PageBreak ]But monsters are around. Finding everyone is hard even for Unini-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "Apart from yourself, how many members\ndoes your team number?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How many teammates do you have besides yourself?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
@@ -143,17 +143,17 @@
     {
       "$id": 27,
       "style": 126,
-      "name": "Eleven...? I see...\nThis is a vast land, so searching by\nyourself certainly seems dangerous.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Eleven[XENO:line ] Finding them all across this land\non your own won't be easy.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "Do you know where your colleagues\nmight have gone?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Do you know where any of them are?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "Well... I know where about two of them are.[XENO:wait wait=key ][System:PageBreak ]They might know where the others are-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well... I think I know where two of them are.[XENO:wait wait=key ][System:PageBreak ]They might know where the others are-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -163,7 +163,7 @@
     {
       "$id": 31,
       "style": 126,
-      "name": "Wait, Kino-mo! Nene's group has other things to do[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Wait, Kino-mo! Nene and the others have other things to do[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]\n"
     },
     {
       "$id": 32,
@@ -178,12 +178,12 @@
     {
       "$id": 34,
       "style": 126,
-      "name": "Do you really need to ask, Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It goes without saying. You know that, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "I'll help look for your companions-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We'll help find your friends-mooo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -198,12 +198,12 @@
     {
       "$id": 38,
       "style": 126,
-      "name": "Can you tell us, to the best of your\nknowledge, where you would expect your\ncolleagues to be?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Do you know roughly where any of your teammates might be?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "One covers the slope at the fork toward Companions' Cape up to Nerthis Necropolis-mo.[XENO:wait wait=key ][System:PageBreak ]They're timid, so I'm worried they can't survey properly-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "One: slope at 3-way fork to Companions' Cape, on to Nerthis Necropolis-mo.[XENO:wait wait=key ][System:PageBreak ]They're timid, so I'm worried they can't survey properly-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
@@ -213,12 +213,12 @@
     {
       "$id": 41,
       "style": 126,
-      "name": "I can't just rely on you for free-mo. If something happens, Unini will be useful too-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't accept help without giving something back-mo.\nUnini will help when needed too-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "I feel better already.\nThank you, Unini.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's reassuring. We're glad to have you with us, Unini.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,

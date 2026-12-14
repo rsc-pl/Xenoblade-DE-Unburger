@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "It doesn't look like the others are here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk and the others don't seem to be around here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Unfortunate. I hope everyone is safe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see[XENO:line ][XENO:n ]\nI hope they're all safe.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -33,12 +33,12 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It is simply a matter of when[XENO:n ]\nwe will happen across them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The question is[XENO:n ]\nwhen we'll find Shulk and the others.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Everyone landed in the same area.[XENO:n ]\nThey have to be around here somewhere.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]We all fell in the same direction,[XENO:n ]\nso they can't be too far away[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,32 +48,32 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Riki found it while exploring yesterday-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I found this while I was exploring yesterday-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]I wonder where this pipe leads.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Hmm, if we get through this pipe,[XENO:n ]\nit looks like we can go further.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]Let's go check it out-mo! Riki's intuition says[XENO:n ]\nShulk and the others are up ahead-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Let's go and see-mo![XENO:n ]\nRiki has a feeling Shulk and the others are just ahead-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT18 ]Feeling?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT18 ]A feeling?[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Well, I'm willing to give your Nopon instinct a try.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ][XENO:line ]It might not be a bad idea to trust Nopon intuition.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "As am I. The pipe it is.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Indeed. Come on, let's go.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

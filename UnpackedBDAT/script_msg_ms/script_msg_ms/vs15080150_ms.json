@@ -18,17 +18,17 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "I am sorry.[XENO:wait wait=key ]"
+      "name": "[XENO:line ]I'm sorry.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "For Maynus-sama's will to be realised, I had[XENO:n ]\nno choice but to use your body. Even so...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "To fulfil Maynus-sama's wish,[XENO:n ]\nI had no choice but to borrow your body[XENO:line ][XENO:n ]\nAnd yet[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Actually, I'm grateful. Thanks to this body,[XENO:n ]\nI got to see Shulk and the others again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm grateful, actually.[XENO:n ]\nThanks to that, I got to see Shulk and the others again.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -43,12 +43,12 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Shall I call her? She is usually asleep. Maybe[XENO:n ]\nshe just doesn't want to disturb me.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Shall I call her?[XENO:n ]\nMaybe she's trying not to impose on me.[XENO:n ]\nShe seems to sleep most of the time.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]It's an unusual feeling... Two hearts in one body.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT10 ]It's a strange feeling.[XENO:n ]\nTwo hearts in one body.[XENO:wait wait=key ]"
     },
     {
       "$id": 9,
@@ -58,22 +58,22 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I see. That is a great relief.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I see[XENO:line ][XENO:n ]\nThen that's all right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "It's as if I can see into her heart.[XENO:n ]\nWe each know what the other's thinking.[XENO:wait wait=key ]"
+      "name": "It's as if we can see into each other's hearts.[XENO:n ]\nWe can more or less tell what the other is thinking.[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]But it's strange. It feels like there's[XENO:n ]\na part of my heart that's hidden.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT10 ]But there's one strange thing.[XENO:n ]\nPart of her heart feels like it's hidden in mist.[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "You can't look into that part[XENO:n ]\nof Maynus-san's heart, can you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't see into that part of Maynus-san's heart.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -88,27 +88,27 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]But I know how much she[XENO:n ]\ncares about this world.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]But I can tell just how much[XENO:n ]\nthis world means to her.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "That's why I'm happy to let her use my body.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So if I'm of any use to her,[XENO:n ]\nI'd like her to use my body as much as she wants.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Fiorung.[XENO:wait wait=key ]"
+      "name": "Fiorung[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I think Maynus-sama is glad that she met you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]I think Maynus-sama is glad[XENO:n ]\nto have met you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Yeah, I know.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, I know.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

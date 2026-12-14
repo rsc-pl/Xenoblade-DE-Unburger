@@ -13,232 +13,232 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "This place is...beautiful.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Now I see why they call it the land that glows.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Some call it the[XENO:n ]\nShimmering Marsh.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes. It's beautiful.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Is this your first visit here,[XENO:wait wait=key ][System:PageBreak ]too, Dunban-san?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Is this your first time here too,[XENO:n ]\nDunban-san?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]No. And I'm suitably amazed.[XENO:wait wait=key ][System:PageBreak ]How can a place light up[XENO:n ]\nso much at night?[XENO:wait wait=key ][System:PageBreak ]I've never seen anything like it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]It is. And I have to say, I'm surprised.[XENO:wait wait=key ][System:PageBreak ]I had no idea there was a place[XENO:n ]\nthat lit up like this at night.[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT10 ]I have. Once, when I was[XENO:n ]\nvery young.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]I[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I remember visiting a place like this[XENO:n ]\nwhen I was little.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "[XENO:sel sel=・You must've dreamed it/・Oh, that's interesting ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・You must have dreamed it./・Oh? That's interesting. ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT13 ]It wasn't a dream. I know it![XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT15 ]But...I do remember being asleep[XENO:n ]\nfor most of it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]N-No, I didn't![XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT15 ]Although I do feel like[XENO:n ]\nI was asleep[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT16 ]Then it must have been[XENO:n ]\na dream, surely.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]See? I knew it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT4 ]No. It was at the ruins where[XENO:n ]\nme and the Monado were found.[XENO:wait wait=key ][System:PageBreak ]The same thing happens there. At[XENO:n ]\nnight, glowing ether fills the air.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]That's it! The ruins where they found me[XENO:n ]\nwith the Monado as a child[XENO:line ]![XENO:wait wait=key ][System:PageBreak ]At night the whole area[XENO:n ]\nglows with ether light.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT18 ]All right, I'm convinced.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT18 ]Hmm, I see.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]It's OK. My memory of it's[XENO:n ]\na little hazy anyway.[XENO:wait wait=key ][System:PageBreak ]I assume the effect is caused by[XENO:n ]\nhigh ether content in the ground.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I still remember it vaguely.[XENO:wait wait=key ][System:PageBreak ]The ground must have been[XENO:n ]\nparticularly rich in ether.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Ether content?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Ether concentration, huh?[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]Surely you must know something[XENO:n ]\nabout ether content.[XENO:wait wait=key ][System:PageBreak ]How it's higher in some regions[XENO:n ]\nof Giant God than in others?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]You know ether concentrations differ[XENO:n ]\nbetween the upper and lower halves[XENO:wait wait=key ][System:PageBreak ]of the Giant God Realm, don't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "[XENO:sel sel=・Higher in the upper body/・Higher in the lower body ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・The upper half has more./・The lower half has more. ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]Right?[XENO:wait wait=key ][System:PageBreak ]The upper regions of Giant God are[XENO:n ]\nknown for their high ether content.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]The land on the upper half of the Giant God[XENO:n ]\nhas a higher ether content.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Correct! You always know the[XENO:n ]\nright answer, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, that's right.[XENO:n ]\nI'm impressed you know that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT9 ]Well, everyone knows that one.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Well, it's common knowledge.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Anyway, the ruins are quite high[XENO:n ]\nup on the Giant God.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The ruins where the Monado was discovered[XENO:n ]\nwere on the Giant God's upper half too.[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Do you remember much[XENO:n ]\nabout that time?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Do you remember what happened back then?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I found my way into those ruins[XENO:n ]\nbut then I lost consciousness.[XENO:wait wait=key ][System:PageBreak ]That's about all I can remember[XENO:n ]\nfrom back then.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]But for some reason I can just[XENO:n ]\nabout recall that ether glow.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No. I'd gotten stranded[XENO:n ]\nand lost consciousness,[XENO:wait wait=key ][System:PageBreak ]so I remember[XENO:n ]\nhardly anything from then.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]But I do have[XENO:n ]\na vague memory of the ether light.[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]I suppose you'd never forget[XENO:n ]\na sight like that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Hmm, I see.[XENO:n ]\nA light you can't forget.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT13 ]What? No![XENO:wait wait=key ][System:PageBreak ]It's the upper regions that have[XENO:n ]\nhigher ether content![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]What? No, that's wrong![XENO:n ]\nIt's the other way around![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT16 ]Oh. Er... I see.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Hm? Is that so?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT15 ]Way down where we live, the[XENO:n ]\nether levels are at their lowest.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]That's why there aren't as many[XENO:n ]\nrich ether mines.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT15 ]The lower regions where we live[XENO:n ]\nhave less ether.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]There aren't many good mining sites either.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT18 ]Well done, Shulk![XENO:n ]\nYou passed my test.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT18 ]I deliberately got it wrong[XENO:n ]\nto see if Shulk was studying properly.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]So you're saying you were just[XENO:n ]\npretending not to know?[XENO:wait wait=key ][System:PageBreak ]Hmm...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]R-Really?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]I'm so glad I got to see this[XENO:n ]\nwondrous sight. Aren't you?[XENO:wait wait=key ][System:PageBreak ]I'd just love to spend some more[XENO:n ]\ntime exploring it...in silence...[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Anyway, we don't see a sight like this every day.[XENO:n ]\nLet's stay a little longer.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]Whatever you say, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, let's.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "It was at the ruins where me[XENO:n ]\nand the Monado were found.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT12 ]The same thing happens there. At[XENO:n ]\nnight, glowing ether fills the air.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The ruins where they found me[XENO:n ]\nwith the Monado when I was little.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT12 ]At night the whole area[XENO:n ]\nglows with ether light.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]So that's where you saw it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I see. That's why you remembered.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I don't remember much[XENO:n ]\nabout the ruins.[XENO:wait wait=key ][System:PageBreak ]I found my way in and then[XENO:n ]\nI lost consciousness.[XENO:wait wait=key ][System:PageBreak ]That's about all I can remember[XENO:n ]\nfrom back then, except the light.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Mind you, I was stranded[XENO:n ]\nand lost consciousness,[XENO:wait wait=key ][System:PageBreak ]so I don't remember much[XENO:n ]\nof what happened back then.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT7 ]If it was as beautiful as this,[XENO:n ]\nno wonder you remember it.[XENO:wait wait=key ][System:PageBreak ]Ether is an incredible thing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT7 ]What a strange place, though.[XENO:line ][XENO:n ]\nThis is ether too, right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 126,
-      "name": "[XENO:act act=EVT1 ]It really is.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Yes, it is.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "[XENO:sel sel=・Will it ever run out?/・Sounds bad for your health, right? ][XENO:del del=this ]"
+      "name": "[XENO:sel sel=・Could it ever run out?/・Looks bad for your health, doesn't it? ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT4 ]Great question, Dunban![XENO:n ]\nI've always wondered that.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]That's a good question![XENO:n ]\nI've been thinking about it for ages![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Great minds think alike.[XENO:n ]\nAnd your thoughts?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Oh?[XENO:line ][XENO:n ]\nAnd what do you think?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 126,
-      "name": "[XENO:act act=EVT4 ]I can't draw any firm conclusions[XENO:n ]\nor anything.[XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]All I know is, ether isn't unlimited.[XENO:n ]\nSo I guess it won't last forever.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]I don't know anything[XENO:n ]\nfor certain yet.[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:act act=EVT_EXT1 ]But ether isn't an unlimited resource.[XENO:n ]\nIt might run out someday.[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]I don't suppose we have anything[XENO:n ]\nto worry about in our lifetime.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]I doubt we need to worry[XENO:n ]\nwithin our lifetimes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT4 ]Maybe not. But we should still try[XENO:n ]\nand find another energy source.[XENO:wait wait=key ][System:PageBreak ]We can't just rely on it[XENO:n ]\nalways being there.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]But before then,[XENO:wait wait=key ][System:PageBreak ]I think we'll need to develop[XENO:n ]\na new source of energy.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT16 ]Energy aside, it will be a shame[XENO:n ]\nwhen this natural beauty is gone.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]I see. So one day[XENO:n ]\nwe won't see this view anymore.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]Yes... Whether that's a hundred[XENO:n ]\nyears from now or a thousand.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Though I couldn't say[XENO:n ]\nhow many centuries from now.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT13 ]Why do you think that? There's[XENO:n ]\nno evidence to support it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Huh[XENO:line ]?![XENO:n ]\nNo effects on our health have been confirmed yet.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "[XENO:act act=EVT2 ]It's just a feeling. Nothing more.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]No, I just had a feeling.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT15 ]Actually, we haven't made any big[XENO:n ]\nleaps in researching this field.[XENO:wait wait=key ][System:PageBreak ]So it's still possible.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT15 ]Then again, there hasn't been[XENO:n ]\nmuch research in that field.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT1 ]It was just a passing thought.[XENO:n ]\nDon't take it so seriously, Shulk.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]That was just a joke. Forget it.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 126,
-      "name": "[XENO:act act=EVT_EXT4 ]But you're right, Dunban.[XENO:wait wait=key ][System:PageBreak ]It has to be worth spending more[XENO:n ]\nresources to study this.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Not at all![XENO:wait wait=key ][System:PageBreak ]It might actually[XENO:n ]\nbe worth looking into further.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 47,
@@ -248,12 +248,12 @@
     {
       "$id": 48,
       "style": 126,
-      "name": "I'm gonna fetch my notes![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm going to reread my reference books![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 126,
-      "name": "But we were enjoying this strange[XENO:n ]\nphenomenon![XENO:wait wait=key ][System:PageBreak ]You can take the boy out of the[XENO:n ]\nlab, but not the lab out of the boy![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, we don't get to see[XENO:n ]\na sight like this every day.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Oh[XENO:line ][XENO:wait wait=key ][System:PageBreak ]He isn't even listening anymore.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

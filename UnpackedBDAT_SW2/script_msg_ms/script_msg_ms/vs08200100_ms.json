@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "2512 cycles since last visitor.[XENO:n ]\nState your name and purpose.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "First visitor in 2,512 cycles,[XENO:n ]\nstate your name and purpose.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Melia Antiqua.[XENO:wait wait=key ]"
+      "name": "Melia Ancient[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I have come to be judged on my legitimacy[XENO:n ]\nto the throne by the ancestral spirits.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I have come to ask the ancestral spirit[XENO:n ]\nto judge whether I am worthy of the throne.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Permission granted.[XENO:n ]\nCommencing analysis of genetic data.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Purpose of visit acknowledged.[XENO:n ]\nCommencing analysis of your genetic information.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

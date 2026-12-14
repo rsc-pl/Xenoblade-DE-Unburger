@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "I am performing the ritual.[XENO:n ]\nI cannot turn back now.[XENO:wait wait=key ][System:PageBreak ]I must not disappoint father and[XENO:n ]\nthe others. I must proceed.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm in the middle of[XENO:n ]the ritual. I can't turn back now.[XENO:wait wait=key ][System:PageBreak ]I have to live up to Father's and everyone's expectations[XENO:line ][XENO:n ]Let's keep going.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

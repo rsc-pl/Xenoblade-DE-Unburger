@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "It was all because of our world, because of[XENO:n ]\nGiant God, that this city was devastated.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It was the Giant God, the land we live on,[XENO:n ]\nthat destroyed this city.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Now I understand why Egil would want[XENO:n ]\nto stop the Giant God from reawakening.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]When you see the city like this[XENO:line ][XENO:n ]\nyou can understand why they'd want to stop the Giant God from rising again, but...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]I get it too, but how's killing any of us[XENO:n ]\ngoing to solve his problem?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]Even so[XENO:line ] that doesn't justify[XENO:n ]\nkilling us Homs![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,22 +33,22 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "Even if the Machina suffered a tragedy, that doesn't excuse[XENO:n ]\nwhat the Machine God Soldiers did to the Giant God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The Machina may have suffered a terrible tragedy,[XENO:n ]\nbut that doesn't excuse what the Machine God Soldiers[XENO:n ]\nhave done to the Giant God Realm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "What worries me is the Monado that the Giant God used.[XENO:wait wait=key ]"
+      "name": "What worries me[XENO:line ][XENO:n ]\nis that Monado the Giant God was holding.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "It's no different from how[XENO:n ]\nthe legends describe, but still...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's just as the legends of the Giant God Realm say.[XENO:n ]\nEven so[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "It must hold a deadly power.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Could this power be dangerous[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -58,17 +58,17 @@
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]He's right! If you hadn't been using the Monado,[XENO:n ]\nwe wouldn't have lasted five minutes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yeah! If you hadn't used the Monado,[XENO:n ]\nwe'd have been dead long ago.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "But it was Zanza who bestowed this sword upon me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But Zanza, the one who entrusted me with this sword[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "However, it is not Zanza who now[XENO:n ]\nwields the Monado. It is you, Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's you wielding the Monado now, Shulk,[XENO:n ]\nnot Zanza.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,27 +78,27 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "That is also the reason why Maynus-sama[XENO:n ]\nchose Fiorung as a vessel.[XENO:wait wait=key ]"
+      "name": "That's probably also why Maynus-sama[XENO:n ]\nchose Fiorung as her vessel.[XENO:wait wait=key ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "So that the tragedy of he who wields the[XENO:n ]\nMonado would not be repeated.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "To make sure the tragedy of the Monado's wielder[XENO:n ]\nnever happens again[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "The tragedy of he who wields the Monado?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The tragedy of the Monado's wielder[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Shulk... Believe.[XENO:wait wait=key ]"
+      "name": "Shulk[XENO:line ][XENO:n ]\nHave faith[XENO:wait wait=key ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Believe in the path you have chosen[XENO:n ]\nand those who walk it with you.[XENO:wait wait=key ]"
+      "name": "in the path you've chosen and followed,[XENO:n ]\nand in the companions who've been with you along the way.[XENO:wait wait=key ]"
     },
     {
       "$id": 19,
@@ -108,62 +108,62 @@
     {
       "$id": 20,
       "style": 125,
-      "name": "The Monado is not simply a unique weapon.[XENO:wait wait=key ]"
+      "name": "There is more than one Monado.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "It is the light within each and every[XENO:n ]\nperson in this world.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It is a light within every living being[XENO:n ]\nin this world.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Light? What do you mean?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Light[XENO:line ]?[XENO:n ]\nWhat does that mean?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "It is the light of life, the will to[XENO:n ]\nsurvive no matter what.[XENO:wait wait=key ]"
+      "name": "The strength of a person's will to survive, no matter how hard things get.[XENO:n ]\nThe light of life[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Perhaps Maynus-sama saw[XENO:n ]\nthat glimmer of hope in you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Perhaps Maynus-sama recognised that light[XENO:n ]\nin all of you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "Beyond there lies the Maynus Shrine.[XENO:n ]\nEgil will be there.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Maynus Shrine lies ahead.[XENO:n ]\nEgil should be there.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Is it still your intention to defeat Egil?[XENO:n ]\nThat has not changed?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You came here to defeat Egil.[XENO:n ]\nIs that still what you intend to do?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "We've glimpsed the history of the Machine God Realm.[XENO:n ]\nI think there's still room for discussion.[XENO:wait wait=key ]"
+      "name": "We've seen something of the Machine God Realm's history.[XENO:n ]\nI think we can still talk things through with him.[XENO:wait wait=key ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]But if not...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]But[XENO:line ] if[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]I understand. Then if that is your[XENO:n ]\ndecision, so be it.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]I see.[XENO:n ]\nI'll take that as your decision.[XENO:wait wait=key ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "I will try to persuade Egil one last time.[XENO:n ]\nBut I am prepared for his refusal.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I[XENO:line ] will try to persuade Egil one more time.[XENO:n ]\nBut if he still won't change his mind[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "Vanea-san...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Vanea-san[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

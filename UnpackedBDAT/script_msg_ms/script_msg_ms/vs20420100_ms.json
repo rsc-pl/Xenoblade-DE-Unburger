@@ -13,22 +13,22 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Maxis! We're sitting ducks here![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Maxis! We can't keep this up![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I'm aware![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I know![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Damn... Where did these bastards come from?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Damn it! Why are there Fogbeasts here?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "Guh-! What the-?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What the[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": "You lot...? What are you...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You lot[XENO:line ] What are you doing here[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

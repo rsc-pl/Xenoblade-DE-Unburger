@@ -18,12 +18,12 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "Yeah.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Feeling better?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you feeling better already?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -38,7 +38,7 @@
     {
       "$id": 6,
       "style": 125,
-      "name": " Melia-chan's back on her feet-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan's back on her feet-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,27 +48,27 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "Don't act like she owes you-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't act like we owe you-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Friends... I'm sorry I worried you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sorry I worried you all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "And I abused your hospitality.[XENO:n ]\nPlease forgive me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I've caused you trouble as well.[XENO:n ]\nPlease forgive me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "No, Melia-san. You and the others saved[XENO:n ]\nthis place. I only did what was right.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Not at all. You and your companions saved us, Melia-san.[XENO:n ]\nIt was the least we could do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "I will not stop now. I swear to do what[XENO:n ]\nI can for the good of Gran Dell.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I promise to do even more[XENO:n ]\nfor Gran Dell.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,32 +78,32 @@
     {
       "$id": 14,
       "style": 125,
-      "name": "Just...don't go running yourself ragged for us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But please, don't push yourself too hard.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "I promise.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I understand.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "We seem to be missing Talco...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't see Talco anywhere[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Oh, if it's Talco-neechan...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, Talco-neechan?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "She figured the Fogbeasts might strike[XENO:n ]\nagain, so she went out on patrol.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She went out on patrol in case[XENO:n ]\nmore Fogbeasts showed up.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "The likes of us aren't exactly trained for battle,[XENO:n ]\nso really, any help is welcome.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hardly anyone here can fight,[XENO:n ]\nso even one more fighter makes a difference.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,12 +113,12 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "...Huh.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "By the way, did I hear you mention something[XENO:n ]\nabout defeating the Fog King...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "By the way, I thought I heard you say something[XENO:n ]\nabout being able to defeat the Fog King[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
@@ -133,42 +133,42 @@
     {
       "$id": 25,
       "style": 125,
-      "name": "Quite.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "A sterling achievement, Tet![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's wonderful, Tet![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "Just an accident...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It was just a coincidence.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "Still, even so... Your devotion to your mother[XENO:n ]\nmay well have saved our future.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even if it was a coincidence,[XENO:n ]\nyour love for your mother has protected the future.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "Heheh...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh heh.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "All right, what do we have to do?[XENO:n ]\nHow do we defeat the Fog King?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So, what do we need to do[XENO:n ]\nto defeat the Fog King?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "We found ether attacks effective against Fogbeasts,[XENO:n ]\nbut not against the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ether attacks worked on the Fogbeasts,[XENO:n ]\nbut not on the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "That's because the ether's concentration[XENO:n ]\nwas too low.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's because the ether wasn't[XENO:n ]\nconcentrated enough.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
@@ -178,107 +178,107 @@
     {
       "$id": 34,
       "style": 125,
-      "name": "The node too-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Concen-tration-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "Don't force your way into the conversation-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't butt in for no reason-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "Because it's boring-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But I'm bored-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "The whole thing got me wondering.[XENO:n ]\nWhy did Fogbeasts appear when the rift got wider?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'd been wondering why there were more Fogbeasts[XENO:n ]\nwhen the crack grew.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "I think...the intensity of the rift's rays exceeded[XENO:n ]\nthe density of the Telethia's ether field.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The radiation given off by the crack exceeded[XENO:n ]\nthe concentration of the Telethia's ether field.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "Erm... None of that makes any sense to me.[XENO:n ]\nHow is the density connected to the Fog King?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]I don't understand a word of this,[XENO:n ]\nbut what does that concentration have to do with the Fog King?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "If we could put up an ether field denser than the Telethia's,[XENO:n ]\nthe Fog King will become vulnerable.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If we generate an ether field with a higher concentration[XENO:n ]\nthan the Telethia's, our attacks will work on the Fog King.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "How does one 'put up' an ether field?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Can we generate an ether field?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "Secondly, where does one obtain such[XENO:n ]\nhighly-concentrated ether?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And how are we supposed to get[XENO:n ]\nether at such a high concentration?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "For the field, I think this guy will[XENO:n ]\ndo the job, with a little tinkering.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I think we can generate the ether field[XENO:n ]\nby modifying this a little.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "In that case, it's just a matter of gathering up[XENO:n ]\nenough high-purity ether crystals. Except...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In that case, all we need[XENO:n ]\nis a high-purity ether crystal, but[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 125,
-      "name": "Except what?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "Those kinds of ether crystals...are extremely rare.[XENO:n ]\nI'm not sure where I'd even start looking.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ether crystals are extremely rare,[XENO:n ]\nand I don't know where to find one[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "There might be...none at all around here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There might not be any here at all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 125,
-      "name": "Oh, cheer up, all of you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why the gloomy faces?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "It is not a foregone conclusion![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's still a chance we'll find one.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "And in any scenario, if we cannot defeat[XENO:n ]\nthe Fog King without them, we will have to[XENO:n ]\nkeep looking until we find them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Either way, if we can't defeat the Fog King without one,[XENO:n ]\nwe'll just have to find one.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 125,
-      "name": "Mhm. True enough.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, you're right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 125,
-      "name": "Good. Then let us start by asking around.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right,[XENO:n ]\nlet's start by asking the people here.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "[ML:undisp ]Mo~[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[ML:undisp ]Mo-o[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": "[ML:undisp ]Mo~.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[ML:undisp ]Mo-o[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

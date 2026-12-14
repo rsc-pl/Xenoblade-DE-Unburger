@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Shulk.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -28,12 +28,12 @@
     {
       "$id": 4,
       "style": 125,
-      "name": "Sorry. My body feels a bit strange.[XENO:n ]\nI think I just need to rest. I'm sorry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sorry. I think my balance is a little off.[XENO:n ]\nI'll be fine after a bit of rest. Sorry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "It's OK. We can take a break here.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's all right. I understand.[XENO:n ]\nLet's take a break here.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

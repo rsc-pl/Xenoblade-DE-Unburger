@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Is she OK?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is she going to be all right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Her injuries aren't severe.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Her injuries aren't serious.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "When the Giant God awoke, the ether flow[XENO:n ]\naround the colony became unstable.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Since the Giant God awoke,[XENO:n ]\nthe flow of ether around the colony[XENO:n ]\nhas also become unstable.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,27 +33,27 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "No. That's not what I meant.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, that's not[XENO:n ]\nwhat I'm asking about.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "You mean why didn't she become a Telethia?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You mean, why hasn't this girl[XENO:n ]\nturned into a Telethia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Precisely.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "For pure-blooded High Entia to become[XENO:n ]\nTelethia, the ether energy surrounding[XENO:n ]\nthe Giant God has to be above a certain level.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "For a pureblooded High Entia to become a Telethia,[XENO:n ]\nthe ether energy surrounding the Giant God[XENO:n ]\nmust rise beyond a certain level.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Luckily, the level of ether energy here is not[XENO:n ]\nas high as on the upper regions of Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Fortunately, the ether energy here[XENO:n ]\nhasn't risen nearly as sharply[XENO:n ]\nas it has higher up on the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,7 +63,7 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "Or perhaps...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Or perhaps[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,72 +73,72 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "No, it's nothing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No,[XENO:n ]\nnever mind.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Something about this makes me feel uneasy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In that case,[XENO:n ]\nwe can't let our guard down.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "I know what you mean. We'll have[XENO:n ]\nto keep an eye on her recovery.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right[XENO:line ][XENO:n ]\nWe'll need to keep a close eye on her condition.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "Why does she hate you so much, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, why does she[XENO:n ]\nhate Melia so much?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "You're both High Entia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They're both High Entia, aren't they?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Is being pure-blooded really that important?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Does it really matter so much[XENO:n ]\nwhether someone's pureblooded or not?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Talco's mother is probably my mother.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco's mother is[XENO:line ][XENO:n ]\nmost likely Mother.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "You don't mean...Yumea?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Your mother?[XENO:n ]\nYou mean Yumea, the Consort of Light?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "Yes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "I heard about it from my older brother[XENO:n ]\nafter I returned from the tomb.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "My older brother told me[XENO:n ]\nafter I returned from the tomb.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 125,
-      "name": "\"Mother\" was leader of the Inquisitors,[XENO:n ]\na secretive organisation operating in[XENO:n ]\nthe shadows of the imperial household.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mother headed the Inquisitors, the royal family's shadow.[XENO:n ]\nThey, too, apparently had a mating rite[XENO:n ]\nto preserve the royal bloodline.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "Talco was[XENO:n ]\nborn through[XENO:n ]\nthat ritual.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco was born[XENO:n ]\nas a result of that rite.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "And she was secretly raised as an Inquisitor assassin.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And she was secretly raised[XENO:n ]\nas an Inquisitor assassin[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Wait, does that mean Talco and Kallian-san[XENO:n ]\nhave the same mother but different fathers?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Wait a minute. Does that mean[XENO:n ]\nshe and Kallian-san are half-siblings[XENO:n ]\nwith different fathers?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -153,77 +153,77 @@
     {
       "$id": 29,
       "style": 125,
-      "name": "Mm-hmm.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 125,
-      "name": "That is correct.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]That's exactly right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "Talco! You're awake![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Talco![XENO:n ]\nYou're awake?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tch[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "I had more right to the throne than she ever did![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Under normal circumstances,[XENO:n ]\nI could have been the one[XENO:n ]\nto succeed to the throne![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "Were it not for the consort system[XENO:n ]\nthat has so polluted the pride of our people...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "All because of that system of Consorts of Shadow[XENO:n ]\nthat sullies our people's pride![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "It would have been me, a pure-blooded High Entia,[XENO:n ]\nwho would build the future of our people![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I[XENO:line ] We should have been[XENO:n ]\nthe ones to shape the future[XENO:n ]\nof the High Entia![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "But you...![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And yet you[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:line ]![XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "You are a hypocrite, just like me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Act like a saint all you like.[XENO:n ]\nYou're just like me![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "If we are honest, what is the difference?[XENO:n ]\nYou, too, would take the lives of your[XENO:n ]\nown people to protect your bloodline.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're willing to shed the blood of your own people[XENO:n ]\nto protect your own lineage.[XENO:n ]\nHow can you claim you're any different?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "Melia, you too are nothing but an assassin![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia,[XENO:n ]\nyou're nothing but a murderer, too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "[XENO:n ]\n[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh heh heh![XENO:n ]\nAhahahaha![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "You're wrong! I'm...![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No![XENO:n ]\nI[XENO:line ]![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "I don't buy that for a second![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's rubbish![XENO:n ]\nListen to yourself![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
@@ -233,62 +233,62 @@
     {
       "$id": 45,
       "style": 125,
-      "name": "Pride of your people?![XENO:n ]\nHow about you're jealous of Melia![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Your people's pride? Give me a break![XENO:n ]\nBeing jealous of Melia[XENO:n ]\nis pathetic![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 125,
-      "name": "Do you really think I would be jealous of her?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Are you saying[XENO:n ]\nI'm jealous?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "Ain't ya?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Aren't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 125,
-      "name": "You're envious of her, right?[XENO:n ]\nOf how she lives her life.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You envy her, don't you?[XENO:n ]\nThe way Melia lives.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 125,
-      "name": "You just want everyone to feel sorry for you[XENO:n ]\nfor being in the shadows all your life.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You've lived your life in those miserable shadows.[XENO:n ]\nYou just want someone to feel sorry for you,[XENO:n ]\ndon't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "How dare you?! No Homs speaks to me like that![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "How dare you![XENO:n ]\nYou lowly Homs![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 125,
-      "name": "I'm sayin' that you'll never have a life like Melia's![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm saying you could never[XENO:n ]\nlive the way Melia does![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 125,
-      "name": "You don't have the faintest idea why[XENO:n ]\nMelia's been fighting.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Do you have any idea[XENO:n ]\nhow Melia feels[XENO:n ]\nas she fights?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 125,
-      "name": "Even if you'd been born in her place, the Emperor[XENO:n ]\nstill would've chosen her as his successor.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Even if your circumstances at birth were reversed,[XENO:n ]\nHis Majesty the Emperor would still[XENO:n ]\nhave chosen Melia as his successor.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 125,
-      "name": "Succeeding the imperial line ain't all about blood.[XENO:n ]\nIt's about takin' on the will to do whatever it takes[XENO:n ]\nfor your land, for your people, when the time comes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Succeeding to the throne isn't about bloodlines.[XENO:n ]\nIt's about taking on a duty to your country and people,[XENO:n ]\nwith the resolve to stand by them, whatever happens.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,
       "style": 125,
-      "name": "That's what makes Melia different from you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's the fundamental difference[XENO:n ]\nbetween you and Melia![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 56,
       "style": 125,
-      "name": "How dare you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 57,
@@ -298,37 +298,37 @@
     {
       "$id": 58,
       "style": 125,
-      "name": "This is no time for pointless bickering.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Now is hardly the time[XENO:n ]\nfor petty quarrels.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 59,
       "style": 125,
-      "name": "He's right. We survivors shouldn't[XENO:n ]\nbe fighting amongst ourselves.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's right. We survived. There's no point[XENO:n ]\nin turning on one another now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 60,
       "style": 125,
-      "name": "Right, time's up![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Right, everyone, break it up![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 61,
       "style": 125,
-      "name": "I want the room cleared out.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Let's all get back[XENO:n ]\nto our posts.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 62,
       "style": 125,
-      "name": "Yeah, OK...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-yeah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 63,
       "style": 125,
-      "name": "And you. You need to calm down[XENO:n ]\nand get some rest.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And you![XENO:n ]\nYou're injured, so[XENO:n ]\ntry to behave yourself, all right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 64,
       "style": 125,
-      "name": "Grr.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Tch[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

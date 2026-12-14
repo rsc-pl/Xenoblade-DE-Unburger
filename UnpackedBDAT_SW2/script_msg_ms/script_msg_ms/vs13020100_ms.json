@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "You want us to kill your son?[XENO:n ]\nThat is no small request.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "Asking us to kill your own son[XENO:n ]\nis a pretty drastic request.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]There are hardly any of us Machina left on Machine God.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]There are hardly any Machina left in the Machine God Realm.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Back when the Giant God and the Machine God were fighting,[XENO:n ]\nthe Giant God almost completely wiped us out.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]When the Giant God and the Machine God fought long ago[XENO:line ][XENO:n ]\nthe Giant God nearly wiped us out.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "I suppose the Giant God just didn't want us around.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "It seems the Giant God couldn't tolerate our very existence.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": " Maynus-sama fought the Giant God for us.[XENO:wait wait=key ]"
+      "name": "Maynus-sama[XENO:n ]\nfought the Giant God for our sake.[XENO:wait wait=key ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]In the end, the two titans wounded each other[XENO:n ]\nand entered a deep slumber.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]The two gods wounded each other in the fight and fell asleep.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -48,17 +48,17 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The creator of Machine God. You could[XENO:n ]\nsay that she is the Machine God itself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]The one who created the Machine God Realm.[XENO:n ]\nYou could say she is the Machine God itself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]You talk like you saw all this.[XENO:n ]\nAin't this all just an ancient myth?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]You talk like you saw it yourself, old man.[XENO:n ]\nThat's an ancient myth, isn't it?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I know I look young, but I'm actually quite old.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Well, I may look young,[XENO:n ]\nbut I'm actually quite old.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -73,47 +73,47 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]The people of Machine God must have a longer lifespan.[XENO:n ]\nJust like we High Entia live far longer than Homs.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]They must have quite different lifespans[XENO:n ]\nfrom those of us in the Giant God Realm.[XENO:n ]\nWe High Entia live several times longer than Homs, too.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT22 ]I get that, but he can't have lived that long.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT22 ]Even so[XENO:line ][XENO:n ]\nthere's a limit to how long you can live![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]But why do you want your son dead?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Why are you asking us to kill Egil?[XENO:wait wait=key ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "From what you've told us, I would've thought you'd want us[XENO:n ]\nto destroy the Giant God rather than kill your own son.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "After hearing that, I'd have thought[XENO:n ]\nyou'd ask us to destroy the Giant God instead.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]Egil was a brilliant young man.[XENO:n ]\nClever, strong and kind to the less able.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]Egil was more gifted than anyone.[XENO:n ]\nHe was intelligent, strong, and kind to those weaker than him.[XENO:wait wait=key ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "But he never forgave the Giant God for what it did,[XENO:n ]\nand he swore to take revenge.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But for that very reason, he couldn't forgive what the Giant God did.[XENO:n ]\nHe swore vengeance against the Giant God.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]So he wants to do to us what the[XENO:n ]\nGiant God did to the Machina?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]So now he's doing to us what the Giant God did[XENO:n ]\nto the Machina![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "Correct. Egil is trying to eradicate all[XENO:n ]\ninnocent life on Giant God.[XENO:wait wait=key ]"
+      "name": "Egil is trying to wipe out even those[XENO:n ]\nwho live in the Giant God Realm[XENO:n ]\nand have done nothing wrong.[XENO:wait wait=key ]"
     },
     {
       "$id": 21,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]He has to be stopped.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT9 ]We must stop that at all costs.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
@@ -123,12 +123,12 @@
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]We tried, once. A lot of people were killed.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT2 ]We did.[XENO:n ]\nAnd many of us were killed.[XENO:wait wait=key ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "He can no longer see anything,[XENO:n ]\nnot even the teachings of Maynus-sama.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "He can't see anything else now[XENO:line ] not even[XENO:n ]\nthe teachings of Maynus-sama[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -138,17 +138,17 @@
     {
       "$id": 26,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Most likely the Machine God capital.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Probably in the Machine God Capital.[XENO:wait wait=key ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "He's trying to restore its former glory all by himself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "I suppose he's trying to restore[XENO:n ]\nour former glory all by himself.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I feel sorry for him.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]That's a sad story[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
@@ -158,42 +158,42 @@
     {
       "$id": 30,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]I haven't forgotten, or forgiven![XENO:n ]\nBut Egil's clearly suffered a lot in his life.[XENO:n ]\nDon't you think so, Rein?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Of course I haven't forgotten! I can't forgive him![XENO:n ]\nBut it's sad what Egil's made of his life.[XENO:n ]\nDon't you think so, Rein[XENO:line ]?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 125,
-      "name": "[XENO:act act=EVT4 ]All I know is, this stinks.[XENO:n ]\nWho cares what he's been through?[XENO:wait wait=key ][XENO:act act=EVT_EXT10 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT4 ]I don't know. I'm just angry.[XENO:n ]\nI can't bring myself to care how a guy like that feels[XENO:line ][XENO:wait wait=key ][XENO:act act=EVT_EXT10 ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "Rein![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Rein[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT7 ]I understand about Egil. But why us?[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT7 ]I think I understand Egil now. But why us?[XENO:wait wait=key ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT9 ]You should be aware that Shulk's sword, the Monado,[XENO:n ]\nhas the power to destroy Machine God weaponry.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT9 ]Just so we're clear, Shulk's sword, the Monado,[XENO:n ]\ncan slice right through your Machine God Realm's weapons.[XENO:wait wait=key ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It's said that it was once the sword of the Giant God.[XENO:n ]\nDoesn't the very sight of it make you quiver?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]They say it was once the Giant God's sword.[XENO:n ]\nSurely you must despise it?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Zanza...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Zanza[XENO:line ] is it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ][XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
@@ -203,22 +203,22 @@
     {
       "$id": 39,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]If you're gonna kill Egil, you'll[XENO:n ]\nneed all of that sword's power.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Well, if we're to kill Egil,[XENO:n ]\nwe'll need that power too.[XENO:wait wait=key ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "That's how strong Egil is.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
+      "name": "That's just how powerful[XENO:n ]\nhe has become.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "But enough talk, you must be tired.[XENO:n ]\nTake your time and think it over.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In any case, you must be exhausted.[XENO:n ]\nThere's no rush to give me an answer.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "Until the young lady's treatment has finished[XENO:n ]\nfeel free to spend time in our village.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Feel free to rest here in the village[XENO:n ]\nuntil the young lady's treatment is finished.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

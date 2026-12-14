@@ -13,17 +13,17 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "Right here! Thanks for the help, Shulk.[XENO:wait wait=key ]"
+      "name": "Here we are![XENO:n ]\nThanks for the help, Shulk.[XENO:wait wait=key ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT19 ]I'll start collecting them up.[XENO:n ]\nYou two hold on a sec.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT19 ]Right, I'll grab them real quick,[XENO:n ]\nso hang on a second.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "It's full of Ether Cylinders...[XENO:wait wait=key ]"
+      "name": "A whole wall of ether cylinders[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 4,
@@ -33,82 +33,82 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "Isn't there an Ether Cylinder[XENO:n ]\nfuelling station in the colony?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
+      "name": "There's a supply station for ether cylinders[XENO:n ]\nback in town, isn't there?[XENO:wait wait=key ][XENO:act act=EVT_EXT9 ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Well.[XENO:wait wait=key ]"
+      "name": "Well, yeah.[XENO:wait wait=key ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "Refining the ether takes a long time down there,[XENO:n ]\nand sometimes cylinderisation fails.[XENO:wait wait=key ]"
+      "name": "But refining ether takes time there,[XENO:n ]\nand the cylinders don't always turn out right.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "And there are so many cylinders here for us already.[XENO:n ]\nIt's more reliable than making them ourselves.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Here, though,[XENO:n ]\nthere are still all these cylinders of refined ether.[XENO:n ]\nIt's a safer bet than making our own.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Right. And Colony 9's Anti-Air Batteries and[XENO:n ]\nmobile artillery are standardised for these[XENO:n ]\ncylinders, so they can be used straight away.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Yeah. Colony 9's anti-air guns and self-propelled gun[XENO:n ]\nare designed to take these cylinders,[XENO:n ]\nso we can use them right away.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I see. You know, this place is in good[XENO:n ]\ncondition considering it's ancient.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Hmm[XENO:line ][XENO:n ]\nBut this place is ancient, isn't it?[XENO:n ]\nI'm amazed anything's survived without falling apart.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "It might be...[XENO:wait wait=key ]"
+      "name": "I think[XENO:line ][XENO:n ]\nthere's some kind of technology here[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "That there's some form of technology[XENO:n ]\nbeing used to preserve it.[XENO:wait wait=key ]"
+      "name": "that lets them store the energy[XENO:n ]\nwithout it dissipating.[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "It's just a shame we don't understand its secret.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's frustrating,[XENO:n ]\nbut we still don't understand how it works[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Shulk...?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Shulk[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT31 ]But I'll solve it one day and show you.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT31 ]But I'll figure it out one day. You'll see.[XENO:wait wait=key ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "If it's just technology that someone created[XENO:n ]\nin the past, it's not incomprehensible.[XENO:wait wait=key ]"
+      "name": "If someone developed this technology in the past,[XENO:n ]\nthen it isn't just a fantasy.[XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "We'll come to understand it one day.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sure we'll get there one day too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Don't go trying too hard.[XENO:wait wait=key ]"
+      "name": "Don't push yourself too hard.[XENO:wait wait=key ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]We can come and get Ether Cylinders whenever we need[XENO:n ]\nthem. Besides, it's a good place for Defence Force training.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Coming to get these whenever we need them[XENO:n ]\nmakes good training for the Defence Force anyway![XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Yeah, so good that you didn't even want to[XENO:n ]\ncome here without Shulk to back you up![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ]"
+      "name": "[XENO:act act=EVT_EXT4 ]You've got Shulk helping you out,[XENO:n ]\nso don't act so high and mighty![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ]"
     },
     {
       "$id": 21,
@@ -123,12 +123,12 @@
     {
       "$id": 23,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT16 ]Just come by yourself from now on.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT16 ]Honestly, you're coming here on your own from now on![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Shh, be quiet...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Shh, quiet[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

@@ -18,82 +18,82 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Chew on that, Apocawhatever![XENO:n ]\nWe did it, Shulk![XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Serves you right![XENO:n ]\nWe did it, Shulk![XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Oi![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]H-hey[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ngh[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Whoa![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A-amazing[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "What's happened to the Monado?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is this what the Monado's become[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "The moment the Apocrypha field vanished...[XENO:n ]\nAmazing, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "As soon as the Apocrypha field vanished[XENO:line ][XENO:n ]\nIncredible, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Now we're talking! Next up - Egil![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]We can do this, Shulk![XENO:n ]\nWith this, even Egil...![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Can you go on?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Are you all right?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]Me? I'm all right.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT1 ]Yeah, I'm fine.[XENO:wait wait=key ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Come on. We have to stop Egil.[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Let's hurry![XENO:n ]\nWe've got to stop Egil![XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Back on track, just like I said.[XENO:n ]\nThe kid'll come through.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We're in good shape![XENO:n ]\nWe can pull this off.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Naturally. Everything is falling into place.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Of course.[XENO:n ]\nIt's “meant to happen that way.”[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]You can say that again.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Heh, can't argue with that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "But only as long as we remain[XENO:n ]\nwithin the margins of fate.[XENO:wait wait=key ]"
+      "name": "As long as we're still within the flow[XENO:line ][XENO:wait wait=key ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "I know not how things will proceed from this point.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But who knows what will happen beyond this point?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

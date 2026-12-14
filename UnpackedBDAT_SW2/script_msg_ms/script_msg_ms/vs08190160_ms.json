@@ -13,12 +13,12 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]The ancestral altar lies deep beneath the seals.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](The altar of the imperial ancestors is beyond many layers of seals.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ]What trials await me, I wonder?[XENO:n ]\nI must not lose focus![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ](What trials await me[XENO:line ]?[XENO:n ]\nI must stay on my guard.)[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

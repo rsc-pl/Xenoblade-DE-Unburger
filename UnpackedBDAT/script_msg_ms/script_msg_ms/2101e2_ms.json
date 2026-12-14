@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "Oh, Riki... It's you.[XENO:wait wait=key ][System:PageBreak ]Why are you looking at me[XENO:n ]\nlike that? Do not be worried.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, Riki[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Why the long face?[XENO:n ]\nYou needn't worry about me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -38,17 +38,17 @@
     {
       "$id": 6,
       "style": 126,
-      "name": "I was thinking about my father and older[XENO:n ]\nbrother. It seems I got a little sentimental.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was thinking of Father and my older brother.[XENO:n ]\nPerhaps I was being a little sentimental[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "They were a truly wonderful[XENO:n ]\nfather and brother-mo.[XENO:wait wait=key ][System:PageBreak ]Riki respects them-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They were a wonderful father[XENO:n ]\nand older brother-mo.[XENO:wait wait=key ][System:PageBreak ]Riki respects them both-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "Hehe, I see.[XENO:n ]\nThank you.[XENO:wait wait=key ][System:PageBreak ]I'm proud to have been my father's daughter[XENO:n ]\nand my older brother's younger sister.[XENO:wait wait=key ][System:PageBreak ]Those were truly happy times.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe, I see[XENO:line ][XENO:n ]\nThank you.[XENO:wait wait=key ][System:PageBreak ]I'm proud to have been Father's daughter and[XENO:n ]\nmy brother's younger sister.[XENO:wait wait=key ][System:PageBreak ]Those were truly happy times[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
@@ -63,7 +63,7 @@
     {
       "$id": 11,
       "style": 126,
-      "name": "Riki is so frustrated that he[XENO:n ]\ncouldn't save them-mo.[XENO:wait wait=key ][System:PageBreak ]He's unworthy of being the Hero-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki's so upset[XENO:n ]\nhe couldn't save them-mo[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Riki's not fit to be a hero-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,17 +73,17 @@
     {
       "$id": 13,
       "style": 126,
-      "name": "Riki will go give the title of Hero[XENO:n ]\nto Oka-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki will go and[XENO:n ]\ngive Oka the title of hero-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]So Oka was next in line[XENO:n ]\nto be the hero?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]So Oka is the next hero...?[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "Sorry, Riki.[XENO:wait wait=key ][System:PageBreak ]I spoke out of turn.[XENO:n ]\nYou are not to blame.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, no, that's not what I meant, Riki.[XENO:wait wait=key ][System:PageBreak ]I'm sorry.[XENO:n ]\nI gave you the wrong impression.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
@@ -98,37 +98,37 @@
     {
       "$id": 18,
       "style": 126,
-      "name": "But... Riki couldn't[XENO:n ]\ndo anything-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But[XENO:line ][XENO:n ]\nRiki couldn't do anything-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "But you have saved me[XENO:n ]\nmore than once.[XENO:wait wait=key ][System:PageBreak ]Be proud of your achievements.[XENO:n ]\nI think you're a great warrior![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hold your head high.[XENO:wait wait=key ][System:PageBreak ]You've helped me, Riki,[XENO:n ]\nmore times than I can count.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "If Melia-chan[XENO:n ]\nsays so...[XENO:wait wait=key ][System:PageBreak ]Riki will get stronger-mo![XENO:wait wait=key ][System:PageBreak ]He'll never make Melia-chan sad again-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "If Melia-chan[XENO:n ]\nsays so[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Riki will get even stronger-mo![XENO:wait wait=key ][System:PageBreak ]Riki will never make Melia-chan[XENO:n ]\nfeel sad again-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "That's the Riki I remember![XENO:n ]\nThank you, Riki. You are sweet.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe, that's the spirit.[XENO:n ]\nThank you, Riki[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "Heh. That's not like you, Riki.[XENO:wait wait=key ][System:PageBreak ]What happened to the confidence[XENO:n ]\nyou had when we first met?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh[XENO:line ][XENO:n ]\nThis isn't like you, Riki.[XENO:wait wait=key ][System:PageBreak ]Where did the confidence you had when we met go?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "It went somewhere[XENO:n ]\nelse-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It went away somewhere-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "There's no need[XENO:n ]\nto torment yourself, Riki.[XENO:wait wait=key ][System:PageBreak ]I've come to terms[XENO:n ]\nwith what happened[XENO:wait wait=key ][System:PageBreak ]to my father and older[XENO:n ]\nbrother in my own way.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You needn't worry, Riki.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I believe I've come to terms, in my own way,[XENO:n ]\nwith what happened to Father and my older brother.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
@@ -148,12 +148,12 @@
     {
       "$id": 28,
       "style": 126,
-      "name": "And I appreciate it, Riki.[XENO:n ]\nThank you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Suddenly I feel I can rely on you.[XENO:n ]\nThank you, Riki[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "I am feeling positively ebullient.[XENO:n ]\nNow, let us return to the others.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm sorry I worried you.[XENO:n ]\nShall we go back to the others?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -163,22 +163,22 @@
     {
       "$id": 31,
       "style": 126,
-      "name": "What makes you say that?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "Riki loves Melia-chan, so he can[XENO:n ]\nsee right through everything-mo![XENO:wait wait=key ][System:PageBreak ]That's why hiding things isn't good-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki loves Melia-chan so much,[XENO:n ]\nhe can see right through her-mo![XENO:wait wait=key ][System:PageBreak ]So don't hide things-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 126,
-      "name": "I suppose... But you still seem[XENO:n ]\nfar too confident about this.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh[XENO:line ][XENO:n ]\nYou're very sure of yourself.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "When Riki was little,[XENO:n ]\nDonga said this often-mo.[XENO:wait wait=key ][System:PageBreak ]Lying to yourself weighs on your heart-mo.[XENO:wait wait=key ][System:PageBreak ]Tell too many[XENO:n ]\nlies...[XENO:wait wait=key ][System:PageBreak ]Someday the weight will crush you-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When Riki was little,[XENO:n ]\nDonga used to say-mo:[XENO:wait wait=key ][System:PageBreak ]Lying about your own feelings[XENO:n ]\nputs a weight on your heart-mo.[XENO:wait wait=key ][System:PageBreak ]Lie too much,[XENO:wait wait=key ][System:PageBreak ]and one day you'll be crushed[XENO:n ]\nbeneath their weight-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
@@ -188,7 +188,7 @@
     {
       "$id": 36,
       "style": 126,
-      "name": "Thank you for sharing your[XENO:n ]\npeople's wisdom with me, Riki.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's quite[XENO:n ]\nan interesting tale.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
@@ -198,67 +198,67 @@
     {
       "$id": 38,
       "style": 126,
-      "name": "I would love to do so freely,[XENO:n ]\nbut it is never that simple.[XENO:wait wait=key ][System:PageBreak ]A person in my position has[XENO:n ]\ncertain constraints set upon them.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh[XENO:line ] Perhaps. If[XENO:n ]\nonly it were that simple[XENO:line ][XENO:wait wait=key ][System:PageBreak ]For someone in my[XENO:n ]\nposition, it isn't so easy.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 126,
-      "name": "Melia-chan... Maybe because you are a princess?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Because Melia-chan[XENO:n ]\nis a princess-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "Exactly.[XENO:wait wait=key ][System:PageBreak ]I was brought up a certain way[XENO:n ]\nand in a particular environment.[XENO:wait wait=key ][System:PageBreak ]So...I need time, Riki.[XENO:wait wait=key ][System:PageBreak ]Time to learn how to live with[XENO:n ]\nmore freedom than I am used to.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I imagine so.[XENO:wait wait=key ][System:PageBreak ]It's how I was brought up,[XENO:n ]\nand how I was taught to behave.[XENO:wait wait=key ][System:PageBreak ]But from now on,[XENO:wait wait=key ][System:PageBreak ]I'll have to find ways[XENO:n ]\nto live a little more freely.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 126,
-      "name": "Melia-chan is feeling a little better-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan[XENO:n ]\nlooks a little happier now-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "Each second I'm with you makes[XENO:n ]\nmy heart feel lighter and lighter![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. Just being with you, Riki,[XENO:n ]\nsomehow makes my heart feel lighter[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "Melia-chan praised[XENO:n ]\nRiki-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan praised me-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 126,
-      "name": "As am I, Riki. As am I.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thank you, Riki. As always.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 126,
-      "name": "Melia-chan, that's[XENO:n ]\nnot good-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-chan, that's not good-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 126,
-      "name": "No, I understand you well, Riki.[XENO:n ]\nI hear your words.[XENO:wait wait=key ][System:PageBreak ]But someone in my position[XENO:n ]\nis not afforded such luxuries.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Of course I understand[XENO:n ]\nwhat you're saying, Riki.[XENO:wait wait=key ][System:PageBreak ]But someone in my position[XENO:n ]\ncan't do that so easily.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 126,
-      "name": "If you keep that up, Melia-chan will[XENO:n ]\nget crushed someday-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then Melia-chan[XENO:n ]\nwill get crushed one day-mo[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 126,
-      "name": "Do not worry, Riki. I have you[XENO:n ]\nhere to keep that from happening.[XENO:wait wait=key ][System:PageBreak ]You can carry my heart for me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't worry.[XENO:n ]\nI have you, Riki, and everyone else.[XENO:wait wait=key ][System:PageBreak ]I'm sure I can bear it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 126,
-      "name": "All right-mo.[XENO:wait wait=key ][System:PageBreak ]Riki will support[XENO:n ]\nMelia-chan-mo![XENO:wait wait=key ][System:PageBreak ]Nothing is impossible for Hero Riki-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]All right-mo.[XENO:wait wait=key ][System:PageBreak ]Riki will always[XENO:n ]\nsupport Melia-chan-mo![XENO:wait wait=key ][System:PageBreak ]Nothing is impossible for Hero Riki-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 126,
-      "name": "Hehe. You are very sweet.[XENO:n ]\nThank you, Riki.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh[XENO:line ][XENO:n ]\nThank you, Riki.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

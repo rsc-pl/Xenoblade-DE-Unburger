@@ -13,27 +13,27 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "What's this?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]What's this?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "Hero Riki fought hard and beat the fish-mo.[XENO:n ]\nIt's delicious grilled. Eat up, Dunban-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hero Riki fought a great battle and beat the fish-mo.[XENO:n ]\nIt's yummy grilled, so eat up, Dunban-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "I thought you said you couldn't move if you didn't rest.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Didn't you say you couldn't move without a rest?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "R-Riki couldn't move-mo. But Riki was hungry too-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I couldn't move-mo.[XENO:n ]\nBut I was hungry too-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "How considerate of you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]You've got a good heart, haven't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,12 +43,12 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Don't try to hide it. You realised[XENO:n ]\nMelia was lagging behind.[XENO:wait wait=key ]"
+      "name": "Don't hide it.[XENO:n ]\nMelia looked pretty tired.[XENO:wait wait=key ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "She would never admit how tired she was.[XENO:n ]\nThat's the real reason you asked.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "She's not the sort to admit she needs to rest for her own sake[XENO:line ][XENO:n ]\nThat's why you did it, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

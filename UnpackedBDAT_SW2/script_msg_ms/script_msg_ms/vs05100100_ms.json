@@ -18,67 +18,67 @@
     {
       "$id": 2,
       "style": 125,
-      "name": "But he is alive. I can feel it.[XENO:wait wait=key ]"
+      "name": "[XENO:line ]But I know this.[XENO:n ]\nHe's alive.[XENO:wait wait=key ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT12 ]We may not be joined by blood,[XENO:n ]\nbut he's like a son to me.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT12 ]We weren't related by blood,[XENO:n ]\nbut he was my son.[XENO:wait wait=key ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I'd know if he were dead.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]He's not the sort to die that easily![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "Some of the people in[XENO:n ]\nColony 9 got eaten...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But what if they ate him,[XENO:n ]\nlike the people in Colony 9[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Rein![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]Rein[XENO:line ]![XENO:wait wait=key ][XENO:act act=EVT_EXT15 ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT10 ]Sorry. Forget I said that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT10 ]S-sorry! I didn't mean to[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]They don't kill Homs right away.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ]They don't kill the Homs they capture right away.[XENO:wait wait=key ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "If that bronze-faced one took him,[XENO:n ]\nwe still have some time left.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "All the more so if that red-faced one[XENO:n ]\nsaid he'd be waiting for you.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT4 ]Are you sure?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT4 ]Is that really true!?[XENO:wait wait=key ][XENO:act act=EVT_EXT6 ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]Boy, that blade was once Dunban's.[XENO:wait wait=key ]"
+      "name": "[XENO:act act=EVT_EXT1 ][XENO:line ]Boy, that sword of yours[XENO:n ]\nis the hero Dunban's, isn't it?[XENO:wait wait=key ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "I'm not sure why you have it, but we're[XENO:n ]\ngoing to need its full power.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "I don't know how it came to be in your hands,[XENO:n ]\nbut I'd like to borrow its power.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT1 ]You can count on me.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT1 ]Of course. I was planning to help.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,12 +88,12 @@
     {
       "$id": 16,
       "style": 125,
-      "name": "It's where they take all the Homs they kidnap.[XENO:n ]\nIf Juujuu's alive, that's where he'll be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "They always take their Homs captives there.[XENO:n ]\nIf Juujuu's anywhere, it's there.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 125,
-      "name": "Gather your things. We're moving out.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We'll leave as soon as we're ready.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

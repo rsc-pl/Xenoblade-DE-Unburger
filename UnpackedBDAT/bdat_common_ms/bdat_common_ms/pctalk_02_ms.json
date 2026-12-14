@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "You too, Rein![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And Rein will too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -58,7 +58,7 @@
     {
       "$id": 10,
       "style": 126,
-      "name": "[XENO:trust trust=f:3:20 ]I'd like to hear too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:3:20 ]I'd like to hear it too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
@@ -138,7 +138,7 @@
     {
       "$id": 26,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:50 ]Look them in the eye, Rein.[XENO:wait wait=key ][System:PageBreak ]What they want to say[XENO:line ]\nI'm sure you'll understand.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:50 ]Look them in the eye, Rein.[XENO:wait wait=key ][System:PageBreak ]I'm sure you'll understand [XENO:line ]what they're trying to say.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -148,7 +148,7 @@
     {
       "$id": 28,
       "style": 126,
-      "name": "[XENO:trust trust=f:8:20 ]I'd like to hear too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:8:20 ]I'd like to hear it too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
@@ -183,7 +183,7 @@
     {
       "$id": 35,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:50 ]Once you've heard it[XENO:line ][XENO:n ]\ncan you shoulder it, Rein?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:50 ]Once you've heard them out,[XENO:line ][XENO:n ]\ncan you take on that burden, Rein?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
@@ -238,7 +238,7 @@
     {
       "$id": 46,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:20 ]I'd like to know as well.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:20 ]I'd like to hear it too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
@@ -263,12 +263,12 @@
     {
       "$id": 51,
       "style": 126,
-      "name": "Hehe.[XENO:wait wait=key ][System:PageBreak ]Let's hear Riki's story[XENO:n ]\nanother time when we can take our time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe.[XENO:wait wait=key ][System:PageBreak ]Let's hear Riki's story[XENO:n ]\nwhen we have more time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:20 ]Yes, do. I too would like to know.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:20 ]Yes, I'd like to know too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
@@ -303,7 +303,7 @@
     {
       "$id": 59,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:50 ]Right. Dunban and I will hear you out.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:50 ]That's right. Dunban and I can talk it through with you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 60,
@@ -338,7 +338,7 @@
     {
       "$id": 66,
       "style": 126,
-      "name": "What are you thinking about?[XENO:wait wait=key ][System:PageBreak ]You'd do the same, Carna.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's on your mind?[XENO:wait wait=key ][System:PageBreak ]You'd do the same, Carna, wouldn't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 67,
@@ -358,7 +358,7 @@
     {
       "$id": 70,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:20 ]Yes. I too would like to hear more.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:20 ]Yes, I'd like to know too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 71,
@@ -398,7 +398,7 @@
     {
       "$id": 78,
       "style": 126,
-      "name": "[XENO:type type=think ]When you put it like that,[XENO:n ]\nI'm a little bothered.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]When you put it like that,[XENO:n ]\nsomething about it bothers me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 79,
@@ -408,12 +408,12 @@
     {
       "$id": 80,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:50 ][XENO:type type=think ]She's so composed[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Carna[XENO:line ][XENO:n ]\nShe's really quite grown-up.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:50 ][XENO:type type=think ]She's so composed[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Carna's[XENO:line ][XENO:n ]\njust so grown-up.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 81,
       "style": 126,
-      "name": "Something wrong, Fiorung?[XENO:n ]\nLet's hear what they have to say.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong, Fiorung? Come [XENO:n ]\non, let's hear the story together.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 82,
@@ -448,17 +448,17 @@
     {
       "$id": 88,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:20 ]Quite. As are we all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:20 ]Yes, I'd like to know too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 89,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:50 ]As am I. Speak.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:50 ]Very well. Tell us your tale.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 90,
       "style": 126,
-      "name": "[XENO:type type=think ]Speak[XENO:line ]she says.[XENO:wait wait=key ][System:PageBreak ]But that's part of Melia's charm too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]'Tell us your tale'[XENO:line ]huh?[XENO:wait wait=key ][System:PageBreak ]Still, that's part of Melia's charm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 91,
@@ -518,12 +518,12 @@
     {
       "$id": 102,
       "style": 126,
-      "name": "The Hero and the hero team up-mo![XENO:wait wait=key ][System:PageBreak ]We'll solve it in no time-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "The brave champion and the hero join forces-mo![XENO:wait wait=key ][System:PageBreak ]We'll solve it in no time-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 103,
       "style": 126,
-      "name": "[XENO:trust trust=f:18:20 ]Yeah. I'd like to know too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:18:20 ]I'd like to hear it too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 104,
@@ -558,7 +558,7 @@
     {
       "$id": 110,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:50 ]As Melia says,[XENO:n ]\nit's hard to understand from that alone.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:50 ]Melia's right,[XENO:n ]\nwe can't tell much from what we've heard.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 111,
@@ -573,7 +573,7 @@
     {
       "$id": 113,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:50 ][XENO:type type=think ]The details[XENO:line ]huh.[XENO:wait wait=key ][System:PageBreak ]Somehow,[XENO:n ]Melia's so formal.[XENO:wait wait=key ][System:PageBreak ]Huh?[XENO:wait wait=key ][System:PageBreak ]Am I interested in Melia?[XENO:wait wait=key ][System:PageBreak ]No, no, no.[XENO:n ]\nNo way.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:50 ][XENO:type type=think ]('The details,' [XENO:line ]huh...[XENO:wait wait=key ][System:PageBreak ]Melia [XENO:n ]\nis always so formal.[XENO:wait wait=key ][System:PageBreak ]Huh?[XENO:wait wait=key ][System:PageBreak ]Wait... am I thinking of Melia that way?[XENO:wait wait=key ][System:PageBreak ]No, no, no. [XENO:n ]\nAbsolutely not.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 114,
@@ -603,7 +603,7 @@
     {
       "$id": 119,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:50 ]Melia, I'll listen too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:50 ]Melia, I'll listen with you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 120,
@@ -613,7 +613,7 @@
     {
       "$id": 121,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:20 ]Yes, I'd like to hear too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:20 ]I'd like to hear it too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 122,
@@ -658,7 +658,7 @@
     {
       "$id": 130,
       "style": 126,
-      "name": "[XENO:trust trust=f:1:-20 ]Don't worry. It can't be helped.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:1:-20 ]Hmm. I guess it can't be helped.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 131,
@@ -693,12 +693,12 @@
     {
       "$id": 137,
       "style": 126,
-      "name": "[XENO:trust trust=f:3:-50 ]Just hearing them out[XENO:line ][XENO:n ]\nIsn't that cruel?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:3:-50 ]You're just going to [XENO:line ][XENO:n ]\nlisten and leave it at that? Isn't that a bit cruel?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 138,
       "style": 126,
-      "name": "Yeah[XENO:line ]sorry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah[XENO:line ]I'm sorry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 139,
@@ -718,7 +718,7 @@
     {
       "$id": 142,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:-20 ]For the sake of what must be done[XENO:line ][XENO:n ]\nIt cannot be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:-20 ]We have other things we must do.[XENO:line ][XENO:n ]\nI'm afraid it can't be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 143,
@@ -768,7 +768,7 @@
     {
       "$id": 152,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:-50 ]What was that all about?[XENO:n ]\nThat wasn't like you at all![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:-50 ]What's gotten into you?! [XENO:n ]\nThat's not like you![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 153,
@@ -803,17 +803,17 @@
     {
       "$id": 159,
       "style": 126,
-      "name": "I've got nothing to say to that[XENO:n ][XENO:line ]\nSorry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't argue with [XENO:n ]\n[XENO:line ]that... Sorry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 160,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:-20 ]For the sake of what must be done[XENO:line ][XENO:n ]\nIt cannot be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:-20 ]We have other things we must do.[XENO:line ][XENO:n ]\nI'm afraid it can't be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 161,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:-50 ]What is the meaning of this?[XENO:wait wait=key ][System:PageBreak ]Isn't your only merit your compassion?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:-50 ]What's gotten into you?[XENO:wait wait=key ][System:PageBreak ]Isn't looking out for people the one thing you're good at?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 162,
@@ -873,7 +873,7 @@
     {
       "$id": 173,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:-50 ]Such a hesitant reply[XENO:line ][XENO:n ]\nFiorung, is something troubling you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:-50 ]You're hesitating... Is [XENO:line ][XENO:n ]\nsomething troubling you, Fiorung?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 174,
@@ -898,12 +898,12 @@
     {
       "$id": 178,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:-20 ]For the sake of what must be done[XENO:line ][XENO:n ]\nIt cannot be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:-20 ]We have other things we must do.[XENO:line ][XENO:n ]\nI'm afraid it can't be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 179,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:-50 ]Do you not regret your choice?[XENO:n ]\nI wonder what Shulk would think...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:-50 ]Will you not regret your choice?[XENO:n ]\nI wonder what Shulk would think...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 180,
@@ -953,7 +953,7 @@
     {
       "$id": 189,
       "style": 126,
-      "name": "You're right[XENO:line ]You're right, Fiorung.[XENO:wait wait=key ][System:PageBreak ]I'm sorry.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're [XENO:line ]right, Fiorung.[XENO:wait wait=key ][System:PageBreak ]I'm sorry.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 190,
@@ -988,7 +988,7 @@
     {
       "$id": 196,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:-20 ]For the sake of what must be done[XENO:line ][XENO:n ]\nIt cannot be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:-20 ]We have a duty to fulfil.[XENO:line ][XENO:n ]\nFor now, that has to come first.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 197,
@@ -1023,7 +1023,7 @@
     {
       "$id": 203,
       "style": 126,
-      "name": "[XENO:trust trust=f:8:-50 ]Carna, I'll help too.[XENO:n ]\nStill no good?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:8:-50 ]Carna, I'll help too.[XENO:n ]\nWould that make a difference?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 204,
@@ -1078,7 +1078,7 @@
     {
       "$id": 214,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:-20 ]For the sake of what must be done[XENO:line ][XENO:n ]\nIt cannot be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:-20 ]We have other things we must do.[XENO:line ][XENO:n ]\nI'm afraid it can't be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 215,
@@ -1113,7 +1113,7 @@
     {
       "$id": 221,
       "style": 126,
-      "name": "[XENO:trust trust=f:9:-50 ]You're not just answering[XENO:n ]\naccording to your mood, are you?[XENO:wait wait=key ][System:PageBreak ]That's no good.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:9:-50 ]You're not just [XENO:n ]\nanswering on a whim, are you?[XENO:wait wait=key ][System:PageBreak ]That wouldn't be right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 222,
@@ -1133,7 +1133,7 @@
     {
       "$id": 225,
       "style": 126,
-      "name": "A reward!?[XENO:wait wait=key ][System:PageBreak ]Riki wants a reward-mo![XENO:n ]\nThen I'll come back later-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "A reward?![XENO:wait wait=key ][System:PageBreak ]I want a reward-mo![XENO:n ]\nThen I'll come back later-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 226,
@@ -1163,12 +1163,12 @@
     {
       "$id": 231,
       "style": 126,
-      "name": "But, but[XENO:line ][XENO:n ]\nI really can't right now-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "B-but[XENO:line ][XENO:n ]\nI still can't do it right now-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 232,
       "style": 126,
-      "name": "[XENO:trust trust=f:20:-20 ]For the sake of what must be done[XENO:line ][XENO:n ]\nIt cannot be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:20:-20 ]We have other things we must do.[XENO:line ][XENO:n ]\nI'm afraid it can't be helped for now.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 233,
@@ -1193,7 +1193,7 @@
     {
       "$id": 237,
       "style": 126,
-      "name": "Forgive me, Shulk. I'm just[XENO:n ]\nwaiting for the right time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Forgive me, Shulk. I'm only trying[XENO:n ]\nto decide when the time is right.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 238,
@@ -1203,7 +1203,7 @@
     {
       "$id": 239,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:-50 ]Come on![XENO:n ]\nThen I'll do it for you[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:-50 ]What?! [XENO:n ]\nThen I'll do it instead![XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 240,
@@ -1213,7 +1213,7 @@
     {
       "$id": 241,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:-20 ]It's OK, Melia. I understand.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:-20 ]Hmm. I guess it can't be helped.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 242,
@@ -1238,7 +1238,7 @@
     {
       "$id": 246,
       "style": 126,
-      "name": "I do.[XENO:wait wait=key ][System:PageBreak ]But now is not the time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes...[XENO:wait wait=key ][System:PageBreak ]But for now, there's nothing we can do.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 247,
@@ -1278,7 +1278,7 @@
     {
       "$id": 254,
       "style": 126,
-      "name": "[XENO:trust trust=f:0:50 ]With Shulk and me together,[XENO:n ]\nnothing can stand in our way.[XENO:wait wait=key ][System:PageBreak ]Just sit back and wait![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:0:50 ]With Shulk and me together,[XENO:n ]\nnothing can stand in our way.[XENO:wait wait=key ][System:PageBreak ]Don't worry, just wait for us![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 255,
@@ -1348,7 +1348,7 @@
     {
       "$id": 268,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:20 ]Indeed, let us resolve the matter swiftly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:20 ]Let's resolve this without delay.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 269,
@@ -1373,7 +1373,7 @@
     {
       "$id": 273,
       "style": 126,
-      "name": "I'm gonna be needing your help[XENO:n ]\n'n' all, Shulk![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah, Shulk! I'll [XENO:n ]\nneed your help too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 274,
@@ -1393,7 +1393,7 @@
     {
       "$id": 277,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:20 ]Yes. I too will give it my all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:20 ]I'll do everything I can too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 278,
@@ -1438,22 +1438,22 @@
     {
       "$id": 286,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:20 ]Indeed, let us resolve the matter swiftly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:20 ]Let's resolve this without delay.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 287,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:50 ]I shall count on your brute strength.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:50 ]I'm counting on that ridiculous strength of yours.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 288,
       "style": 126,
-      "name": "H-Hey![XENO:n ]\nThere's no need for the brute part![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "H-hey![XENO:n ]\nYou could leave out the 'ridiculous' part![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 289,
       "style": 126,
-      "name": "[XENO:trust trust=f:1:20 ]Yeah. We'll sort this for definite![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:1:20 ]Yeah! We'll make this a success![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 290,
@@ -1473,7 +1473,7 @@
     {
       "$id": 293,
       "style": 126,
-      "name": "[XENO:trust trust=f:6:50 ]Sure. I can't let Fiorung go[XENO:n ]\nalone. I'm coming along too![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:6:50 ]Sure. I'd worry if Fiorung went[XENO:n ]\nalone. I'm coming along too![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 294,
@@ -1483,7 +1483,7 @@
     {
       "$id": 295,
       "style": 126,
-      "name": "[XENO:trust trust=f:11:20 ]Yes. I too will give it my all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:11:20 ]I'll do everything I can too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 296,
@@ -1498,7 +1498,7 @@
     {
       "$id": 298,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:20 ]That's right! I'll help too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:20 ]I'll help too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 299,
@@ -1523,17 +1523,17 @@
     {
       "$id": 303,
       "style": 126,
-      "name": "Thanks, Riki![XENO:wait wait=key ][System:PageBreak ]Right, let's do it![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks, Riki.[XENO:wait wait=key ][System:PageBreak ]Come on, let's go![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 304,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:20 ]Indeed, let us resolve the matter swiftly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:20 ]Let's resolve this without delay.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 305,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:50 ]I'll do my best too![XENO:wait wait=key ][System:PageBreak ][XENO:line ]I just wanted to imitate you a little.[XENO:n ]\nPay it no mind.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:50 ]I'll do my best too![XENO:wait wait=key ][System:PageBreak ][XENO:line ]I just wanted to try saying it like [XENO:n ]\nthat. Don't mind me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 306,
@@ -1543,7 +1543,7 @@
     {
       "$id": 307,
       "style": 126,
-      "name": "[XENO:trust trust=f:2:20 ]Yeah, let's sort this out![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:2:20 ]Yes! Let's make sure we succeed![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 308,
@@ -1553,7 +1553,7 @@
     {
       "$id": 309,
       "style": 126,
-      "name": "I can't let everyone down, can I?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah! I'll have to live up to your expectations![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 310,
@@ -1588,7 +1588,7 @@
     {
       "$id": 316,
       "style": 126,
-      "name": "[XENO:trust trust=f:15:20 ]That's right! I'll help too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:15:20 ]I'll help too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 317,
@@ -1608,17 +1608,17 @@
     {
       "$id": 320,
       "style": 126,
-      "name": "[XENO:trust trust=f:16:50 ][XENO:type type=anger ]Now the Hero and the hero join forces-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:16:50 ][XENO:type type=anger ]Now the brave champion and the hero join forces-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 321,
       "style": 126,
-      "name": "Thanks, Riki.[XENO:n ]\nI can feel my strength returning![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Thanks, Riki.[XENO:n ]\nI can feel my strength welling up![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 322,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:20 ]Indeed, let us resolve the matter swiftly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:20 ]Let's resolve this without delay.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 323,
@@ -1633,7 +1633,7 @@
     {
       "$id": 325,
       "style": 126,
-      "name": "[XENO:trust trust=f:3:20 ]Yeah. We'll sort this all out![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:3:20 ]Yeah! We'll make this a success![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 326,
@@ -1653,7 +1653,7 @@
     {
       "$id": 329,
       "style": 126,
-      "name": "[XENO:trust trust=f:8:50 ]Don't forget about me, Carna![XENO:n ]\nNow let's get this sorted, together![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:8:50 ]Don't forget about me, Carna. [XENO:n ]\nWe're seeing this through together![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 330,
@@ -1668,7 +1668,7 @@
     {
       "$id": 332,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:50 ]Such reassuring words[XENO:line ][XENO:n ]\nI should follow your example.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:50 ]That's encouraging. [XENO:line ][XENO:n ]\nI ought to follow your example.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 333,
@@ -1678,12 +1678,12 @@
     {
       "$id": 334,
       "style": 126,
-      "name": "[XENO:trust trust=f:15:20 ]Yes. I too will give it my all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:15:20 ]I'll do everything I can too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 335,
       "style": 126,
-      "name": "[XENO:trust trust=f:15:50 ]If you say so, I'm not worried.[XENO:n ]\nI'll just sit back and watch from afar[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:15:50 ]If you say so, I can relax. Maybe [XENO:n ]\nI'll just watch from the sidelines[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 336,
@@ -1708,12 +1708,12 @@
     {
       "$id": 340,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:20 ]Indeed, let us resolve the matter swiftly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:20 ]Let's resolve this without delay.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 341,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:50 ]See it through, no matter what[XENO:line ][XENO:n ]\nNot easy, but I feel you can do it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:50 ]We'll see it through.[XENO:line ][XENO:n ]\nIt won't be easy, but I believe you can do it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 342,
@@ -1723,7 +1723,7 @@
     {
       "$id": 343,
       "style": 126,
-      "name": "[XENO:trust trust=f:4:20 ]Yeah, we'll definitely solve this![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:4:20 ]Yeah! We'll make this a success![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 344,
@@ -1748,7 +1748,7 @@
     {
       "$id": 348,
       "style": 126,
-      "name": "Riki doesn't need Rein's help-mo![XENO:wait wait=key ][System:PageBreak ][XENO:line ]But[XENO:n ]\nI'll count on you a little-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't need Rein's help-mo![XENO:wait wait=key ][System:PageBreak ][XENO:line ]But[XENO:n ]\nI'll count on you a little-mo.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 349,
@@ -1768,7 +1768,7 @@
     {
       "$id": 352,
       "style": 126,
-      "name": "[XENO:trust trust=f:16:20 ]Yes. I too will give it my all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:16:20 ]I'll do everything I can too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 353,
@@ -1783,7 +1783,7 @@
     {
       "$id": 355,
       "style": 126,
-      "name": "[XENO:trust trust=f:18:20 ]Right! I'll help out too![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:18:20 ]I'll help too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 356,
@@ -1798,7 +1798,7 @@
     {
       "$id": 358,
       "style": 126,
-      "name": "[XENO:trust trust=f:20:20 ]Indeed, let us resolve the matter swiftly.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:20:20 ]Let's resolve this without delay.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 359,
@@ -1813,7 +1813,7 @@
     {
       "$id": 361,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:20 ]Yeah! Let's get this sorted.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:20 ]Yeah! We'll make this a success![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 362,
@@ -1823,7 +1823,7 @@
     {
       "$id": 363,
       "style": 126,
-      "name": "I-I don't mind.[XENO:wait wait=key ][System:PageBreak ]No[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Thank you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I don't mind.[XENO:wait wait=key ][System:PageBreak ]No, I mean[XENO:line ][XENO:wait wait=key ][System:PageBreak ][XENO:line ]Thank you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 364,
@@ -1858,27 +1858,27 @@
     {
       "$id": 370,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:20 ]Yes. I too will give it my all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:20 ]I'll do everything I can too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 371,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:50 ]I'm with you in that resolve.[XENO:wait wait=key ][System:PageBreak ]I'll lend a hand, Melia![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:50 ]I'm with you.[XENO:wait wait=key ][System:PageBreak ]I'll lend you my strength, Melia![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 372,
       "style": 126,
-      "name": "You are most kind! I shall be[XENO:n ]\nrelying on you, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I couldn't ask for [XENO:n ]\nmore. I'll be relying on you, Dunban.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 373,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:20 ]Yeah! Let me help too![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:20 ]I'll help too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 374,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:50 ]When that happens, Melia,[XENO:wait wait=key ][System:PageBreak ]say, \"Look forward[XENO:n ]\n[XENO:line ]to it!\" Like that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:50 ]When that happens, Melia,[XENO:wait wait=key ][System:PageBreak ]\"Look forward to it!\"[XENO:n ]\n[XENO:line ]That's what you say.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 375,
@@ -1898,7 +1898,7 @@
     {
       "$id": 378,
       "style": 126,
-      "name": "Watching over me is not enough.[XENO:n ]\nWe are in need of your efforts too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Watching over me is not enough.[XENO:n ]\nWe need your strength too, Riki.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 379,
@@ -1918,7 +1918,7 @@
     {
       "$id": 382,
       "style": 126,
-      "name": "[XENO:trust trust=f:1:20 ]Yes, I feel relieved somehow.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:1:20 ]Yeah. I feel oddly relieved.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 383,
@@ -1933,12 +1933,12 @@
     {
       "$id": 385,
       "style": 126,
-      "name": "[XENO:trust trust=f:2:20 ]Yes, all settled.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:2:20 ]Yes, everything's sorted out.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 386,
       "style": 126,
-      "name": "[XENO:trust trust=f:2:50 ]Well done, Shulk.[XENO:n ]\nYou can stand on your own now.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:2:50 ]Well done, Shulk. You've [XENO:n ]\nreally come into your own.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 387,
@@ -1978,12 +1978,12 @@
     {
       "$id": 394,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:20 ]Yes. A job well done.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:20 ]Yes, we did good work.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 395,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:50 ][XENO:type type=think ]Shulk[XENO:line ][XENO:n ]\nHe looks so happy[XENO:line ][XENO:wait wait=key ][System:PageBreak ]What is this warm feeling?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:50 ][XENO:type type=think ]Shulk[XENO:line ][XENO:n ]\nHe looks so happy.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]Why does this make me feel so warm inside?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 396,
@@ -2008,12 +2008,12 @@
     {
       "$id": 400,
       "style": 126,
-      "name": "[XENO:trust trust=f:6:20 ]Yes, I feel relieved somehow.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:6:20 ]Yeah. I feel oddly relieved.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 401,
       "style": 126,
-      "name": "[XENO:trust trust=f:6:50 ]Rein, you can do it when you try.[XENO:n ]\nMaybe I should think better of you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:6:50 ]Rein, you can do it when you try.[XENO:n ]\nMaybe I should give you more credit.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 402,
@@ -2023,7 +2023,7 @@
     {
       "$id": 403,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:20 ]Yes. Our work here is done.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:20 ]Yes, everything's sorted out.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 404,
@@ -2033,7 +2033,7 @@
     {
       "$id": 405,
       "style": 126,
-      "name": "Hehe, hearing that from you, Dunban,[XENO:n ]\nmakes me really happy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe! Hearing that from you, [XENO:n ]\nDunban, means a lot![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 406,
@@ -2043,12 +2043,12 @@
     {
       "$id": 407,
       "style": 126,
-      "name": "[XENO:trust trust=f:8:50 ]You've got a good look on your face, Rein.[XENO:wait wait=key ][System:PageBreak ]Hehe, not bad at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:8:50 ]You're looking pleased, Rein.[XENO:wait wait=key ][System:PageBreak ]Hehe, not bad at all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 408,
       "style": 126,
-      "name": "R-Really?[XENO:wait wait=key ][System:PageBreak ]Well[XENO:line ][XENO:wait wait=key ][System:PageBreak ]I'm happy. Thanks.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "R-really?[XENO:wait wait=key ][System:PageBreak ]Well[XENO:line ][XENO:wait wait=key ][System:PageBreak ]That means a lot. Thanks.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 409,
@@ -2068,12 +2068,12 @@
     {
       "$id": 412,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:20 ]Yes. A satisfactory performance.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:20 ]Yes, we did good work.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 413,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:50 ]Well done, Rein![XENO:n ]\nYour performance was excellent.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:50 ]I'm impressed, [XENO:n ]\nRein. You did splendidly.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 414,
@@ -2113,7 +2113,7 @@
     {
       "$id": 421,
       "style": 126,
-      "name": "[XENO:trust trust=f:11:20 ]Yes. That takes care of that.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:11:20 ]Yes, everything's sorted out.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 422,
@@ -2128,7 +2128,7 @@
     {
       "$id": 424,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:20 ]Yes. It all went quite well![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:20 ]Yes. It was a great success![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 425,
@@ -2158,12 +2158,12 @@
     {
       "$id": 430,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:20 ]Yes indeed! A job well done.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:20 ]Yes, we did good work.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 431,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:50 ]Our success is down to your[XENO:n ]\nunwavering effort, Fiorung![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:50 ]Your earnest efforts[XENO:n ]\nare what brought about this result.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 432,
@@ -2173,7 +2173,7 @@
     {
       "$id": 433,
       "style": 126,
-      "name": "[XENO:trust trust=f:2:20 ]Yeah. You can always count on us[XENO:n ]\nif something comes up![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:2:20 ]Yes. If you ever need [XENO:n ]\nhelp, you can count on me.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 434,
@@ -2203,7 +2203,7 @@
     {
       "$id": 439,
       "style": 126,
-      "name": "[XENO:trust trust=f:11:20 ]Exactly.[XENO:n ]\nGo on, say that anytime.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:11:20 ]Exactly.[XENO:n ]\nJust ask me any time![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 440,
@@ -2218,7 +2218,7 @@
     {
       "$id": 442,
       "style": 126,
-      "name": "[XENO:trust trust=f:15:20 ]That's right! You'd have done the[XENO:n ]\nsame for us.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:15:20 ]That's right.[XENO:n ]\nIt goes both ways.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 443,
@@ -2273,7 +2273,7 @@
     {
       "$id": 453,
       "style": 126,
-      "name": "Yes but that's not the only reason![XENO:n ]\nI just like making people happy.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Sure. It feels good to see people [XENO:n ]\nsmiling, doesn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 454,
@@ -2283,7 +2283,7 @@
     {
       "$id": 455,
       "style": 126,
-      "name": "[XENO:trust trust=f:8:50 ]Yeah, that's how we protect things.[XENO:n ]\nLittle by little, even so![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:8:50 ]That's right. This is how we protect what matters,[XENO:n ]\nlittle by little![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 456,
@@ -2293,7 +2293,7 @@
     {
       "$id": 457,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:20 ]Yeah! I'm glad it worked out![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:20 ]That's a relief, isn't it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 458,
@@ -2303,12 +2303,12 @@
     {
       "$id": 459,
       "style": 126,
-      "name": "That's right, Fiorung. We should be[XENO:n ]\nproud of ourselves.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We did, Fiorung. And [XENO:n ]\nthat's something to be happy about.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 460,
       "style": 126,
-      "name": "[XENO:trust trust=f:15:20 ]Yes. Mission complete.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:15:20 ]Yes, everything's sorted out.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 461,
@@ -2328,7 +2328,7 @@
     {
       "$id": 464,
       "style": 126,
-      "name": "[XENO:trust trust=f:18:50 ]Of course we helped-mo![XENO:wait wait=key ][System:PageBreak ]Carna worked[XENO:n ]\nreally, really hard-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:18:50 ]Of course you helped-mo![XENO:wait wait=key ][System:PageBreak ]Carna worked so [XENO:n ]\nvery, very hard-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 465,
@@ -2338,7 +2338,7 @@
     {
       "$id": 466,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:20 ]We performed our task admirably.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:20 ]Yes, we did good work.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 467,
@@ -2383,7 +2383,7 @@
     {
       "$id": 475,
       "style": 126,
-      "name": "[XENO:trust trust=f:13:20 ]Yes, I feel relieved somehow.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:13:20 ]Yeah. I feel oddly relieved.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 476,
@@ -2408,12 +2408,12 @@
     {
       "$id": 480,
       "style": 126,
-      "name": "[XENO:type type=anger ]Hero versus hero![XENO:n ]\nLet's see who does better-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Brave champion versus hero![XENO:n ]\nLet's see who comes out on top-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 481,
       "style": 126,
-      "name": "[XENO:trust trust=f:18:20 ]You should be! We did a good job![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:18:20 ]Yes! A complete success![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 482,
@@ -2473,7 +2473,7 @@
     {
       "$id": 493,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:20 ]You were a great help, Melia![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:20 ]You certainly did. No doubt about it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 494,
@@ -2538,7 +2538,7 @@
     {
       "$id": 506,
       "style": 126,
-      "name": "[XENO:trust trust=f:0:50 ]Getting involved in more trouble again?[XENO:n ]\nShulk, you're such a softie.[XENO:wait wait=key ][System:PageBreak ]Well, that's what I like about you![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:0:50 ]Getting mixed up in trouble again?[XENO:n ]\nShulk, you're such a softie.[XENO:wait wait=key ][System:PageBreak ]Well, that's what I like about you![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 507,
@@ -2688,7 +2688,7 @@
     {
       "$id": 536,
       "style": 126,
-      "name": "[XENO:trust trust=f:9:50 ]Rein, ask for the details-mo![XENO:n ]\nThis smells like a major incident-mo~[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:9:50 ]Rein, get the full story-mo![XENO:n ]\nI smell something big coming-mo~![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 537,
@@ -2748,7 +2748,7 @@
     {
       "$id": 548,
       "style": 126,
-      "name": "[XENO:trust trust=f:11:50 ]What's the matter Fiorung?[XENO:n ]\nHave you noticed something?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:11:50 ]What's the matter, Fiorung?[XENO:n ]\nHave you noticed something?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 549,
@@ -2823,7 +2823,7 @@
     {
       "$id": 563,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:50 ]I know what you're going to say next,[XENO:n ]\nDunban.[XENO:wait wait=key ][System:PageBreak ]Let's help this person[XENO:line ]Am I right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:50 ]I know what you're going to say next,[XENO:n ]\nDunban.[XENO:wait wait=key ][System:PageBreak ]'Let's help this person.'[XENO:line ]Am I right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 564,
@@ -2918,7 +2918,7 @@
     {
       "$id": 582,
       "style": 126,
-      "name": "[XENO:type type=think ]He's so straightforward[XENO:line ][XENO:n ]\nI don't think that's a bad thing.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ](He's so straightforward... There's [XENO:line ][XENO:n ]\nsomething quite appealing about that.)[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 583,
@@ -3113,7 +3113,7 @@
     {
       "$id": 621,
       "style": 126,
-      "name": "I am no match for you.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I can't hide anything from you, can I?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 622,
@@ -3128,7 +3128,7 @@
     {
       "$id": 624,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:line ]![XENO:wait wait=key ][System:PageBreak ]You noticed too, Dunban?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:line ]![XENO:wait wait=key ][System:PageBreak ]So Dunban noticed too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 625,
@@ -3138,12 +3138,12 @@
     {
       "$id": 626,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:50 ]Just thinking it isn't enough, Melia.[XENO:n ]\nYou have to put it into words[XENO:line ][XENO:wait wait=key ][System:PageBreak ]That goes for everything![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:50 ]Just thinking it isn't enough, Melia.[XENO:n ]\nYou have to say it to get it across[XENO:line ][XENO:wait wait=key ][System:PageBreak ]That goes for everything![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 627,
       "style": 126,
-      "name": "I-I know![XENO:n ]\nI was about to inquire.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I know that! I was [XENO:n ]\njust about to ask what's wrong.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 628,
@@ -3158,7 +3158,7 @@
     {
       "$id": 630,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:line ]Riki?![XENO:n ]\nCan you read my mind?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:line ]Riki?![XENO:n ]\nCan he really tell what I'm feeling?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 631,
@@ -3193,7 +3193,7 @@
     {
       "$id": 637,
       "style": 126,
-      "name": "[XENO:trust trust=f:2:20 ]It is indeed a problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:2:20 ]You're right. This is a problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 638,
@@ -3238,7 +3238,7 @@
     {
       "$id": 646,
       "style": 126,
-      "name": "[XENO:trust trust=f:5:20 ]We cannot leave this be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:5:20 ]We can't just ignore this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 647,
@@ -3283,7 +3283,7 @@
     {
       "$id": 655,
       "style": 126,
-      "name": "[XENO:trust trust=f:7:20 ]It is indeed a problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:7:20 ]You're right. This is a problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 656,
@@ -3328,7 +3328,7 @@
     {
       "$id": 664,
       "style": 126,
-      "name": "[XENO:trust trust=f:10:20 ]We cannot leave this be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:10:20 ]We can't just ignore this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 665,
@@ -3393,7 +3393,7 @@
     {
       "$id": 677,
       "style": 126,
-      "name": "[XENO:trust trust=f:12:50 ]I'd like to do something about it[XENO:line ][XENO:n ]\nIt'd shame me as a woman to just sit and worry![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:12:50 ]We have to do something about it.[XENO:line ][XENO:n ]\nI'd be ashamed to call myself a woman if I just sat and worried![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 678,
@@ -3418,7 +3418,7 @@
     {
       "$id": 682,
       "style": 126,
-      "name": "[XENO:trust trust=f:14:20 ]We cannot leave this be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:14:20 ]We can't just ignore this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 683,
@@ -3508,7 +3508,7 @@
     {
       "$id": 700,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:20 ]We cannot leave this be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:20 ]We can't just ignore this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 701,
@@ -3568,7 +3568,7 @@
     {
       "$id": 712,
       "style": 126,
-      "name": "[XENO:trust trust=f:15:20 ]This is indeed a problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:15:20 ]You're right. This is a problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 713,
@@ -3598,12 +3598,12 @@
     {
       "$id": 718,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:20 ]We cannot leave this be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:20 ]We can't just ignore this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 719,
       "style": 126,
-      "name": "[XENO:trust trust=f:19:50 ]It sounds like there is more to this.[XENO:n ]\nCarna, shall we inquire further?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:19:50 ]There seems to be more to this [XENO:n ]\nstory. Carna, let's ask.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 720,
@@ -3633,7 +3633,7 @@
     {
       "$id": 725,
       "style": 126,
-      "name": "[XENO:trust trust=f:9:50 ]Calm down, will you?[XENO:n ]\nYou'll disgrace the name of Hero.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:9:50 ]Calm down! You're [XENO:n ]\ngiving heroes a bad name.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 726,
@@ -3658,7 +3658,7 @@
     {
       "$id": 730,
       "style": 126,
-      "name": "[XENO:trust trust=f:16:20 ]This is indeed a problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:16:20 ]You're right. This is a problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 731,
@@ -3688,12 +3688,12 @@
     {
       "$id": 736,
       "style": 126,
-      "name": "[XENO:trust trust=f:20:20 ]We cannot leave this be.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:20:20 ]We can't just ignore this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 737,
       "style": 126,
-      "name": "[XENO:trust trust=f:20:50 ]What can we do[XENO:line ][XENO:n ]\nShall we give it some thought?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:20:50 ]Let's think about what [XENO:line ][XENO:n ]\nwe can do to help.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 738,
@@ -3728,7 +3728,7 @@
     {
       "$id": 744,
       "style": 126,
-      "name": "That will have to wait until we hear the story.[XENO:n ]\nAll I can say now is that it's troublesome.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll have to hear the full story first. All I [XENO:n ]\ncan say for now is that it's going to be difficult.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 745,
@@ -3743,12 +3743,12 @@
     {
       "$id": 747,
       "style": 126,
-      "name": "Yours too.[XENO:wait wait=key ][System:PageBreak ]Really, we both go looking for trouble.[XENO:n ]\nThough we know how troublesome it is[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "And neither can you.[XENO:wait wait=key ][System:PageBreak ]Honestly, we're both a bit odd, taking [XENO:n ]\nthis on when we know how hard it'll be[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 748,
       "style": 126,
-      "name": "[XENO:trust trust=f:17:20 ]This is indeed a problem.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:trust trust=f:17:20 ]You're right. This is a problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 749,
@@ -3758,7 +3758,7 @@
     {
       "$id": 750,
       "style": 126,
-      "name": "Yes, if we leave things like this,[XENO:n ]\nthey'll become even more troublesome.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. If we leave [XENO:n ]\nit alone, it'll only get worse.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 751,
@@ -3773,7 +3773,7 @@
     {
       "$id": 753,
       "style": 126,
-      "name": "You give me too much credit, Carna.[XENO:n ]\nTrouble is still trouble, you know?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You think too highly of me, Carna. It's [XENO:n ]\nstill a difficult problem.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 754,
@@ -3798,7 +3798,7 @@
     {
       "$id": 758,
       "style": 126,
-      "name": "Naturally, Kino.\nWe can ask together![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Of course, Kino. Let's listen together.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 759,
@@ -3843,7 +3843,7 @@
     {
       "$id": 767,
       "style": 126,
-      "name": "Yes, I shall listen too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, I'll listen too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 768,
@@ -3873,7 +3873,7 @@
     {
       "$id": 773,
       "style": 126,
-      "name": "Yes, I shall listen too.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, I'll listen too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 774,
@@ -3918,7 +3918,7 @@
     {
       "$id": 782,
       "style": 126,
-      "name": "It is not that.\nBut now is not the time.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, that's not it. But now isn't the time.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 783,
@@ -3928,7 +3928,7 @@
     {
       "$id": 784,
       "style": 126,
-      "name": "I'm just waiting for the right time.\nAnother time[XENO:line ]then.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm only gauging when the time is right.\nWe'll try another time[XENO:line ]then.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 785,
@@ -4218,7 +4218,7 @@
     {
       "$id": 842,
       "style": 126,
-      "name": "Kino[XENO:line ]\nYes, let's hear what they have to say.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Kino[XENO:line ]You're right. Let's hear what happened.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 843,
@@ -4243,7 +4243,7 @@
     {
       "$id": 847,
       "style": 126,
-      "name": "We don't know yet[XENO:line ]\nShall we ask what happened?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "We don't know [XENO:line ]yet, but... why don't we ask what happened?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 848,
@@ -4278,7 +4278,7 @@
     {
       "$id": 854,
       "style": 126,
-      "name": "That's good-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's a good idea-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 855,
@@ -4298,7 +4298,7 @@
     {
       "$id": 858,
       "style": 126,
-      "name": "Yeah, I hope we can do something[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah... I hope there's something we can do.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 859,
@@ -4308,7 +4308,7 @@
     {
       "$id": 860,
       "style": 126,
-      "name": "Yeah, I hope we can do something[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yeah... I hope there's something we can do.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 861,
@@ -4318,7 +4318,7 @@
     {
       "$id": 862,
       "style": 126,
-      "name": "Yes, we cannot simply leave things as they are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. We can't just leave it like this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 863,
@@ -4328,7 +4328,7 @@
     {
       "$id": 864,
       "style": 126,
-      "name": "Yes, we cannot simply leave things as they are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. We can't just leave it like this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 865,
@@ -4343,7 +4343,7 @@
     {
       "$id": 867,
       "style": 126,
-      "name": "Yes, we cannot simply leave things as they are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. We can't just leave it like this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 868,
@@ -4373,7 +4373,7 @@
     {
       "$id": 873,
       "style": 126,
-      "name": "Yes, we cannot simply leave things as they are.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes. We can't just leave it like this.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 874,

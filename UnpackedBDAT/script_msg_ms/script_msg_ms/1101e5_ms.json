@@ -13,57 +13,57 @@
     {
       "$id": 1,
       "style": 126,
-      "name": "Whatever's the matter, Carna?[XENO:n ]\nWhy are you standing here?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What is it, Carna?[XENO:n ]\nWhat are you doing here[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 126,
-      "name": "The stars... They're beautiful,[XENO:n ]\naren't they?[XENO:wait wait=key ][System:PageBreak ]Knowing that they're the same[XENO:n ]\nstars I see back home...[XENO:wait wait=key ][System:PageBreak ]It makes me feel at peace.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was admiring the stars.[XENO:line ][XENO:wait wait=key ][System:PageBreak ]They're the same as the ones[XENO:n ]\nwe could see from our colony.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 126,
-      "name": "Yes. I feel it too...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hmm[XENO:line ][XENO:n ]\nI see[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 126,
-      "name": "Melia... You know anything[XENO:n ]\nabout fortune telling?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Melia?[XENO:n ]\nDo you know about astrology?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "[XENO:sel sel=・I know, but I'm not interested/・Of course I do! ][XENO:del del=all ]"
+      "name": "[XENO:sel sel=・Yes, but I have no interest in it./・Of course I do. ][XENO:del del=all ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "It's patently false, and I refuse[XENO:n ]\nto believe in such drivel.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't believe in things that sound so dubious.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
       "style": 126,
-      "name": "I don't know, Melia. There's[XENO:n ]\ndefinitely some truth to it.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is it really that dubious[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
       "style": 126,
-      "name": "Yet if I asked you for proof,[XENO:n ]\nwould you have any to give?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It has no basis in fact, does it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 126,
-      "name": "Well...maybe not.[XENO:wait wait=key ][System:PageBreak ]But if it was 100% accurate, it[XENO:n ]\nwouldn't be called fortune telling.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "True[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But if fortune-telling had a factual basis,[XENO:n ]\nit wouldn't be called fortune-telling.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 126,
-      "name": "That...almost makes sense...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-is that how it works[XENO:line ]?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 126,
-      "name": "I'm quite knowledgeable about astrology![XENO:n ]\nTell you what, Melia![XENO:wait wait=key ][System:PageBreak ]I'll do a reading for you.[XENO:n ]\nWhat was your birth period?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I know quite a bit about it.[XENO:wait wait=key ][System:PageBreak ]I know! I'll read your fortune, Melia![XENO:n ]\nWhat is your birth period?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,127 +73,127 @@
     {
       "$id": 13,
       "style": 126,
-      "name": "That's great news![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, that's wonderful, Melia![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 126,
-      "name": "It is? Wh-why?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hm[XENO:line ]? What is?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 126,
-      "name": "Shulk was born in the Teaching Star Period.[XENO:n ]\nYou two are a perfect match![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You're a perfect match for Shulk,[XENO:n ]\nwho was born in the Teaching Star Period![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 126,
-      "name": "We are?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
       "style": 126,
-      "name": "You're such a lucky girl, Melia.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Isn't that nice, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 126,
-      "name": "S-such things do not impress me.[XENO:n ]\nI cannot share your enthusiasm.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Heh. Did you think a mere horoscope[XENO:n ]\ncould raise my hopes or bring me down?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 126,
-      "name": "I know you're smiling inside![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But you're a little happy about it, aren't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
       "style": 126,
-      "name": "How dare you! But, erm...[XENO:n ]\nYou really think we're a match?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Well[XENO:line ]![XENO:n ]\nI can't say I'm unhappy about it.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 21,
       "style": 126,
-      "name": "Aha! You're interested after all![XENO:wait wait=key ][System:PageBreak ]It's true. When the stars align,[XENO:n ]\ntwo lovers' destinies are set![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe, see?[XENO:wait wait=key ][System:PageBreak ]It's fine to be happy[XENO:n ]\nwhen you get a favourable result, you know?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 126,
-      "name": "I feel more confident, but I shall[XENO:n ]\nremain...cautiously optimistic.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I suppose you're right.[XENO:line ][XENO:n ]\nI shall do that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
       "style": 126,
-      "name": "Tell me what you intend[XENO:n ]\nto read about me first.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What do you intend to find out?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
       "style": 126,
-      "name": "How compatible you are[XENO:n ]\nwith Shulk, of course![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I was wondering how compatible[XENO:n ]\nyou might be with Shulk[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "Why would you care?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "It's more that I thought[XENO:n ]\nyou might care.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Don't you want to know?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 126,
-      "name": "I...do not need to know...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-I have no need of such information.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 126,
-      "name": "Oh, I see. That's a shame.[XENO:wait wait=key ][System:PageBreak ]Shulk was born in the[XENO:n ]\nTeaching Star Period, you know.[XENO:wait wait=key ][System:PageBreak ]It's a good match for the Chanting Star Period...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, I see[XENO:line ]What a shame.[XENO:wait wait=key ][System:PageBreak ]Shulk was born in the Teaching Star Period,[XENO:n ]\nso he's compatible with the Chanting Star Period[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]But...I am a Rhapsodist![XENO:n ]\nCould it be true?![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]What[XENO:line ]?![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
       "style": 126,
-      "name": "Melia? You OK?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "What's wrong, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 31,
       "style": 126,
-      "name": "Oh, er, it's nothing. I was just[XENO:n ]\nthinking about...Riki. That's all![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, nothing.[XENO:n ]\nThink nothing of it[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 126,
-      "name": "It's divination that reads personality and compatibility[XENO:n ]\nfrom one's birth period and the stars.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's divination that uses birth periods and the stars[XENO:n ]\nto determine personality, compatibility and the like, correct?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 126,
-      "name": "That's right![XENO:wait wait=key ][System:PageBreak ]I thought only Homs knew about[XENO:n ]\nfortune telling...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, that's right.[XENO:wait wait=key ][System:PageBreak ]I thought it was something[XENO:n ]\nonly Homs practised.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 126,
-      "name": "I know nothing of its origins.[XENO:wait wait=key ][System:PageBreak ]But practitioners have existed[XENO:n ]\nfor countless generations.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I don't know where it began,[XENO:line ][XENO:wait wait=key ][System:PageBreak ]but it seems to have existed[XENO:n ]\nlong before the First Emperor's reign.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 126,
-      "name": "Amazing to think that people of old[XENO:n ]\nlooked up at the same sky as us...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then people long ago[XENO:n ]\nmust have looked up at the same night sky.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 126,
-      "name": "Quite amazing, yes.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Yes, I suppose so[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 126,
-      "name": "So, do you believe in[XENO:n ]\nfortune telling?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Melia, do you believe what astrology tells you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
@@ -203,82 +203,82 @@
     {
       "$id": 39,
       "style": 126,
-      "name": "Making grand predictions based on[XENO:n ]\nthe movement of the stars?[XENO:wait wait=key ][System:PageBreak ]It's preposterous.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Judging people's hearts by the movement of the stars[XENO:n ]\nhas no basis whatsoever, does it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 126,
-      "name": "I don't know. Sometimes it's[XENO:n ]\nsurprisingly accurate.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You think so?[XENO:n ]\nIt seems pretty accurate to me.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 126,
-      "name": "But fortune tellers only tell you[XENO:n ]\nwhat you already know.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In the end, you only believe[XENO:n ]\nwhat suits you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 126,
-      "name": "Say, Melia... You were born in the[XENO:n ]\nChanting Star Period, weren't you? Am I right?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]Say,[XENO:n ]\nyou were born in the Chanting Star Period, weren't you, Melia?[XENO:wait wait=key ][System:PageBreak ]Am I right?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 126,
-      "name": "You are correct. But[XENO:n ]\nhow did you know?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh? You guessed correctly.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 126,
-      "name": "The power of fortune telling![XENO:wait wait=key ][System:PageBreak ]Basically, you're a typical[XENO:n ]\nRhapsodist.[XENO:wait wait=key ][System:PageBreak ]You're a perfectionist,[XENO:n ]\nand firm in your beliefs.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's what your horoscope said.[XENO:wait wait=key ][System:PageBreak ]You're a perfectionist,[XENO:n ]\nand you're a little argumentative, aren't you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
       "style": 126,
-      "name": "Do you mean to say I am inflexible[XENO:n ]\nand stubborn? Is that it?![XENO:wait wait=key ][System:PageBreak ]Although, now that you mention[XENO:n ]\nit...you're not exactly wrong.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'm a perfectionist, I'm inflexible,[XENO:n ]\nand I'm argumentative too?![XENO:wait wait=key ][System:PageBreak ]Hmm[XENO:line ][XENO:n ]\nYou may have a point there[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 46,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]It's working![XENO:wait wait=key ][System:PageBreak ]I barely said a thing, but she's[XENO:n ]\nstarting to believe me![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]I didn't go[XENO:n ]\nquite that far[XENO:line ][XENO:wait wait=key ][System:PageBreak ]But she seems to agree,[XENO:n ]\nso perhaps it's fine.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 126,
-      "name": "Is it unbecoming of me[XENO:n ]\nto dabble in such things?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Is it strange for a princess to believe in it?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
       "style": 126,
-      "name": "No! Not at all, Melia.[XENO:n ]\nAll girls love this stuff![XENO:wait wait=key ][System:PageBreak ]Don't you worry yourself.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "No, not at all![XENO:n ]\nAll girls like fortune-telling.[XENO:wait wait=key ][System:PageBreak ]There's no need to worry about it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 49,
       "style": 126,
-      "name": "Oh, thank goodness. I always[XENO:n ]\nwondered, you know![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I-is that so?[XENO:n ]\nI'm glad to hear you say that.[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 126,
-      "name": "Say, Melia. What was your[XENO:n ]\nbirth period?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hey, Melia, what is your birth period?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 126,
-      "name": "The Chanting Star Period.[XENO:n ]\nHow about you, Carna?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mine is the Chanting Star Period.[XENO:n ]\nAnd yours, Carna?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 126,
-      "name": "Oh, mine was the Fragrant Star Period.[XENO:wait wait=key ][System:PageBreak ]You and I are supposed to be[XENO:n ]\na perfect match![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, mine is the Fragrant Star Period.[XENO:wait wait=key ][System:PageBreak ]If I remember correctly,[XENO:n ]\nwe're perfectly compatible![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
       "style": 126,
-      "name": "I had guessed as much![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I see. Just as I expected.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 54,
       "style": 126,
-      "name": "Haha! Wow, Melia... You're even[XENO:n ]\nbetter at reading people than me![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hehe, nothing gets past you,[XENO:n ]\ndoes it, Melia?[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

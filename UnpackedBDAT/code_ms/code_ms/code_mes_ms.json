@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 0,
-      "name": "Please insert the Xenoblade Chronicles disc."
+      "name": "Please insert the Xenoblade disc."
     },
     {
       "$id": 2,
@@ -53,7 +53,7 @@
     {
       "$id": 9,
       "style": 0,
-      "name": "Could not access the Wii System Memory.[XENO:msgent1 ]\nRefer to the Wii Operations Manual for details."
+      "name": "Could not read from or write to Wii System Memory.[XENO:msgent1 ]\nRefer to the Wii Operations Manual for details."
     },
     {
       "$id": 10,
@@ -73,7 +73,7 @@
     {
       "$id": 13,
       "style": 12,
-      "name": "Counter-attack"
+      "name": "Counter"
     },
     {
       "$id": 14,
@@ -103,12 +103,12 @@
     {
       "$id": 19,
       "style": 0,
-      "name": "Xenoblade Chronicles"
+      "name": "Xenoblade"
     },
     {
       "$id": 20,
       "style": 0,
-      "name": "The beginning of the world"
+      "name": "Giant God & Machine God—Monado carves the future"
     }
   ]
 }

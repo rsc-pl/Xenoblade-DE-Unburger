@@ -13,7 +13,7 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "These flowers...[XENO:n ]\nDon't they smell heavenly?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "This flower[XENO:line ][XENO:n ]\nIt smells lovely.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
@@ -23,12 +23,12 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "Yes, because of my mother.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I do. I suppose I got that from my mother.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "When I was young, she often asked for my help[XENO:n ]\nwith the villa's flower beds.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When I was little, I often helped her[XENO:n ]\ntend the flower beds at the Imperial Villa.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
@@ -48,12 +48,12 @@
     {
       "$id": 8,
       "style": 125,
-      "name": "When I told a Homs friend about flowers once,[XENO:n ]\nhe said, \"Boys prefer dango to flowers.\"[XENO:n ]\nHe did not understand me at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I told a Homs friend the same thing once,[XENO:n ]\nbut all I got was, 'Boys prefer dango to flowers.'[XENO:n ]\nThey didn't understand what I meant.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 9,
       "style": 125,
-      "name": "Finally fate sent me someone[XENO:n ]\nI can communicate with.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "At last, I've found someone[XENO:n ]\nwho understands.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
@@ -63,7 +63,7 @@
     {
       "$id": 11,
       "style": 125,
-      "name": "Oh, just...talking to myself.[XENO:n ]\nThe dinner part wasn't really relevant.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Oh, never mind.[XENO:n ]\nForget I mentioned dango.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
@@ -73,12 +73,12 @@
     {
       "$id": 13,
       "style": 125,
-      "name": "Especially the pollen orbs made in the Frontier[XENO:n ]\nVillage factory! They are so sweet and delicious-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Especially the pollen orbs they make at the Frontier[XENO:n ]\nVillage factory! They're so sweet and delicious-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "Look, that's not-[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I told you, forget the dango[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -93,17 +93,17 @@
     {
       "$id": 17,
       "style": 125,
-      "name": "When you said...you 'love' flowers,[XENO:n ]\ndid you mean as a foodstuff?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "When you say you like flowers,[XENO:n ]\ndo you mean you like how they taste?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 18,
       "style": 125,
-      "name": "Mo? Is there something besides that-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo? What else could it mean-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
       "style": 125,
-      "name": "Gah... I should have known...[XENO:n ]\nYou're one of them...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ugh[XENO:line ][XENO:n ] So you prefer dango too, after all.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 20,
@@ -113,12 +113,12 @@
     {
       "$id": 21,
       "style": 125,
-      "name": "Flowers are not simply special[XENO:n ]\nbecause they can be eaten.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Flowers aren't[XENO:n ]\njust something to eat.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 22,
       "style": 125,
-      "name": "We can admire their beauty, or use them[XENO:n ]\nto create ornaments and works of art,[XENO:n ]\nand *that* is a great part of their charm.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You can admire their beauty,[XENO:n ]\nor turn them into ornaments or works[XENO:n ]\nof art. That's part of their charm.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 23,
@@ -128,32 +128,32 @@
     {
       "$id": 24,
       "style": 125,
-      "name": "Mo-mo! Now that Nene thinks of it,[XENO:n ]\nDad once made a flower[XENO:n ]\nornament and gave it to Mum-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo-mo! Now that you mention it,[XENO:n ]\nDad once made a flower[XENO:n ]\nornament for Mum and gave it to her-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 125,
-      "name": "Riki did that...? That Nopon has hidden depths...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Riki did? Well,[XENO:line ][XENO:n ]\nthat's a surprise.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 125,
-      "name": "Ahem! In any case.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ahem. Anyway...[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
       "style": 125,
-      "name": "I would like it if you also had an interest[XENO:n ]\nin inedible flowers.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'd like you to take an interest in[XENO:n ]\nflowers you can't eat, too.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 28,
       "style": 125,
-      "name": "If you did, then you too,[XENO:n ]\njust like your mother in her own day,[XENO:n ]\nmay know the joy she felt.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then maybe one day[XENO:n ]\nyou'll feel as happy[XENO:n ]\nas your mother did.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 29,
       "style": 125,
-      "name": "Next time Nene finds flowers you cannot eat,[XENO:n ]\nNene will make Melia-san a flower ornament-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Then next time Nene finds an inedible flower,[XENO:n ]\nshe'll make a flower[XENO:n ]\nornament for you, Melia-san-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 30,
@@ -163,72 +163,72 @@
     {
       "$id": 31,
       "style": 125,
-      "name": "Nene thinks blue flowers would[XENO:n ]\nsuit Melia-san very well-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nene thinks blue flowers would[XENO:n ]\nlook wonderful on you, Melia-san-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 32,
       "style": 125,
-      "name": "While I appreciate the offer greatly...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "That's a very kind offer, but[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 33,
       "style": 125,
-      "name": "Weren't you originally a believer in[XENO:n ]\n'dango over flowers'?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Weren't you saying you preferred[XENO:n ]\ndango to flowers?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
       "style": 125,
-      "name": "Mo? Pollen orbs made from flowers you cannot[XENO:n ]\neat would just taste bitter and awful-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo?[XENO:n ]\nBut pollen orbs made from flowers you can't eat[XENO:n ]\nwould taste bitter and awful-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 35,
       "style": 125,
-      "name": "Y-yes, a fair point...[XENO:n ]\nIt is just as you say...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Y-yes[XENO:line ][XENO:n ]\nI suppose you have a point.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 36,
       "style": 125,
-      "name": "So Nopon see different but equal value in flowers[XENO:n ]\ndepending on whether they're edible...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So to Nopon,[XENO:n ]\nboth edible and inedible[XENO:n ]\nflowers have their own value.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 37,
       "style": 125,
-      "name": "Maybe it was foolish in the first place to try and[XENO:n ]\nchoose only one while discounting the other.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Perhaps it was foolish of me to insist one must[XENO:n ]\nbe better than the other.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 38,
       "style": 125,
-      "name": "Well then, I will humbly accept the sign of your affection.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "In that case, I'll gladly accept your kind offer.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 39,
       "style": 125,
-      "name": "Understood-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "At your service-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 40,
       "style": 125,
-      "name": "And yet, why do it for me?[XENO:n ]\nWon't Kino and Shulk feel left out?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "But why make one for me?[XENO:n ]\nWouldn't you rather give it to Kino or Shulk?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 41,
       "style": 125,
-      "name": "Of course-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Isn't it obvious-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 42,
       "style": 125,
-      "name": "Nene really wants to[XENO:n ]\nsee Melia-san smile-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Nene really wants to see you[XENO:n ]\nsmile, Melia-san-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 43,
       "style": 125,
-      "name": "Oh my...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Ah[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 44,
       "style": 125,
-      "name": "Mo-mo? What is wrong-mo?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Mo-mo? What's wrong-mo?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 45,
@@ -238,12 +238,12 @@
     {
       "$id": 46,
       "style": 125,
-      "name": "...No, not at all.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:line ]No, that's not it.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 47,
       "style": 125,
-      "name": "It was just how sincerely you said it...\nI should take a leaf out of your book.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Your feelings are so sincere and[XENO:line ]\nstraightforward. I could learn from that.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 48,
@@ -253,22 +253,22 @@
     {
       "$id": 49,
       "style": 125,
-      "name": "Precious Nene, I look forward to the gift.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I'll look forward to that flower ornament.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 50,
       "style": 125,
-      "name": "Look forward to it-mo.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "You can count on it-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 51,
       "style": 125,
-      "name": "Although...I would feel a bit awkward[XENO:n ]\nwere I the only one to wear one.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Still, I'd feel a little guilty if I were[XENO:n ]\nthe only one to receive a gift.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 52,
       "style": 125,
-      "name": "Why don't we make them together[XENO:n ]\nand exchange them afterwards?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Why don't we make flower[XENO:n ]\nornaments together and exchange them?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 53,
@@ -278,12 +278,12 @@
     {
       "$id": 54,
       "style": 125,
-      "name": "Melia-san! You have to promise me, no matter what-mo![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Melia-san![XENO:n ]\nYou absolutely, absolutely have to promise-mo![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 55,
       "style": 125,
-      "name": "Yes, naturally.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Of course. I promise.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

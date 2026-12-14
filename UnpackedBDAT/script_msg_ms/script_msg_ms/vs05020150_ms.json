@@ -13,32 +13,32 @@
     {
       "$id": 1,
       "style": 125,
-      "name": "It's been a while...[XENO:n ]\nAnd it's just...[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "It's my first time back in Colony 6[XENO:line ][XENO:n ]\nsince that day[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 2,
       "style": 125,
-      "name": "I never imagined I would go back to Colony 6 like this.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I never imagined it'd be like this, though.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:jaw jaw=off ][XENO:line len=2 ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
+      "name": "[XENO:jaw jaw=off ][XENO:wait wait=key ][XENO:jaw jaw=on ][XENO:del del=this ]"
     },
     {
       "$id": 4,
       "style": 125,
-      "name": "[XENO:act act=EVT2 ]I'm sorry. Lost myself for a minute.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT2 ]Sorry.[XENO:n ]\nThis is no time to get sentimental.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 125,
-      "name": "We can get to Colony 6 from the[XENO:n ]\nvalley where Juujuu was taken.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "There's a way into Colony 6 just beyond[XENO:n ]\nthe ravine where Juujuu was taken.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 125,
-      "name": "It's this way.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Come on, let's go.[XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }

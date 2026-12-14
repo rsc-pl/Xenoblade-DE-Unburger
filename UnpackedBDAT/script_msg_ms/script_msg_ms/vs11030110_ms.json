@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]It would be most unwise to proceed[XENO:n ]\nwithout restocking our supplies.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]We'd better make some preparations[XENO:n ]\nbefore we go any further.[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT13 ]Hey, it's...![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT13 ]H-Hey, that's[XENO:line ][XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -43,7 +43,7 @@
     {
       "$id": 7,
       "style": 125,
-      "name": "Looks like you lot have been having fun without me.[XENO:n ]\nHeard you took care of that faced Mechon.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "I hear you've been busy.[XENO:n ]\nYou cut that Face to pieces, did you?[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 8,
@@ -53,42 +53,42 @@
     {
       "$id": 9,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I got wind of some allied force coming[XENO:n ]\ntogether a few days back.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]Heard a few days ago[XENO:n ]\nthey were putting some allied army together.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 10,
       "style": 125,
-      "name": "I stepped up as the representative of the Homs.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "So I came up here first[XENO:n ]\nas the Homs representative.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 11,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT3 ]Then a little birdie told me you lot were[XENO:n ]\nheading for Galahad Fortress.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT3 ]Then I heard you lot were headed[XENO:n ]\nfor the fortress on the great sword.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]So I thought I'd drop by and say hello.[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]So I came straight out to see you.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT1 ]I've got a whole stack of new[XENO:n ]\nequipment. Want some?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT1 ]I've brought plenty of the latest gear too.[XENO:n ]\nYou'll need it, won't you?[XENO:wait wait=key ][XENO:act act=EVT_EXT3 ][XENO:del del=this ]"
     },
     {
       "$id": 14,
       "style": 125,
-      "name": "[XENO:act act=EVT3 ]Yeah! I was hoping for some new stuff![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT3 ]Whew![XENO:n ]\nI've been wanting some new gear![XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
       "style": 125,
-      "name": "Hold it, Rein. You know it's gonna cost you?[XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "Hold it, Rein.[XENO:n ]\nYou'll be paying me in full, you know.[XENO:wait wait=key ][XENO:del del=this ]"
     },
     {
       "$id": 16,
       "style": 125,
-      "name": "[XENO:act act=EVT_EXT18 ]You cheap old man![XENO:wait wait=key ][XENO:del del=this ]"
+      "name": "[XENO:act act=EVT_EXT18 ]You miser![XENO:wait wait=key ][XENO:del del=this ]"
     }
   ]
 }
