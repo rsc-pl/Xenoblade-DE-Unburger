@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "The kit's gone.[XENO:n ]I'm sure it was loaded here before[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "The kit's gone.[XENO:n ]\nI'm sure it was loaded here before[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -33,7 +33,7 @@
     {
       "$id": 5,
       "style": 126,
-      "name": "It's possible.[XENO:n ]Hmm, this is a problem[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "It's possible.[XENO:n ]\nHmm, this is a problem[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
@@ -63,12 +63,12 @@
     {
       "$id": 11,
       "style": 126,
-      "name": "Hmm[XENO:line ][XENO:n ]If I remember correctly,[XENO:n ]one of the guards went by that name.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Hmm[XENO:line ][XENO:n ]\nIf I remember correctly,[XENO:n ]\none of the guards went by that name.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 12,
       "style": 126,
-      "name": "Judging by the inventory, the guard seems to have been gathering supplies[XENO:n ]from various places around the Giant God's Shoulder.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Judging by the inventory, the guard seems to have been gathering supplies[XENO:n ]\nfrom various places around the Giant God's Shoulder.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "Is there anything else in there[XENO:n ]that might tell us where they are?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Is there anything else in there[XENO:n ]\nthat might tell us where they are?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 126,
-      "name": "Then it's settled.[XENO:n ]Let's get there before we miss them.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Then it's settled.[XENO:n ]\nLet's get there before we miss them.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 17,

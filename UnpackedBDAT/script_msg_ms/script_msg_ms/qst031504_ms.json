@@ -23,7 +23,7 @@
     {
       "$id": 3,
       "style": 126,
-      "name": "[XENO:type type=anger ]Go on! Stew me, roast me, boil me...[XENO:n ]Do whatever you want-mo![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]Go on! Stew me, roast me, boil me...[XENO:n ]\nDo whatever you want-mo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 4,
@@ -68,7 +68,7 @@
     {
       "$id": 12,
       "style": 126,
-      "name": "That drink seems to contain some unusual ingredients.[XENO:n ]With the right improvements,[XENO:n ]it could work as a functional beverage.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "That drink seems to contain some unusual ingredients.[XENO:n ]\nWith the right improvements,[XENO:n ]\nit could work as a functional beverage.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 13,
@@ -78,7 +78,7 @@
     {
       "$id": 14,
       "style": 126,
-      "name": "I won't forgive you[XENO:n ]for stealing the growth stimulant.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I won't forgive you[XENO:n ]\nfor stealing the growth stimulant.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 15,
@@ -98,7 +98,7 @@
     {
       "$id": 18,
       "style": 126,
-      "name": "None of us can do everything on our own.[XENO:n ]Why don't we all help each other?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "None of us can do everything on our own.[XENO:n ]\nWhy don't we all help each other?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 19,
@@ -123,7 +123,7 @@
     {
       "$id": 23,
       "style": 126,
-      "name": "You're all far too soft-hearted-mo.[XENO:n ]But if you insist,[XENO:n ]I suppose I can work with you-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "You're all far too soft-hearted-mo.[XENO:n ]\nBut if you insist,[XENO:n ]\nI suppose I can work with you-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 24,
@@ -133,12 +133,12 @@
     {
       "$id": 25,
       "style": 126,
-      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]Heh-heh-heh, what gullible fools-mo.[XENO:n ]All I had to do was act a little meek[XENO:n ]and they trusted me just like that[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ][XENO:jaw jaw=off ]Heh-heh-heh, what gullible fools-mo.[XENO:n ]\nAll I had to do was act a little meek[XENO:n ]\nand they trusted me just like that[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
       "style": 126,
-      "name": "That aside,[XENO:n ]you still have to take your punishment-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "That aside,[XENO:n ]\nyou still have to take your punishment-mo.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 27,
@@ -173,7 +173,7 @@
     {
       "$id": 33,
       "style": 126,
-      "name": "Heh, yes.[XENO:n ]But thanks to him, we got to witness something heartening.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Heh, yes.[XENO:n ]\nBut thanks to him, we got to witness something heartening.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 34,
@@ -183,7 +183,7 @@
     {
       "$id": 35,
       "style": 126,
-      "name": "Yes. All that's left now[XENO:n ]is for us to do our part.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Yes. All that's left now[XENO:n ]\nis for us to do our part.[XENO:wait wait=Key ][XENO:del del=this ]"
     }
   ]
 }

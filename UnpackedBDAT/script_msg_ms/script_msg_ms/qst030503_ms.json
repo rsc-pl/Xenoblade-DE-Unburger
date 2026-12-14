@@ -18,7 +18,7 @@
     {
       "$id": 2,
       "style": 126,
-      "name": "I've got everything ready on my end.[XENO:n ]Ready to get started?[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I've got everything ready on my end.[XENO:n ]\nReady to get started?[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 3,
@@ -28,17 +28,17 @@
     {
       "$id": 4,
       "style": 126,
-      "name": "All right! Just wait here[XENO:n ]while I whip it up in the kitchen.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "All right! Just wait here[XENO:n ]\nwhile I whip it up in the kitchen.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 5,
       "style": 126,
-      "name": "Well, what do you think?[XENO:n ]This is the ultimate new creation[XENO:n ]I've poured my heart and soul into![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Well, what do you think?[XENO:n ]\nThis is the ultimate new creation[XENO:n ]\nI've poured my heart and soul into![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 6,
       "style": 126,
-      "name": "[XENO:type type=anger ]I call it...[XENO:n ]Prilim Giga Mode!![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=anger ]I call it...[XENO:n ]\nPrilim Giga Mode!![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 7,
@@ -73,7 +73,7 @@
     {
       "$id": 13,
       "style": 126,
-      "name": "Heh, seeing you this happy[XENO:n ]makes all our hard work worthwhile.[XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Heh, seeing you this happy[XENO:n ]\nmakes all our hard work worthwhile.[XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 14,
@@ -88,7 +88,7 @@
     {
       "$id": 16,
       "style": 126,
-      "name": "Go on, dig in![XENO:n ]I'm even more confident about how it tastes![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "Go on, dig in![XENO:n ]\nI'm even more confident about how it tastes![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 17,
@@ -128,12 +128,12 @@
     {
       "$id": 24,
       "style": 126,
-      "name": "[XENO:type type=think ]How could someone that small[XENO:n ]possibly fit so much food inside[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "[XENO:type type=think ]How could someone that small[XENO:n ]\npossibly fit so much food inside[XENO:line ][XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 25,
       "style": 126,
-      "name": "I really can't eat another bite-moo.[XENO:n ]But it was so delicious-moo![XENO:wait wait=Key ][XENO:del del=this ]"
+      "name": "I really can't eat another bite-moo.[XENO:n ]\nBut it was so delicious-moo![XENO:wait wait=Key ][XENO:del del=this ]"
     },
     {
       "$id": 26,
